@@ -1,0 +1,1360 @@
+annonce_id,date_publication,titre,ville,quartier,type_bien,transaction,prix,surface,nb_chambres,nb_salles_bain,etage,annee_construction,prix_m2,age_bien
+ANO000343,2023-05-05,terrain moderne meknès,Meknès,Hamria,Terrain,Vente,811401.04,314.4,0.0,0,0,2014,2580.792111959288,12
+ANO001296,2023-08-20,terrain moderne kenitra,Kenitra,Centre,Terrain,Location,3843.55,36.46,0.0,0,0,2008,105.41826659352715,18
+ANO001212,2023-06-20,appartement moderne oujda,Oujda,Hay Qods,Appartement,Location,9190.7,95.54,2.0,2,2,2012,96.19740422859536,14
+ANO001000,2024-01-21,appartement à vente - tanger,Tanger,Inconnu,Appartement,Vente,30000.0,93.35,1.0,1,3,2008,321.3711837171934,18
+ANO001123,2024-03-19,beau villa rabat,Rabat,Souissi,Villa,Location,20844.72,264.22,3.0,1,0,2006,78.89152978578457,20
+ANO000927,2024-03-19,appartement 96m² talborjt,Agadir,Talborjt,Appartement,Vente,542588.3,96.99,3.0,1,4,2016,5594.270543354985,10
+ANO000511,2023-06-12,bureau à vente - tanger,Tanger,Inconnu,Bureau,Vente,1256354.5,49.26,0.0,0,0,2012,25504.557450263907,14
+ANO000608,2023-08-17,appartement moderne rabat,Rabat,Agdal,Appartement,Vente,2030740.75,79.38,1.0,1,1,1999,25582.52393550013,27
+ANO000153,2024-10-16,appartement moderne fès,Fès,Zouagha,Appartement,Vente,537156.36,59.12,1.0,1,8,1991,9085.865358592693,35
+ANO000720,2024-09-12,beau appartement agadir,Agadir,Talborjt,Appartement,Vente,511874.19,117.04,2.0,2,1,2014,4373.497863978127,12
+ANO000965,2023-12-08,villa moderne fès,Fès,Medina,Villa,Location,180.0,267.23,5.0,2,0,2007,0.6735770684429143,19
+ANO000532,2023-02-04,beau appartement meknès,Meknès,Hamria,Appartement,Location,9446.3,25.93,2.0,2,0,2001,364.30003856536825,25
+ANO000544,2024-02-12,beau appartement oujda,Oujda,Hay Qods,Appartement,Vente,652332.84,97.12,3.0,2,2,2003,6716.771416803953,23
+ANO000172,2023-07-15,beau appartement casablanca,Casablanca,Californie,Appartement,Location,1764.37,70.58,2.0,1,2,2011,24.99815811844715,15
+ANO001227,2024-07-04,villa moderne tétouan,Tétouan,Inconnu,Villa,Location,11183.41,243.3,5.0,2,0,2001,45.965515824085486,25
+ANO000102,2023-08-24,appartement à location - tanger,Tanger,Centre Ville,Appartement,Location,8976.59,84.48,2.0,1,1,2010,106.25698390151514,16
+ANO000947,2023-05-29,appartement à vente - marrakech,Marrakech,Gueliz,Appartement,Vente,816253.63,81.02,3.0,2,7,2012,10074.717724018761,14
+ANO000946,2024-05-29,appartement à location - oujda,Oujda,Inconnu,Appartement,Location,2056.08,132.6,3.0,2,2,2023,15.505882352941176,3
+ANO000155,2024-09-20,bureau 128m² hay qods,Oujda,Hay Qods,Bureau,Vente,920109.8,128.56,0.0,0,3,2011,7157.04573739888,15
+ANO000755,2024-11-11,beau appartement casablanca,Casablanca,Maarif,Appartement,Vente,2494312.88,58.22,2.0,1,2,2010,42842.8869804191,16
+ANO000371,2023-07-28,terrain à vente - marrakech,Marrakech,Hivernage,Terrain,Vente,742795.28,326.09,0.0,0,0,2016,2277.884265080193,10
+ANO000518,2023-02-23,appartement moderne meknès,Meknès,Inconnu,Appartement,Location,2102.24,63.05,2.0,2,0,2003,33.342426645519424,23
+ANO001464,2023-01-28,beau terrain rabat,Rabat,Hay Riad,Terrain,Vente,975589.83,361.79,0.0,0,0,2012,2696.563835374112,14
+ANO001497,2023-09-10,beau bureau meknès,Meknès,Ville Nouvelle,Bureau,Location,6209.83,120.05,0.0,0,1,2013,51.727030403998334,13
+ANO000276,2023-10-24,beau villa marrakech,Marrakech,Medina,Villa,Vente,2926692.24,376.37,3.0,1,0,2005,7776.103940271541,21
+ANO000058,2024-07-23,terrain à location - fès,Fès,Medina,Terrain,Location,2221.03,290.75,0.0,0,0,2005,7.63896818572657,21
+ANO000079,2024-01-15,villa moderne fès,Fès,Ville Nouvelle,Villa,Vente,3271972.04,300.71,3.0,2,0,1969,10880.822187489608,57
+ANO000724,2023-10-12,beau appartement tanger,Tanger,Inconnu,Appartement,Vente,605963.0,109.68,2.0,1,1,2009,5524.826768781911,17
+ANO000034,2024-05-17,appartement à vente - rabat,Rabat,Ocean,Appartement,Vente,521849.54,49.62,3.0,1,2,1993,10516.919387343813,33
+ANO000723,2024-02-12,beau villa fès,Fès,Zouagha,Villa,Location,19134.85,149.39,5.0,2,0,1996,128.08655197804404,30
+ANO000898,2023-09-27,terrain moderne tanger,Tanger,Iberia,Terrain,Location,2907.1,295.28,0.0,0,0,2008,9.845231644540775,18
+ANO001322,2024-11-20,beau villa oujda,Oujda,Hay Qods,Villa,Vente,2584419.84,201.34,6.0,4,0,2012,12836.09734776994,14
+ANO001446,2024-12-11,beau appartement casablanca,Casablanca,Bourgogne,Appartement,Vente,472531.35,43.47,2.0,2,0,2007,10870.286404416838,19
+ANO000652,2023-05-19,beau bureau tétouan,Tétouan,M'Diq,Bureau,Vente,938493.46,96.17,0.0,0,0,2020,9758.692523656026,6
+ANO001211,2023-11-04,terrain moderne meknès,Meknès,Hamria,Terrain,Vente,978932.34,223.89,0.0,0,0,2008,4372.380812005896,18
+ANO000305,2024-08-10,appartement à vente - marrakech,Marrakech,Targa,Appartement,Vente,579926.04,124.44,1.0,1,2,2009,4660.2864030858245,17
+ANO001304,2024-12-20,villa à vente - kenitra,Kenitra,Centre,Villa,Vente,4489994.3675,136.78,5.0,2,0,2011,32826.39543427401,15
+ANO000581,2023-07-13,villa moderne casablanca,Casablanca,Bourgogne,Villa,Vente,2147775.39,236.49,3.0,1,0,2001,9081.886718254473,25
+ANO001237,2024-05-16,appartement 85m² marrakech,Marrakech,Inconnu,Appartement,Vente,2169626.74,85.99,2.0,1,0,2009,25231.151761832774,17
+ANO000582,2023-07-17,appartement moderne marrakech,Marrakech,Hivernage,Appartement,Location,9859.01,61.82,3.0,2,2,2011,159.47929472662568,15
+ANO000797,2024-06-08,beau villa tétouan,Tétouan,M'Diq,Villa,Vente,2645099.21,332.82,4.0,2,0,2010,7947.536836728562,16
+ANO001019,2023-07-27,villa moderne tétouan,Tétouan,Inconnu,Villa,Vente,3067468.29,181.46,4.0,2,0,2010,16904.377218119695,16
+ANO000808,2024-03-13,villa 231m² ville nouvelle,Fès,Ville Nouvelle,Villa,Vente,2784795.0,231.65,5.0,2,0,1999,12021.562702352687,27
+ANO001004,2023-01-17,beau bureau marrakech,Marrakech,Inconnu,Bureau,Vente,1011550.14,116.25,0.0,0,7,2009,8701.506580645162,17
+ANO000298,2023-10-31,bureau à vente - meknès,Meknès,Inconnu,Bureau,Vente,1402909.61,162.67,0.0,0,5,2009,8624.267596975473,17
+ANO000290,2023-04-13,appartement moderne tétouan,Tétouan,Centre,Appartement,Vente,590134.81,101.46,3.0,2,4,2024,5816.428247585256,2
+ANO000236,2023-04-19,beau villa tétouan,Tétouan,M'Diq,Villa,Vente,2503004.98,147.57,4.0,3,0,2024,16961.47577420885,2
+ANO000484,2024-10-29,beau appartement agadir,Agadir,Inconnu,Appartement,Location,8034.03,92.72,3.0,2,0,2023,86.64829594477997,3
+ANO000460,2023-01-27,appartement moderne meknès,Meknès,Inconnu,Appartement,Vente,674788.56,69.86,1.0,1,0,2024,9659.154881190954,2
+ANO001273,2023-03-19,appartement moderne rabat,Rabat,Hay Riad,Appartement,Vente,504061.94,81.91,1.0,1,2,1994,6153.851056037114,32
+ANO000613,2024-02-12,beau appartement kenitra,Kenitra,Inconnu,Appartement,Vente,1542509.52,87.71,2.0,1,5,2009,17586.472694105578,17
+ANO000527,2023-02-15,appartement moderne tétouan,Tétouan,Centre,Appartement,Vente,461849.01,64.74,2.0,2,0,2011,7133.905004633921,15
+ANO000669,2023-06-16,appartement moderne tétouan,Tétouan,Centre,Appartement,Vente,322766.24,90.33,2.0,2,3,2010,3573.189859404406,16
+ANO000595,2024-03-03,beau appartement casablanca,Casablanca,Inconnu,Appartement,Vente,369433.56,104.0,2.0,1,1,2001,3552.2457692307694,25
+ANO000036,2023-01-03,appartement 132m² meknès,Meknès,Inconnu,Appartement,Vente,598486.1,132.15,1.0,1,2,2011,4528.839197881195,15
+ANO000045,2023-01-30,appartement moderne casablanca,Casablanca,Maarif,Appartement,Vente,422523.55,96.84,3.0,1,3,1986,4363.109768690623,40
+ANO000304,2023-11-21,villa à vente - fès,Fès,Medina,Villa,Vente,3281627.36,225.38,6.0,3,0,2003,14560.419558079688,23
+ANO001498,2024-08-03,appartement 70m² fès,Fès,Inconnu,Appartement,Vente,435091.73,70.27,2.0,1,2,1993,6191.71381813007,33
+ANO000016,2023-10-11,beau appartement casablanca,Casablanca,Anfa,Appartement,Vente,1712062.32,73.48,4.0,2,3,2015,23299.704953728906,11
+ANO000475,2023-12-27,villa moderne fès,Fès,Inconnu,Villa,Location,8070.09,182.86,3.0,2,0,1984,44.132615115388816,42
+ANO001325,2024-03-18,appartement 87m² hay essalam,Kenitra,Hay Essalam,Appartement,Location,8556.1,87.17,1.0,1,2,2012,98.15418148445566,14
+ANO001114,2024-09-27,beau bureau fès,Fès,Ville Nouvelle,Bureau,Vente,1918544.33,148.24,0.0,0,0,2002,12942.150094441446,24
+ANO001469,2024-11-16,terrain 401m² centre ville,Tanger,Centre Ville,Terrain,Vente,762447.67,401.63,0.0,0,0,2009,1898.38326320245,17
+ANO000252,2023-10-26,terrain 186m² hay qods,Oujda,Hay Qods,Terrain,Vente,1116092.54,186.07,0.0,0,0,2024,5998.240124684259,2
+ANO000182,2024-09-26,beau appartement tétouan,Tétouan,Inconnu,Appartement,Vente,722988.23,435.16499999999996,3.0,2,3,2010,1661.4117173945515,16
+ANO001408,2024-10-26,beau appartement casablanca,Casablanca,Bourgogne,Appartement,Vente,651372.93,84.86,3.0,1,0,2017,7675.85352345039,9
+ANO001210,2023-06-05,beau bureau kenitra,Kenitra,Centre,Bureau,Vente,1505611.91,58.29,0.0,0,0,2004,25829.6776462515,22
+ANO001289,2024-03-07,villa à vente - oujda,Oujda,Hay Qods,Villa,Vente,2014071.06,191.72,5.0,2,0,2011,10505.273628207804,15
+ANO000691,2023-05-21,terrain moderne fès,Fès,Inconnu,Terrain,Vente,1089619.25,435.16499999999996,0.0,0,0,2001,2503.9220755345677,25
+ANO000429,2023-02-05,appartement moderne rabat,Rabat,Ocean,Appartement,Location,1822.73,51.72,2.0,2,3,1972,35.2422660479505,54
+ANO001301,2023-04-01,bureau à vente - tanger,Tanger,Iberia,Bureau,Vente,977552.5,114.8,0.0,0,3,2010,8515.26567944251,16
+ANO000156,2024-02-07,beau appartement tétouan,Tétouan,M'Diq,Appartement,Vente,523483.65,100.35,3.0,1,1,2016,5216.578475336323,10
+ANO001389,2023-10-16,beau appartement tanger,Tanger,Malabata,Appartement,Vente,498067.13,104.85,3.0,1,2,2007,4750.282594182166,19
+ANO000810,2023-12-06,beau terrain tanger,Tanger,Inconnu,Terrain,Location,3125.37,434.92,0.0,0,0,2007,7.186080198657224,19
+ANO001158,2024-09-26,beau appartement meknès,Meknès,Hamria,Appartement,Location,2161.18,86.31,3.0,2,4,2001,25.0397404703974,25
+ANO001432,2024-01-10,appartement à vente - kenitra,Kenitra,Inconnu,Appartement,Vente,524983.81,115.17,4.0,2,0,1997,4558.3381957106885,29
+ANO001133,2023-12-08,appartement 122m² ocean,Rabat,Ocean,Appartement,Location,2442.68,122.23,2.0,1,2,2024,19.98429190869672,2
+ANO000993,2024-05-22,terrain moderne rabat,Rabat,Ocean,Terrain,Location,4716.45,435.16499999999996,0.0,0,0,2008,10.838302712764124,18
+ANO000255,2023-09-17,villa à vente - casablanca,Casablanca,Non Spécifié,Villa,Vente,4489994.3675,242.32,4.0,2,0,2017,18529.194319494884,9
+ANO000238,2024-12-07,appartement moderne agadir,Agadir,Hay Mohammadi,Appartement,Vente,538394.43,71.38,2.0,2,0,2013,7542.651022695434,13
+ANO000748,2024-11-04,terrain 537m² non spécifié,Casablanca,Non Spécifié,Terrain,Vente,975323.89,435.16499999999996,0.0,0,0,1976,2241.273746739743,50
+ANO001016,2023-01-14,terrain moderne tanger,Tanger,Inconnu,Terrain,Vente,185017.62,435.16499999999996,0.0,0,0,2007,425.1665919823515,19
+ANO000686,2023-12-12,appartement à vente - tanger,Tanger,Inconnu,Appartement,Vente,1672296.86,73.09,2.0,1,3,2016,22879.967984676427,10
+ANO000035,2024-07-25,appartement à vente - meknès,Meknès,Inconnu,Appartement,Vente,508874.26,64.94,4.0,2,3,2009,7836.068062827226,17
+ANO000335,2024-10-26,beau terrain marrakech,Marrakech,Targa,Terrain,Vente,817889.11,222.37,0.0,0,0,2015,3678.0550883662363,11
+ANO000361,2023-01-24,appartement à location - casablanca,Casablanca,Anfa,Appartement,Location,7442.16,76.27,1.0,1,0,1995,97.5765045234037,31
+ANO000127,2024-04-05,appartement 64m² talborjt,Agadir,Talborjt,Appartement,Location,11503.68,64.79,2.0,2,0,2003,177.5533261305757,23
+ANO000822,2023-05-02,beau terrain kenitra,Kenitra,Centre,Terrain,Location,1714.81,404.3,0.0,0,0,2017,4.241429631461785,9
+ANO001291,2024-11-18,appartement à vente - casablanca,Casablanca,Maarif,Appartement,Vente,1443911.23,88.94,3.0,2,5,1983,16234.666404317517,43
+ANO000831,2024-07-12,villa à vente - rabat,Rabat,Inconnu,Villa,Vente,2193081.13,194.82,4.0,2,0,1992,11256.960938302022,34
+ANO001072,2023-11-03,beau villa kenitra,Kenitra,Centre,Villa,Vente,2961619.31,308.85,4.0,3,0,2024,9589.183454751497,2
+ANO000972,2023-08-28,villa moderne fès,Fès,Ville Nouvelle,Villa,Vente,2578960.92,304.84,4.0,3,0,2024,8460.047631544418,2
+ANO000933,2024-04-12,beau appartement fès,Fès,Ville Nouvelle,Appartement,Vente,2229251.13,40.35,3.0,1,0,1994,55247.859479553896,32
+ANO000096,2023-04-26,villa moderne fès,Fès,Inconnu,Villa,Location,4895.82,237.86,5.0,3,0,2008,20.58277978642899,18
+ANO001150,2024-08-20,appartement moderne fès,Fès,Inconnu,Appartement,Vente,453404.02,75.31,3.0,1,2,1993,6020.5021909440975,33
+ANO000983,2024-03-05,appartement moderne tanger,Tanger,Malabata,Appartement,Vente,560225.13,15.0,2.0,1,6,2008,37348.342,18
+ANO000360,2024-07-11,appartement 122m² tétouan,Tétouan,Inconnu,Appartement,Vente,1828753.94,122.52,3.0,2,2,2016,14926.166666666666,10
+ANO000889,2024-04-19,appartement moderne oujda,Oujda,Inconnu,Appartement,Vente,605584.76,50.82,2.0,1,0,2016,11916.268398268398,10
+ANO001111,2024-03-29,appartement à vente - casablanca,Casablanca,Hay Mohammadi,Appartement,Vente,659652.59,46.36,2.0,2,0,2023,14228.916954270922,3
+ANO001146,2024-04-30,beau appartement oujda,Oujda,Hay Qods,Appartement,Vente,2355614.85,99.34,3.0,2,0,2011,23712.65200322126,15
+ANO000979,2024-12-14,terrain moderne kenitra,Kenitra,Hay Essalam,Terrain,Vente,1062814.04,435.16499999999996,0.0,0,0,2005,2442.3242678064644,21
+ANO000483,2023-09-18,villa 296m² agdal,Rabat,Agdal,Villa,Vente,4489994.3675,296.91,5.0,2,0,2018,15122.40870128995,8
+ANO001145,2024-02-08,appartement 82m² malabata,Tanger,Malabata,Appartement,Location,2450.68,82.55,2.0,1,0,2010,29.687219866747427,16
+ANO001308,2023-03-27,villa moderne kenitra,Kenitra,Inconnu,Villa,Vente,4489994.3675,222.29,6.0,4,0,1997,20198.81401547528,29
+ANO000609,2024-05-19,villa 285m² centre,Tétouan,Centre,Villa,Location,9137.31,285.36,5.0,2,0,2001,32.020290159798144,25
+ANO000900,2024-12-30,bureau moderne agadir,Agadir,Centre,Bureau,Vente,675112.32,144.88,0.0,0,4,2020,4659.803423522915,6
+ANO001413,2024-10-12,beau appartement meknès,Meknès,Hamria,Appartement,Location,2888.84,76.32,3.0,1,7,2021,37.85167714884697,5
+ANO001033,2023-03-18,beau bureau oujda,Oujda,Inconnu,Bureau,Vente,1616689.87,143.34,0.0,0,0,2008,11278.707060136738,18
+ANO000567,2024-02-08,terrain 321m² tanger,Tanger,Inconnu,Terrain,Location,3816.69,321.55,0.0,0,0,2012,11.869662571917276,14
+ANO000103,2023-08-28,appartement 70m² centre,Kenitra,Centre,Appartement,Location,2813.28,70.21,2.0,2,1,2014,40.069505768409066,12
+ANO000496,2023-07-09,appartement à vente - kenitra,Kenitra,Inconnu,Appartement,Vente,2373036.33,49.54,1.0,1,0,1995,47901.4196608801,31
+ANO000026,2024-07-13,appartement à vente - tétouan,Tétouan,M'Diq,Appartement,Vente,648628.3,87.18,2.0,2,6,2007,7440.104381738931,19
+ANO001495,2024-03-28,appartement à vente - oujda,Oujda,Centre,Appartement,Vente,448581.52,98.83,2.0,2,2,2011,4538.92057067692,15
+ANO001209,2024-06-05,beau appartement marrakech,Marrakech,Targa,Appartement,Vente,777732.04,61.3,2.0,1,2,2003,12687.308972267538,23
+ANO000212,2024-07-26,beau appartement tétouan,Tétouan,M'Diq,Appartement,Location,1995.1,12.0,2.0,1,2,1996,166.25833333333333,30
+ANO000314,2023-07-21,villa 147m² ocean,Rabat,Ocean,Villa,Vente,4489994.3675,147.58,4.0,1,0,2013,30424.138551971806,13
+ANO001228,2024-06-28,beau bureau casablanca,Casablanca,Ain Diab,Bureau,Location,4170.35,127.15,0.0,0,6,2018,32.79866299646088,8
+ANO001105,2024-05-21,appartement à location - agadir,Agadir,Inconnu,Appartement,Location,3201.3,59.63,4.0,3,5,2007,53.6860640617139,19
+ANO000526,2024-05-21,appartement 44m² hivernage,Marrakech,Hivernage,Appartement,Vente,545723.02,44.62,3.0,2,0,2019,12230.457642312866,7
+ANO000363,2023-05-14,appartement moderne oujda,Oujda,Centre,Appartement,Vente,673634.01,90.97,2.0,2,10,2007,7405.012751456525,19
+ANO000821,2024-10-17,beau villa oujda,Oujda,Hay Qods,Villa,Vente,2237977.63,309.41,4.0,2,0,2013,7233.04880255971,13
+ANO000611,2023-12-19,appartement 90m² tanger,Tanger,Inconnu,Appartement,Vente,634985.73,90.83,2.0,2,1,2017,6990.925134867334,9
+ANO000222,2023-07-08,bureau moderne casablanca,Casablanca,Anfa,Bureau,Location,3930.52,91.49,0.0,0,1,2001,42.961197945130614,25
+ANO000108,2023-10-30,beau appartement marrakech,Marrakech,Hivernage,Appartement,Location,2485.68,64.54,2.0,2,2,2009,38.51378989773783,17
+ANO000386,2023-06-30,terrain 217m² talborjt,Agadir,Talborjt,Terrain,Vente,1102945.13,217.42,0.0,0,0,2024,5072.87797810689,2
+ANO001485,2023-02-10,villa moderne rabat,Rabat,Hay Riad,Villa,Vente,2774836.01,273.73,5.0,3,0,2019,10137.127863222882,7
+ANO000225,2023-10-21,bureau à location - oujda,Oujda,Inconnu,Bureau,Location,4251.7,435.16499999999996,0.0,0,3,1998,9.770317006193054,28
+ANO000757,2023-02-20,appartement 82m² californie,Casablanca,Californie,Appartement,Vente,489498.42,82.96,1.0,1,1,2005,5900.414898746384,21
+ANO001453,2024-07-22,appartement à vente - fès,Fès,Ville Nouvelle,Appartement,Vente,577244.14,76.9,3.0,1,0,2008,7506.425747724317,18
+ANO000872,2023-08-07,appartement 99m² meknès,Meknès,Inconnu,Appartement,Location,7989.57,99.97,4.0,2,2,2015,79.91967590277083,11
+ANO000964,2023-10-29,appartement à vente - oujda,Oujda,Hay Qods,Appartement,Vente,595958.68,88.53,2.0,2,2,1992,6731.714447080087,34
+ANO001006,2023-04-29,appartement 47m² meknès,Meknès,Inconnu,Appartement,Vente,674605.46,47.02,2.0,1,0,1987,14347.202467035302,39
+ANO001459,2024-09-02,appartement à location - tanger,Tanger,Malabata,Appartement,Location,2677.33,101.15,3.0,1,3,1991,26.46890756302521,35
+ANO001367,2024-10-12,beau bureau agadir,Agadir,Centre,Bureau,Vente,1147132.26,122.89,0.0,0,6,1997,9334.626576613231,29
+ANO000435,2023-08-23,bureau à vente - agadir,Agadir,Talborjt,Bureau,Vente,1130016.1,89.77,0.0,0,3,2014,12587.90353124652,12
+ANO000663,2023-05-25,beau terrain tanger,Tanger,Inconnu,Terrain,Vente,4489994.3675,361.94,0.0,0,0,2004,12405.35549400453,22
+ANO000202,2023-03-21,villa moderne kenitra,Kenitra,Centre,Villa,Vente,4489994.3675,283.07,5.0,2,0,2024,15861.781070053343,2
+ANO000865,2024-10-08,appartement moderne kenitra,Kenitra,Centre,Appartement,Vente,544861.19,86.45,4.0,2,7,2009,6302.616425679583,17
+ANO000367,2023-06-19,villa moderne casablanca,Casablanca,Anfa,Villa,Vente,2658163.84,277.72,4.0,2,0,2014,9571.380671179604,12
+ANO001032,2023-06-12,villa 180m² meknès,Meknès,Inconnu,Villa,Vente,4489994.3675,180.89,3.0,2,0,2009,24821.683716623364,17
+ANO000151,2023-06-11,villa moderne meknès,Meknès,Ville Nouvelle,Villa,Vente,4489994.3675,326.41,5.0,2,0,2002,13755.688758003736,24
+ANO000515,2023-10-24,appartement à location - agadir,Agadir,Centre,Appartement,Location,10658.01,73.57,3.0,2,2,2011,144.86896832948213,15
+ANO001122,2023-10-02,villa à vente - marrakech,Marrakech,Inconnu,Villa,Vente,1522276.25,193.28,4.0,2,0,2024,7876.015366307947,2
+ANO000485,2023-11-23,beau appartement tétouan,Tétouan,M'Diq,Appartement,Vente,2096301.27,150.04,3.0,2,2,2014,13971.616035723808,12
+ANO000224,2024-08-28,villa moderne tétouan,Tétouan,Inconnu,Villa,Vente,2745753.43,349.69,4.0,2,0,1993,7851.964397037376,33
+ANO000634,2024-07-15,beau villa meknès,Meknès,Hamria,Villa,Vente,2052259.84,305.76,4.0,2,0,2007,6711.9958137101,19
+ANO000857,2024-05-05,beau villa rabat,Rabat,Souissi,Villa,Vente,2629225.56,231.23,6.0,4,0,2000,11370.607447130564,26
+ANO000896,2023-11-10,appartement moderne tétouan,Tétouan,Inconnu,Appartement,Vente,587938.71,96.73,2.0,1,2,1997,6078.142355008787,29
+ANO000419,2023-12-01,villa à vente - meknès,Meknès,Hamria,Villa,Vente,4489994.3675,153.23,6.0,4,0,2023,29302.3191770541,3
+ANO000823,2024-11-17,villa moderne fès,Fès,Medina,Villa,Location,7273.43,253.04,3.0,2,0,2010,28.744190641795765,16
+ANO001257,2024-03-02,villa 205m² hassan,Rabat,Hassan,Villa,Vente,2532351.37,205.77,4.0,3,0,2015,12306.708315109103,11
+ANO001458,2023-09-22,appartement à vente - fès,Fès,Zouagha,Appartement,Vente,484474.98,57.7,3.0,2,5,2002,8396.446793760831,24
+ANO000280,2023-10-01,appartement à location - rabat,Rabat,Ocean,Appartement,Location,6402.63,109.61,2.0,1,1,1996,58.41282729677949,30
+ANO000552,2023-10-19,beau appartement meknès,Meknès,Ville Nouvelle,Appartement,Location,7434.93,93.46,2.0,1,4,2007,79.55200085598118,19
+ANO000963,2023-06-18,appartement 119m² agadir,Agadir,Inconnu,Appartement,Location,1947.4,119.71,2.0,2,7,2006,16.267646813131737,20
+ANO000885,2023-09-08,villa à vente - casablanca,Casablanca,Inconnu,Villa,Vente,2455396.04,332.45,4.0,2,0,1990,7385.760385020304,36
+ANO000904,2024-06-27,beau bureau fès,Fès,Medina,Bureau,Vente,1825365.34,87.26,0.0,0,8,2022,20918.695163878067,4
+ANO001366,2023-09-01,appartement 99m² m'diq,Tétouan,M'Diq,Appartement,Vente,426165.37,99.89,2.0,2,4,2005,4266.346681349484,21
+ANO000749,2023-01-28,beau appartement rabat,Rabat,Ocean,Appartement,Vente,744065.51,87.61,3.0,1,0,1986,8492.92900353841,40
+ANO001244,2023-06-27,beau terrain tanger,Tanger,Centre Ville,Terrain,Vente,105156.84,402.96,0.0,0,0,2003,260.9609886837403,23
+ANO001238,2023-12-18,appartement moderne casablanca,Casablanca,Ain Diab,Appartement,Vente,1473673.67,92.03,2.0,1,5,2003,16012.970444420296,23
+ANO001281,2023-07-29,villa à vente - agadir,Agadir,Centre,Villa,Vente,1892838.43,193.22,6.0,4,0,2017,9796.28625401097,9
+ANO000977,2024-05-31,appartement 109m² kenitra,Kenitra,Inconnu,Appartement,Location,10524.99,109.64,3.0,1,0,2016,95.99589565851879,10
+ANO000398,2023-04-08,appartement moderne meknès,Meknès,Hamria,Appartement,Location,1559.67,69.97,2.0,2,6,2012,22.290553094183224,14
+ANO001438,2024-04-06,beau appartement marrakech,Marrakech,Gueliz,Appartement,Location,1362.06,97.37,2.0,1,2,2009,13.988497483824585,17
+ANO001390,2023-06-06,appartement 109m² kenitra,Kenitra,Inconnu,Appartement,Vente,520433.99,109.66,2.0,1,0,2004,4745.887196790079,22
+ANO000370,2024-05-31,appartement à vente - meknès,Meknès,Ville Nouvelle,Appartement,Vente,423590.13,69.41,2.0,2,2,2024,6102.7248235124625,2
+ANO000487,2024-11-18,appartement à location - rabat,Rabat,Inconnu,Appartement,Location,2819.08,101.83,3.0,1,2,1997,27.684179514877737,29
+ANO001286,2024-07-04,appartement moderne rabat,Rabat,Hassan,Appartement,Vente,531844.09,50.11,3.0,1,5,2008,10613.532029535023,18
+ANO000119,2023-09-16,beau appartement marrakech,Marrakech,Targa,Appartement,Location,2190.87,59.94,4.0,2,4,2009,36.55105105105105,17
+ANO000966,2024-10-19,beau appartement kenitra,Kenitra,Inconnu,Appartement,Vente,1021148.52,32.9,2.0,2,0,2009,31037.948936170214,17
+ANO001218,2024-02-01,terrain 353m² hay mohammadi,Agadir,Hay Mohammadi,Terrain,Vente,965239.27,353.37,0.0,0,0,2003,2731.5257944930245,23
+ANO001360,2023-07-03,beau villa kenitra,Kenitra,Hay Essalam,Villa,Vente,1196271.57,218.93,8.5,13,0,2007,5464.1737998447,19
+ANO001118,2023-10-05,villa à vente - meknès,Meknès,Ville Nouvelle,Villa,Vente,4489994.3675,284.27,3.0,1,0,2010,15794.823117106976,16
+ANO000507,2024-06-01,appartement à vente - oujda,Oujda,Centre,Appartement,Vente,427097.58,131.35,2.0,2,5,2019,3251.5993909402364,7
+ANO000548,2023-06-04,beau bureau casablanca,Casablanca,Inconnu,Bureau,Vente,1764888.22,116.81,0.0,0,7,2006,15109.050766201522,20
+ANO000807,2023-03-06,appartement 51m² centre,Oujda,Centre,Appartement,Location,2387.53,51.84,2.0,1,1,2011,46.05574845679013,15
+ANO000018,2023-09-12,appartement 68m² talborjt,Agadir,Talborjt,Appartement,Vente,503790.13,68.08,2.0,1,1,2014,7399.972532314924,12
+ANO000425,2023-07-20,beau villa casablanca,Casablanca,Ain Diab,Villa,Location,6615.37,224.69,5.0,2,0,2018,29.442209266099958,8
+ANO000678,2023-01-24,villa à vente - tétouan,Tétouan,Inconnu,Villa,Vente,1713226.9,288.11,4.0,2,0,2014,5946.433306723126,12
+ANO000796,2023-08-17,appartement moderne kenitra,Kenitra,Hay Essalam,Appartement,Vente,458980.56,79.24,2.0,2,3,2002,5792.283695103483,24
+ANO001181,2023-09-03,beau appartement meknès,Meknès,Hamria,Appartement,Vente,589702.16,121.28,2.0,1,3,2009,4862.3199208443275,17
+ANO001262,2023-01-10,terrain à location - meknès,Meknès,Inconnu,Terrain,Location,1793.32,355.72,0.0,0,0,2005,5.041380861351624,21
+ANO001204,2023-04-06,appartement à vente - tétouan,Tétouan,M'Diq,Appartement,Vente,30000.0,85.85,2.0,2,4,2010,349.4467093768201,16
+ANO000394,2023-02-02,villa moderne marrakech,Marrakech,Medina,Villa,Location,17378.46,264.39,4.0,2,0,2009,65.73039827527516,17
+ANO000284,2024-05-24,bureau moderne marrakech,Marrakech,Gueliz,Bureau,Vente,987601.22,95.07,0.0,0,0,2005,10388.147891027664,21
+ANO000535,2023-04-12,beau appartement fès,Fès,Ville Nouvelle,Appartement,Vente,472484.3,65.02,2.0,1,6,1992,7266.753306674869,34
+ANO001371,2023-08-17,appartement moderne tanger,Tanger,Iberia,Appartement,Vente,687523.62,65.57,3.0,2,3,2022,10485.338111941437,4
+ANO000066,2023-02-10,beau villa tanger,Tanger,Inconnu,Villa,Vente,2392658.69,179.29,5.0,2,0,2011,13345.18762898098,15
+ANO000758,2024-08-13,villa à vente - meknès,Meknès,Inconnu,Villa,Vente,1956385.72,195.94,5.0,3,0,2009,9984.616311115647,17
+ANO001235,2023-01-31,beau appartement oujda,Oujda,Inconnu,Appartement,Location,6533.89,64.08,3.0,1,3,2011,101.96457553058677,15
+ANO000422,2023-05-31,villa 263m² tétouan,Tétouan,Inconnu,Villa,Location,18475.96,263.55,6.0,4,0,1998,70.10419275279833,28
+ANO000251,2024-02-08,villa 141m² tétouan,Tétouan,Inconnu,Villa,Vente,4489994.3675,141.87,4.0,2,0,2010,31648.65276309297,16
+ANO001315,2023-12-19,bureau à location - fès,Fès,Medina,Bureau,Location,3844.84,24.39,0.0,0,4,1993,157.640016400164,33
+ANO000340,2023-09-24,appartement moderne rabat,Rabat,Hassan,Appartement,Location,1967.73,76.99,4.0,3,2,2006,25.558254318742694,20
+ANO000243,2023-02-25,bureau 133m² centre ville,Tanger,Centre Ville,Bureau,Location,120.0,133.9,0.0,0,5,2005,0.8961911874533234,21
+ANO000846,2024-01-08,villa moderne oujda,Oujda,Hay Qods,Villa,Vente,2052455.04,328.07,6.0,3,0,2017,6256.149724144238,9
+ANO000369,2023-11-11,beau villa meknès,Meknès,Hamria,Villa,Vente,2754091.41,166.81,4.0,3,0,2014,16510.349559378934,12
+ANO000962,2024-02-29,appartement à location - casablanca,Casa,Californie,Appartement,Location,2419.69,16.31,2.0,1,3,1992,148.35622317596568,34
+ANO001119,2024-08-10,appartement moderne marrakech,Marrakech,Targa,Appartement,Vente,478742.63,80.86,2.0,2,1,2010,5920.636037595845,16
+ANO000024,2024-03-29,appartement moderne tétouan,Tétouan,Inconnu,Appartement,Location,1890.34,94.03,2.0,2,4,2022,20.10358396256514,4
+ANO001170,2023-01-05,villa 290m² marrakech,Marrakech,Inconnu,Villa,Vente,2169498.01,290.02,4.0,3,0,2005,7480.511723329425,21
+ANO001023,2024-07-08,appartement à vente - agadir,Agadir,Hay Mohammadi,Appartement,Vente,760591.97,85.46,1.0,1,0,2011,8899.976246197051,15
+ANO000707,2024-06-09,appartement moderne casablanca,Casablanca,Maarif,Appartement,Vente,242519.96,80.22,3.0,2,2,2024,3023.185739217153,2
+ANO000405,2023-06-05,appartement moderne meknès,Meknès,Hamria,Appartement,Location,6850.55,107.37,1.0,1,2,2007,63.80320387445283,19
+ANO000234,2024-05-12,villa moderne tanger,Tanger,Inconnu,Villa,Vente,4489994.3675,208.18,5.0,2,0,2018,21567.846899317898,8
+ANO000403,2024-11-04,appartement à location - agadir,Agadir,Centre,Appartement,Location,1863.04,68.43,4.0,2,1,1998,27.225485897997952,28
+ANO000812,2024-01-17,villa à vente - kenitra,Kenitra,Centre,Villa,Vente,2112822.87,268.02,6.0,3,0,2007,7883.079135885383,19
+ANO000430,2024-12-05,appartement moderne rabat,Rabat,Agdal,Appartement,Vente,610958.96,57.42,3.0,2,2,1967,10640.176941832113,59
+ANO000639,2024-03-08,appartement 71m² tétouan,Tétouan,Inconnu,Appartement,Location,1335.49,71.43,1.0,1,1,2003,18.696486070278592,23
+ANO000137,2024-10-27,villa 291m² souissi,Rabat,Souissi,Villa,Location,9040.59,291.16,4.0,3,0,2010,31.050247286715205,16
+ANO000978,2023-05-18,villa à vente - fès,Fès,Medina,Villa,Vente,1972230.24,178.86,5.0,2,0,2014,11026.670244884266,12
+ANO001245,2023-11-01,villa moderne fès,Fès,Medina,Villa,Location,4763.02,261.61,4.0,3,0,2011,18.206567027254312,15
+ANO000771,2023-09-28,appartement 129m² talborjt,Agadir,Talborjt,Appartement,Vente,511519.88,129.88,3.0,1,2,2011,3938.403757314444,15
+ANO000534,2023-04-10,appartement à vente - tanger,Tanger,Iberia,Appartement,Vente,462639.65,80.43,2.0,1,7,2020,5752.078204650006,6
+ANO000441,2024-11-29,beau villa marrakech,Marrakech,Targa,Villa,Location,24339.9,292.38,3.0,1,0,2009,83.24748614816336,17
+ANO001151,2024-05-07,beau appartement kenitra,Kenitra,Inconnu,Appartement,Location,1970.73,53.62,1.0,1,3,2008,36.753636702722865,18
+ANO000179,2023-01-30,beau appartement marrakech,Marrakech,Targa,Appartement,Vente,471779.67,86.18,3.0,1,8,2003,5474.352169877001,23
+ANO000855,2023-12-20,beau bureau marrakech,Marrakech,Medina,Bureau,Location,3319.32,130.22,0.0,0,0,2002,25.490093687605594,24
+ANO001148,2023-01-27,beau appartement tanger,Tanger,Iberia,Appartement,Vente,1754350.97,88.52,4.0,3,4,2022,19818.69600090375,4
+ANO000075,2024-07-13,terrain 106m² medina,Fès,Medina,Terrain,Vente,1005878.06,106.47,0.0,0,0,2002,9447.525687987227,24
+ANO001313,2024-11-09,villa moderne kenitra,Kenitra,Centre,Villa,Vente,30000.0,143.38,3.0,1,0,2007,209.23420281768728,19
+ANO000851,2024-10-12,beau bureau marrakech,Marrakech,Medina,Bureau,Vente,565606.68,44.8,0.0,0,3,2024,12625.149107142859,2
+ANO000399,2024-04-06,appartement à vente - marrakech,Marrakech,Inconnu,Appartement,Vente,358840.75,96.01,2.0,1,2,2009,3737.535152588272,17
+ANO000530,2024-04-11,villa moderne fès,Fès,Ville Nouvelle,Villa,Vente,4489994.3675,183.79,4.0,3,0,2001,24430.0253958322,25
+ANO000194,2024-09-25,appartement moderne rabat,Rabat,Ocean,Appartement,Location,2749.0,93.46,3.0,2,4,1993,29.41365289963621,33
+ANO001373,2024-05-15,appartement à vente - tanger,Tanger,Iberia,Appartement,Vente,520876.15,37.75,2.0,2,3,2006,13798.043708609272,20
+ANO001104,2024-04-23,appartement moderne tétouan,Tétouan,M'Diq,Appartement,Location,2199.85,55.45,2.0,2,5,2013,39.672678088367896,13
+ANO000022,2023-10-18,appartement à location - kenitra,Kenitra,Inconnu,Appartement,Location,6086.07,105.31,2.0,1,9,2020,57.79194758332542,6
+ANO000400,2024-11-03,appartement à location - tanger,Tanger,Inconnu,Appartement,Location,8883.98,90.6,1.0,1,0,2020,98.05717439293598,6
+ANO000040,2023-02-22,bureau 165m² centre ville,Tanger,Centre Ville,Bureau,Vente,732528.78,165.71,0.0,0,0,2016,4420.546617584938,10
+ANO000908,2023-07-22,villa 165m² ville nouvelle,Meknès,Ville Nouvelle,Villa,Vente,1947126.65,165.29,5.0,3,0,2021,11780.0632222155,5
+ANO000524,2024-01-26,appartement à vente - oujda,Oujda,Centre,Appartement,Vente,1788378.93,104.86,2.0,2,3,1999,17054.920179286666,27
+ANO000945,2024-01-17,villa moderne kenitra,Kenitra,Hay Essalam,Villa,Vente,4489994.3675,8.0,4.0,2,0,2008,561249.2959375,18
+ANO001474,2024-08-20,beau appartement meknès,Meknès,Ville Nouvelle,Appartement,Vente,283798.27,119.24,3.0,1,1,2001,2380.059292183831,25
+ANO000542,2023-02-16,villa à vente - agadir,Agadir,Hay Mohammadi,Villa,Vente,1865927.96,399.86,5.0,2,0,2018,4666.453158605512,8
+ANO000892,2023-05-11,appartement à location - rabat,Rabat,Inconnu,Appartement,Location,7137.85,59.79,3.0,2,0,1970,119.38200367954508,56
+ANO000027,2023-09-24,appartement à location - meknès,Meknès,Ville Nouvelle,Appartement,Location,2244.05,35.31,2.0,1,4,2008,63.55281789861229,18
+ANO001213,2023-10-13,appartement à location - marrakech,Marrakech,Medina,Appartement,Location,7457.4,94.25,3.0,2,9,2009,79.1236074270557,17
+ANO001063,2023-05-19,appartement moderne marrakech,Marrakech,Targa,Appartement,Location,6085.14,107.34,3.0,2,2,2017,56.69032979318055,9
+ANO000206,2023-04-06,villa 258m² oujda,Oujda,Inconnu,Villa,Vente,4489994.3675,258.75,4.0,3,0,2015,17352.635236714974,11
+ANO001456,2024-02-09,beau villa tétouan,Tétouan,Inconnu,Villa,Vente,3248969.67,207.95,6.0,4,0,2010,15623.80221207021,16
+ANO000446,2023-07-15,appartement moderne tanger,Tanger,Malabata,Appartement,Vente,509549.68,69.66,2.0,1,0,2007,7314.810221073787,19
+ANO001452,2023-08-19,appartement à vente - meknès,Meknès,Inconnu,Appartement,Vente,349252.73,95.11,2.0,1,2,2009,3672.092629586794,17
+ANO001034,2023-02-03,terrain moderne fès,Fès,Ville Nouvelle,Terrain,Location,180.0,215.17,0.0,0,0,2012,0.8365478458892969,14
+ANO001496,2023-11-11,beau bureau meknès,Meknès,Hamria,Bureau,Vente,562097.62,136.83,0.0,0,0,2005,4107.999853833223,21
+ANO000358,2024-02-24,terrain à vente - oujda,Oujda,Inconnu,Terrain,Vente,943112.25,309.22,8.5,0,0,1999,3049.9717029946314,27
+ANO000175,2023-10-04,appartement 99m² centre,Tétouan,Centre,Appartement,Location,1881.94,99.26,3.0,1,4,2003,18.9597017932702,23
+ANO000546,2024-02-21,beau bureau kenitra,Kenitra,Hay Essalam,Bureau,Vente,1038540.61,81.8,0.0,0,6,2013,12696.095476772616,13
+ANO001327,2023-10-04,beau villa oujda,Oujda,Hay Qods,Villa,Location,9936.21,166.03,3.0,2,0,2020,59.845871228091305,6
+ANO000920,2024-01-23,terrain moderne agadir,Agadir,Inconnu,Terrain,Vente,30000.0,435.16499999999996,0.0,0,0,2014,68.93936782599704,12
+ANO000078,2024-09-21,appartement à vente - meknès,Meknès,Hamria,Appartement,Vente,575975.03,86.14,4.0,1,0,2004,6686.499071279313,22
+ANO000848,2024-11-03,terrain à vente - oujda,Oujda,Centre,Terrain,Vente,422448.53,273.96,0.0,0,0,2007,1542.0080668710764,19
+ANO000745,2023-07-11,beau terrain rabat,Rabat,Inconnu,Terrain,Vente,208968.85,407.11,0.0,0,0,1981,513.2982486305913,45
+ANO000302,2023-12-10,beau villa meknès,Meknès,Inconnu,Villa,Vente,2839225.93,265.29,4.0,2,0,2010,10702.348109615892,16
+ANO001419,2024-08-14,appartement moderne marrakech,Marrakech,Inconnu,Appartement,Vente,2093539.21,110.89,1.0,1,2,2009,18879.42294165389,17
+ANO001224,2023-04-01,villa 332m² californie,Casablanca,Californie,Villa,Location,9477.37,332.36,4.0,3,0,2013,28.515374894692503,13
+ANO000921,2023-11-13,appartement 64m² hassan,Rabat,Hassan,Appartement,Vente,625543.55,64.89,1.0,1,1,2013,9640.060872245338,13
+ANO000697,2024-09-04,appartement moderne fès,Fès,Inconnu,Appartement,Vente,1818700.64,121.31,2.0,1,1,2004,14992.174099414722,22
+ANO000404,2024-10-12,appartement à vente - fès,Fès,Inconnu,Appartement,Vente,2699830.7,53.9,3.0,1,1,1989,50089.62337662338,37
+ANO000143,2023-12-01,beau appartement fès,Fès,Medina,Appartement,Vente,1614030.62,102.15,2.0,2,0,2015,15800.59344101811,11
+ANO000840,2024-05-22,appartement moderne marrakech,Marrakech,Inconnu,Appartement,Vente,283683.96,79.26,1.0,1,2,2003,3579.1566994700984,23
+ANO000605,2024-01-25,appartement moderne meknès,Meknès,Hamria,Appartement,Location,10579.55,107.42,2.0,1,2,2007,98.48771178551479,19
+ANO000220,2024-07-27,beau appartement kenitra,Kenitra,Hay Essalam,Appartement,Vente,547104.99,89.95,2.0,1,8,2008,6082.323401889938,18
+ANO000426,2024-10-04,appartement moderne meknès,Meknès,Hamria,Appartement,Vente,567006.03,142.98,2.0,1,4,2013,3965.631766680655,13
+ANO001484,2023-03-12,villa à location - tanger,Tanger,Inconnu,Villa,Location,11793.42,210.4,4.0,2,0,2006,56.05237642585551,20
+ANO000015,2023-01-09,appartement 77m² kenitra,Kenitra,Inconnu,Appartement,Location,2144.49,77.47,2.0,1,2,1998,27.681554149993545,28
+ANO000163,2023-06-12,appartement moderne rabat,Rabat,Ocean,Appartement,Location,1889.65,57.96,3.0,1,1,2024,32.60265700483092,2
+ANO001081,2023-11-01,bureau 234m² non spécifié,Casablanca,Non Spécifié,Bureau,Vente,1204999.73,234.74,0.0,0,0,1974,5133.33786316776,52
+ANO000665,2024-10-09,villa moderne tétouan,Tétouan,Centre,Villa,Vente,4489994.3675,306.66,5.0,2,0,2012,14641.604276723405,14
+ANO001149,2023-09-04,appartement moderne tanger,Tanger,Iberia,Appartement,Location,2533.79,56.47,3.0,1,0,2009,44.869665309013634,17
+ANO000891,2024-06-21,villa à vente - rabat,Rabat,Ocean,Villa,Vente,1851614.09,296.56,3.0,1,0,2003,6243.640713514972,23
+ANO001297,2024-01-11,beau appartement rabat,Rabat,Hassan,Appartement,Vente,567165.85,106.24,2.0,1,1,2010,5338.533979668675,16
+ANO000565,2023-10-03,beau appartement tétouan,Tétouan,Centre,Appartement,Vente,654555.68,51.35,2.0,1,0,2011,12746.946056475172,15
+ANO000505,2024-02-07,appartement à location - marrakech,Marrakech,Gueliz,Appartement,Location,1855.93,38.34,2.0,1,1,2009,48.407146583202916,17
+ANO001042,2024-08-29,appartement à location - meknès,Meknès,Hamria,Appartement,Location,2028.15,81.52,3.0,2,0,2015,24.87917075564279,11
+ANO001423,2024-03-12,appartement moderne tétouan,Tétouan,Inconnu,Appartement,Vente,584907.65,435.16499999999996,2.0,1,2,2001,1344.1054542529846,25
+ANO000883,2023-01-03,terrain à location - meknès,Meknès,Ville Nouvelle,Terrain,Location,2755.39,12.0,0.0,0,0,2009,229.6158333333333,17
+ANO000876,2023-04-20,villa à vente - casablanca,Casablanca,Anfa,Villa,Vente,4489994.3675,362.27,3.0,2,0,2010,12394.055172937311,16
+ANO001320,2023-09-08,appartement à location - tétouan,Tétouan,M'Diq,Appartement,Location,2085.04,112.92,4.0,2,2,2010,18.464753808005668,16
+ANO000918,2023-05-16,terrain moderne oujda,Oujda,Inconnu,Terrain,Vente,1271905.92,244.1,0.0,0,0,2008,5210.593691110201,18
+ANO000815,2024-09-12,appartement 102m² souissi,Rabat,Souissi,Appartement,Location,1579.71,102.24,1.0,1,7,1992,15.45099765258216,34
+ANO000266,2024-02-06,villa moderne marrakech,Marrakech,Inconnu,Villa,Vente,2726576.43,246.84,3.0,1,0,2015,11045.9262275158,11
+ANO001339,2023-04-10,villa à location - rabat,Rabat,Hassan,Villa,Location,320000.0,203.67,4.0,3,0,1992,1571.1690479697552,34
+ANO000994,2023-07-08,beau appartement fès,Fès,Inconnu,Appartement,Vente,573977.25,91.6,1.0,1,2,2019,6266.1271834061135,7
+ANO000514,2024-05-27,terrain 296m² medina,Fès,Medina,Terrain,Vente,10000.0,296.7,0.0,0,0,2024,33.70407819346141,2
+ANO000262,2023-03-30,appartement à location - oujda,Oujda,Hay Qods,Appartement,Location,2493.08,98.99,3.0,1,2,2018,25.18517021921406,8
+ANO000957,2023-03-19,terrain moderne kenitra,Kenitra,Inconnu,Terrain,Location,3841.78,435.16499999999996,0.0,0,0,2004,8.828329484218632,22
+ANO000742,2023-03-03,beau appartement oujda,Oujda,Centre,Appartement,Location,2113.01,68.77,1.0,1,3,2020,30.725752508361207,6
+ANO001153,2024-12-13,beau appartement casablanca,Casablanca,Bourgogne,Appartement,Location,2722.61,75.59,2.0,2,0,2000,36.01812409048816,26
+ANO000844,2024-02-09,appartement à location - tanger,Tanger,Centre Ville,Appartement,Location,1657.17,96.84,2.0,2,0,2002,17.112453531598515,24
+ANO001256,2023-02-17,villa moderne marrakech,Marrakech,Hivernage,Villa,Location,24105.68,171.97,4.0,2,0,2020,140.17375123568064,6
+ANO001242,2023-04-14,villa moderne marrakech,Marrakech,Gueliz,Villa,Vente,1306812.27,200.24,3.0,1,0,2014,6526.2298741510185,12
+ANO000254,2024-09-18,beau appartement marrakech,Marrakech,Targa,Appartement,Vente,634037.19,70.61,2.0,1,2,2009,8979.424868998725,17
+ANO000354,2023-07-24,terrain à location - marrakech,Marrakech,Gueliz,Terrain,Location,2755.26,392.6,0.0,0,0,1987,7.017982679572084,39
+ANO000438,2024-07-06,appartement moderne rabat,Rabat,Souissi,Appartement,Vente,2327106.52,119.76,2.0,1,7,2008,19431.41716766867,18
+ANO001276,2023-02-08,terrain 158m² hay essalam,Kenitra,Hay Essalam,Terrain,Vente,1151515.37,158.86,0.0,0,0,2013,7248.617461916153,13
+ANO001409,2024-09-30,appartement à vente - kenitra,Kenitra,Centre,Appartement,Vente,385191.65,98.0,2.0,2,5,2024,3930.527040816327,2
+ANO000193,2024-10-24,appartement moderne rabat,Rabat,Hassan,Appartement,Location,2313.09,104.27,2.0,1,6,1977,22.18365781145104,49
+ANO000453,2024-01-22,bureau à vente - meknès,Meknès,Inconnu,Bureau,Vente,981502.22,135.67,0.0,0,0,1998,7234.482346871085,28
+ANO000424,2023-10-17,villa moderne agadir,Agadir,Hay Mohammadi,Villa,Vente,2818046.59,337.3,5.0,3,0,2014,8354.718618440556,12
+ANO000926,2024-05-05,beau bureau casablanca,Casablanca,Anfa,Bureau,Vente,1086049.8,109.75,0.0,0,0,1996,9895.670159453304,30
+ANO001380,2023-03-16,appartement 107m² ville nouvelle,Fès,Ville Nouvelle,Appartement,Vente,590554.9,107.28,2.0,1,1,2002,5504.799589858315,24
+ANO000437,2024-09-13,beau bureau oujda,Oujda,Inconnu,Bureau,Location,6537.43,138.99,0.0,0,2,2009,47.03525433484423,17
+ANO001307,2023-05-31,beau appartement kenitra,Kenitra,Hay Essalam,Appartement,Vente,663951.35,83.51,1.0,1,6,2009,7950.561010657406,17
+ANO001414,2024-10-06,villa moderne meknès,Meknès,Inconnu,Villa,Vente,4489994.3675,102.65,5.0,2,0,2017,43740.8121529469,9
+ANO001011,2023-03-03,beau appartement tanger,Tanger,Malabata,Appartement,Location,4018.68,68.54,4.0,2,1,2013,58.632623285672594,13
+ANO000201,2024-05-14,beau appartement tanger,Tanger,Centre Ville,Appartement,Vente,2302795.45,61.95,2.0,2,0,2016,37171.8393866021,10
+ANO000834,2024-07-27,terrain à vente - kenitra,Kenitra,Inconnu,Terrain,Vente,902015.39,368.47,0.0,0,0,2017,2448.0022525578743,9
+ANO000372,2023-10-07,appartement moderne tétouan,Tétouan,Inconnu,Appartement,Vente,609481.83,88.76,1.0,1,1,2012,6866.627196935556,14
+ANO000215,2023-07-24,appartement à vente - tanger,Tanger,Iberia,Appartement,Vente,518849.04,47.42,1.0,1,3,2008,10941.565584141712,18
+ANO000209,2024-11-06,terrain à location - rabat,Rabat,Souissi,Terrain,Location,5111.82,238.65,0.0,0,0,1985,21.41973601508485,41
+ANO000256,2024-10-30,beau appartement fès,Fès,Zouagha,Appartement,Vente,465618.83,84.13,2.0,1,2,2024,5534.515987162725,2
+ANO001087,2024-04-04,terrain 472m² talborjt,Agadir,Talborjt,Terrain,Vente,1156020.39,435.16499999999996,0.0,0,0,2008,2656.5104960187514,18
+ANO001102,2024-03-07,terrain 432m² ville nouvelle,Meknès,Ville Nouvelle,Terrain,Vente,492274.19,432.1,0.0,0,0,2018,1139.2598704003701,8
+ANO000392,2024-11-02,bureau moderne casablanca,Casablanca,Bourgogne,Bureau,Vente,1174962.75,89.84,0.0,0,8,1995,13078.39214158504,31
+ANO000914,2023-05-05,beau bureau kenitra,Kenitra,Centre,Bureau,Vente,1541590.39,136.59,0.0,0,0,2013,11286.261000073211,13
+ANO001314,2024-02-24,beau bureau oujda,Oujda,Inconnu,Bureau,Vente,890972.5,135.17,0.0,0,0,2019,6591.495894059333,7
+ANO000703,2024-02-18,appartement à vente - tanger,Tanger,Iberia,Appartement,Vente,441925.51,100.96,2.0,1,3,2007,4377.23365689382,19
+ANO000409,2023-07-20,beau appartement marrakech,Marrakech,Gueliz,Appartement,Vente,1925884.94,81.75,2.0,3,2,2010,23558.225565749235,16
+ANO000612,2024-06-15,villa 201m² agadir,Agadir,Inconnu,Villa,Location,9374.25,201.01,3.0,2,0,2012,46.63573951544699,14
+ANO001382,2024-02-22,villa moderne kenitra,Kenitra,Inconnu,Villa,Vente,4489994.3675,128.49,4.0,2,0,2009,34944.30981010195,17
+ANO000054,2024-08-25,appartement à vente - fès,Fès,Ville Nouvelle,Appartement,Vente,628786.43,60.63,2.0,2,2,2011,10370.879597558964,15
+ANO000776,2024-07-28,terrain 168m² anfa,Casablanca,Anfa,Terrain,Location,4002.49,169.0,0.0,0,0,1994,23.68337278106509,32
+ANO000699,2024-07-15,bureau à vente - kenitra,Kenitra,Centre,Bureau,Vente,1615644.71,116.97,0.0,0,0,2015,13812.47080447978,11
+ANO001333,2023-04-20,appartement 76m² malabata,Tanger,Malabata,Appartement,Vente,300662.58,76.99,3.0,1,2,2023,3905.2160020781926,3
+ANO000645,2024-10-13,beau appartement oujda,Oujda,Centre,Appartement,Location,1976.65,82.35,2.0,3,6,2024,24.003035822707957,2
+ANO000603,2023-11-07,appartement 97m² medina,Marrakech,Medina,Appartement,Location,8427.4,97.72,4.0,3,0,2009,86.24027834629554,17
+ANO000576,2023-04-10,appartement à vente - tanger,Tanger,Iberia,Appartement,Vente,2434392.85,71.6,2.0,2,2,2016,33999.90013966481,10
+ANO000814,2023-07-21,appartement 128m² non spécifié,Casablanca,Non Spécifié,Appartement,Vente,357210.75,128.74,2.0,1,0,2003,2774.6679353736213,23
+ANO001449,2023-12-16,villa à location - tanger,Tanger,Malabata,Villa,Location,7492.2,252.19,4.0,2,0,2009,29.70855307506245,17
+ANO000847,2023-07-08,appartement 86m² ville nouvelle,Meknès,Ville Nouvelle,Appartement,Vente,400513.91,86.37,1.0,1,0,2004,4637.187796688664,22
+ANO000701,2023-09-05,bureau moderne oujda,Oujda,Centre,Bureau,Vente,4489994.3675,83.92,0.0,0,6,2003,53503.269393469964,23
+ANO001129,2023-05-31,villa 204m² ville nouvelle,Meknès,Ville Nouvelle,Villa,Vente,2752950.21,204.88,6.0,4,0,2003,13436.890911753222,23
+ANO001058,2024-07-26,beau appartement tétouan,Tétouan,M'Diq,Appartement,Vente,2243298.48,52.07,8.5,10,2,2016,43082.359900134434,10
+ANO000873,2023-02-16,villa moderne marrakech,Marrakech,Inconnu,Villa,Vente,4489994.3675,256.56,4.0,3,0,2009,17500.75759081696,17
+ANO000210,2023-03-07,villa 254m² talborjt,Agadir,Talborjt,Villa,Location,23245.28,254.46,4.0,2,0,2011,91.3514108307789,15
+ANO000050,2024-11-19,appartement moderne agadir,Agadir,Centre,Appartement,Vente,391545.21,98.05,4.0,2,3,2012,3993.321876593575,14
+ANO000786,2024-08-26,villa 220m² centre,Kenitra,Centre,Villa,Vente,4489994.3675,220.46,4.0,3,0,2011,20366.48084686564,15
+ANO000377,2024-09-21,appartement moderne agadir,Agadir,Inconnu,Appartement,Vente,542303.4,93.22,2.0,1,1,2012,5817.457627118644,14
+ANO000414,2023-10-28,appartement à vente - rabat,Rabat,Hay Riad,Appartement,Vente,745407.59,75.52,1.0,1,3,1996,9870.333554025423,30
+ANO001002,2024-06-11,beau appartement agadir,Agadir,Hay Mohammadi,Appartement,Location,11020.3,98.91,4.0,2,1,2011,111.41745020725912,15
+ANO000259,2023-07-26,appartement 45m² talborjt,Agadir,Talborjt,Appartement,Vente,4489994.3675,45.74,3.0,1,5,2004,98163.40987101005,22
+ANO000999,2023-10-08,bureau à vente - meknès,Meknès,Inconnu,Bureau,Vente,819232.62,123.1,0.0,0,0,2012,6655.017221770918,14
+ANO001422,2024-06-25,villa 245m² iberia,Tanger,Iberia,Villa,Location,22249.45,245.21,5.0,3,0,2013,90.73630765466335,13
+ANO000996,2024-01-27,appartement moderne casablanca,Casablanca,Ain Diab,Appartement,Location,1739.18,81.93,2.0,2,4,2001,21.227633345538873,25
+ANO001093,2024-11-26,appartement 88m² ocean,Rabat,Ocean,Appartement,Location,9872.32,88.36,3.0,1,4,2001,111.72838388411046,25
+ANO000489,2024-02-07,beau appartement agadir,Agadir,Inconnu,Appartement,Vente,1767790.62,99.71,1.0,1,0,2023,17729.32123157156,3
+ANO000269,2024-12-11,villa à vente - tétouan,Tétouan,M'Diq,Villa,Vente,4489994.3675,225.27,5.0,3,0,2010,19931.612587117677,16
+ANO000401,2024-12-14,appartement à vente - casablanca,Casablanca,Ain Diab,Appartement,Vente,4489994.3675,74.26,4.0,2,0,2001,60463.161426070554,25
+ANO000347,2023-09-12,appartement à vente - kenitra,Kenitra,Inconnu,Appartement,Vente,576934.22,111.18,1.0,1,1,2009,5189.190681777298,17
+ANO001107,2023-06-17,beau appartement meknès,Meknès,Ville Nouvelle,Appartement,Location,2738.49,143.0,4.0,2,1,2011,19.15027972027972,15
+ANO000828,2024-02-09,villa à vente - tétouan,Tétouan,M'Diq,Villa,Vente,3059688.95,409.4,5.0,3,0,2003,7473.592940889107,23
+ANO001219,2024-08-29,villa à vente - marrakech,Marrakech,Targa,Villa,Vente,2274681.74,279.13,4.0,3,0,2010,8149.184036112207,16
+ANO000633,2023-02-09,terrain 491m² centre,Kenitra,Centre,Terrain,Vente,722361.18,435.16499999999996,0.0,0,0,2014,1659.970769708042,12
+ANO000029,2023-07-23,appartement moderne rabat,Rabat,Inconnu,Appartement,Vente,452980.77,72.46,2.0,1,1,2013,6251.4597019044995,13
+ANO000308,2024-08-27,bureau 125m² meknès,Meknès,Inconnu,Bureau,Vente,789393.88,125.32,0.0,0,2,2004,6299.025534631344,22
+ANO000150,2024-09-20,beau villa tanger,Tanger,Iberia,Villa,Location,18360.72,208.89,4.0,2,0,2001,87.89659629470057,25
+ANO000407,2024-04-23,beau appartement agadir,Agadir,Hay Mohammadi,Appartement,Vente,449758.35,138.63,3.0,2,0,2000,3244.307509197143,26
+ANO000777,2024-01-03,villa à vente - kenitra,Kenitra,Hay Essalam,Villa,Vente,2547768.88,317.93,5.0,2,0,2007,8013.615827383386,19
+ANO000345,2024-02-02,beau appartement meknès,Meknès,Inconnu,Appartement,Vente,2159689.25,101.18,4.0,3,3,2006,21345.021249258745,20
+ANO000368,2024-12-23,villa moderne tétouan,Tétouan,Inconnu,Villa,Vente,751872.31,417.07,4.0,3,0,2010,1802.748483468003,16
+ANO000319,2024-10-21,villa 339m² meknès,Meknès,Inconnu,Villa,Vente,2158924.41,339.38,4.0,2,0,2012,6361.377836053981,14
+ANO000675,2024-08-03,appartement 52m² talborjt,Agadir,Talborjt,Appartement,Vente,713279.03,52.28,3.0,2,9,2011,13643.43974751339,15
+ANO001051,2023-01-12,appartement à location - casablanca,Casablanca,Inconnu,Appartement,Location,2604.15,75.77,2.0,2,5,2003,34.369143460472486,23
+ANO000135,2024-02-06,appartement moderne agadir,Agadir,Hay Mohammadi,Appartement,Vente,550629.24,86.17,4.0,3,2,2011,6390.034118602762,15
+ANO000863,2024-09-25,appartement moderne oujda,Oujda,Centre,Appartement,Vente,391690.34,79.93,2.0,2,0,2011,4900.417114975604,15
+ANO000454,2024-07-30,appartement à vente - oujda,Oujda,Hay Qods,Appartement,Vente,572003.19,84.62,1.0,1,3,2014,6759.66899078232,12
+ANO001246,2023-07-18,appartement moderne rabat,Rabat,Inconnu,Appartement,Vente,535353.14,73.55,2.0,1,3,1997,7278.764649898029,29
+ANO000231,2024-12-19,beau appartement kenitra,Kenitra,Centre,Appartement,Vente,506684.06,113.98,3.0,1,4,2001,4445.376908229514,25
+ANO000478,2023-01-27,terrain 403m² marrakech,Marrakech,Inconnu,Terrain,Vente,1044721.16,403.26,0.0,0,0,2005,2590.688786390914,21
+ANO001024,2023-10-25,beau appartement meknès,Meknès,Hamria,Appartement,Location,2532.51,53.27,8.5,9,6,2023,47.54101745823165,3
+ANO001222,2023-10-13,beau terrain rabat,Rabat,Ocean,Terrain,Vente,893713.46,435.16499999999996,0.0,0,0,1981,2053.734698332816,45
+ANO000967,2023-02-23,appartement 92m² centre,Kenitra,Centre,Appartement,Vente,515506.3,92.18,2.0,1,1,2009,5592.387719678889,17
+ANO000095,2024-05-22,bureau moderne marrakech,Marrakech,Medina,Bureau,Vente,1834406.73,70.49,0.0,0,4,2024,26023.644914172226,2
+ANO001384,2024-12-30,beau appartement casablanca,Casablanca,Californie,Appartement,Vente,579223.62,83.49,2.0,2,0,2016,6937.640675530004,10
+ANO000700,2023-10-01,appartement à vente - kenitra,Kenitra,Centre,Appartement,Vente,421377.13,46.16,3.0,1,7,2016,9128.620667244368,10
+ANO000455,2024-11-02,beau villa agadir,Agadir,Inconnu,Villa,Location,24717.48,172.15,4.0,3,0,2019,143.58106302643043,7
+ANO000168,2024-08-08,beau villa tanger,Tanger,Centre Ville,Villa,Vente,3154708.32,138.11,4.0,2,0,2014,22841.997827818403,12
+ANO000766,2023-01-31,villa à location - tétouan,Tétouan,Centre,Villa,Location,320000.0,283.47,5.0,3,0,2021,1128.8672522665536,5
+ANO000593,2024-12-04,terrain moderne kenitra,Kenitra,Centre,Terrain,Location,2465.88,295.56,0.0,0,0,2006,8.34307754770605,20
+ANO001466,2024-03-26,appartement à vente - marrakech,Marrakech,Targa,Appartement,Vente,387097.9,62.48,2.0,1,4,2002,6195.548975672215,24
+ANO001425,2023-04-12,appartement moderne tanger,Tanger,Iberia,Appartement,Vente,386971.12,58.01,2.0,1,9,1993,6670.7657300465435,33
+ANO000136,2023-09-26,beau villa tanger,Tanger,Inconnu,Villa,Vente,2511424.97,164.59,3.0,1,0,2008,15258.67288413634,18
+ANO000998,2024-06-25,terrain moderne tanger,Tanger,Centre Ville,Terrain,Location,3922.54,308.64,0.0,0,0,2008,12.709110938310006,18
+ANO000321,2023-05-02,appartement moderne meknès,Meknès,Ville Nouvelle,Appartement,Vente,627126.73,118.23,3.0,2,0,2011,5304.294426118582,15
+ANO000654,2024-07-18,beau villa casablanca,Casa,Maarif,Villa,Vente,2311619.46,245.61,3.0,2,0,2004,9411.748137290826,22
+ANO001279,2024-03-20,villa à vente - meknès,Meknès,Inconnu,Villa,Vente,1714937.87,218.2,5.0,2,0,2019,7859.476947754355,7
+ANO000951,2024-02-22,beau appartement rabat,Rabat,Inconnu,Appartement,Vente,484207.74,105.83,2.0,1,1,1983,4575.335349144855,43
+ANO000696,2024-06-14,beau appartement meknès,Meknès,Inconnu,Appartement,Vente,1511715.03,72.3,3.0,2,4,2008,20908.921576763485,18
+ANO000005,2024-10-20,villa moderne oujda,Oujda,Centre,Villa,Vente,4489994.3675,96.94,4.0,2,0,2011,46317.25157313802,15
+ANO001396,2024-03-31,appartement moderne tétouan,Tétouan,M'Diq,Appartement,Vente,4489994.3675,143.73,3.0,2,0,2004,31239.089734223893,22
+ANO001068,2023-09-01,appartement moderne fès,Fès,Ville Nouvelle,Appartement,Vente,601053.38,90.56,4.0,2,3,2019,6637.073542402827,7
+ANO001337,2023-11-21,appartement moderne agadir,Agadir,Talborjt,Appartement,Vente,1804690.46,100.83,4.0,2,2,2010,17898.34830903501,16
+ANO001460,2024-05-22,villa 273m² medina,Marrakech,Medina,Villa,Vente,3221034.83,273.62,6.0,3,0,2003,11771.927600321615,23
+ANO001336,2023-06-20,beau appartement fès,Fès,Inconnu,Appartement,Vente,621108.07,17.39,4.0,3,2,1990,35716.39275445658,36
+ANO000902,2024-04-02,beau appartement marrakech,Marrakech,Gueliz,Appartement,Location,2691.38,91.23,4.0,3,0,2018,29.501041324125836,8
+ANO001193,2023-12-10,appartement moderne tanger,Tanger,Inconnu,Appartement,Vente,450165.41,69.04,3.0,1,2,2003,6520.356460023174,23
+ANO000949,2023-12-11,bureau 76m² centre ville,Tanger,Centre Ville,Bureau,Vente,1286710.23,76.11,0.0,0,3,2005,16905.928655892785,21
+ANO000008,2024-05-12,terrain moderne rabat,Rabat,Ocean,Terrain,Vente,732267.11,308.1,0.0,0,0,1978,2376.7189548847773,48
+ANO000301,2023-10-10,appartement moderne rabat,Rabat,Souissi,Appartement,Vente,2147469.32,75.17,2.0,2,1,2000,28568.169748569904,26
+ANO000732,2024-05-21,appartement moderne kenitra,Kenitra,Hay Essalam,Appartement,Vente,1454730.4,89.74,2.0,2,2,2004,16210.501448629373,22
+ANO000273,2024-05-13,appartement moderne meknès,Meknès,Hamria,Appartement,Vente,582046.03,107.24,3.0,1,2,2010,5427.508672137263,16
+ANO001207,2024-12-19,appartement moderne rabat,Rabat,Agdal,Appartement,Location,2773.49,107.37,1.0,1,5,1979,25.8311446400298,47
+ANO000895,2023-02-11,beau bureau meknès,Meknès,Ville Nouvelle,Bureau,Vente,1068220.89,149.27,0.0,0,4,2012,7156.299926308031,14
+ANO001098,2023-05-04,beau villa casablanca,Casablanca,Maarif,Villa,Location,3824.38,352.16,3.0,2,0,2005,10.859779645615628,21
+ANO001045,2023-08-23,villa à location - casablanca,Casa,Bourgogne,Villa,Location,13612.79,369.6,4.0,1,0,2000,36.831141774891776,26
+ANO000519,2024-07-03,appartement 94m² tétouan,Tétouan,Inconnu,Appartement,Vente,522822.53,94.18,2.0,1,10,2017,5551.311637290295,9
+ANO000936,2023-08-21,beau appartement kenitra,Kenitra,Hay Essalam,Appartement,Vente,336850.44,82.99,1.0,1,5,2003,4058.9280636221233,23
+ANO001329,2024-10-15,appartement moderne agadir,Agadir,Centre,Appartement,Vente,579145.84,32.95,3.0,2,3,2014,17576.50500758725,12
+ANO000674,2024-04-01,beau villa tétouan,Tétouan,Inconnu,Villa,Vente,1580370.8,254.79,5.0,2,0,2012,6202.640605989246,14
+ANO001109,2023-11-25,villa 288m² hay riad,Rabat,Hay Riad,Villa,Vente,2751938.67,288.01,4.0,2,0,1999,9555.010832957189,27
+ANO000765,2023-03-27,terrain moderne tétouan,Tétouan,M'Diq,Terrain,Vente,825595.44,203.01,0.0,0,0,2010,4066.7722772277225,16
+ANO000125,2023-01-10,villa 326m² oujda,Oujda,Inconnu,Villa,Vente,4489994.3675,326.74,4.0,2,0,2024,13741.795823896675,2
+ANO000348,2024-03-02,terrain 429m² agadir,Agadir,Inconnu,Terrain,Vente,662334.72,429.44,0.0,0,0,2011,1542.321907600596,15
+ANO000655,2023-09-25,appartement 101m² hay essalam,Kenitra,Hay Essalam,Appartement,Location,8833.8,101.13,2.0,1,0,2014,87.35093444081875,12
+ANO000190,2024-12-25,beau villa fès,Fès,Medina,Villa,Location,6783.83,100.34,4.0,3,0,1994,67.60843133346621,32
+ANO000320,2024-01-27,appartement moderne tétouan,Tétouan,Centre,Appartement,Vente,2182701.29,99.24,2.0,1,3,2013,21994.16858121725,13
+ANO001065,2024-10-14,terrain à vente - agadir,Agadir,Hay Mohammadi,Terrain,Vente,1484495.55,225.88,0.0,0,0,2011,6572.053966707987,15
+ANO000944,2023-04-20,appartement à vente - tanger,Tanger,Malabata,Appartement,Vente,1853397.19,42.4,1.0,1,5,2010,43712.19787735849,16
+ANO001253,2023-05-13,beau appartement rabat,Rabat,Inconnu,Appartement,Location,30000.0,136.05,2.0,1,4,2004,220.50716648291066,22
+ANO001165,2023-08-14,appartement à vente - tétouan,Tétouan,M'Diq,Appartement,Vente,2198479.67,71.62,3.0,2,4,2014,30696.448896956153,12
+ANO000646,2024-02-16,appartement moderne marrakech,Marrakech,Medina,Appartement,Vente,1398811.87,91.34,4.0,3,1,2013,15314.340595576967,13
+ANO000116,2024-12-02,appartement moderne meknès,Meknès,Ville Nouvelle,Appartement,Vente,577845.99,48.8,2.0,2,7,1998,11841.106352459017,28
+ANO001358,2024-05-07,villa moderne casablanca,Casablanca,Ain Diab,Villa,Location,7390.54,126.99,4.0,2,0,1997,58.19781085124813,29
+ANO000491,2024-02-28,beau villa oujda,Oujda,Inconnu,Villa,Vente,4489994.3675,201.22,5.0,3,0,2008,22313.857307921677,18
+ANO000188,2024-12-02,appartement 106m² ville nouvelle,Fès,Ville Nouvelle,Appartement,Vente,799048.1,106.78,3.0,2,4,1995,7483.12511706312,31
+ANO000727,2023-03-19,appartement 85m² agadir,Agadir,Inconnu,Appartement,Location,11237.77,85.17,3.0,2,9,2008,131.9451684865563,18
+ANO000818,2024-12-12,beau terrain tétouan,Tétouan,Centre,Terrain,Vente,550453.34,291.94,0.0,0,0,2004,1885.5016099198465,22
+ANO001137,2023-03-20,villa moderne agadir,Agadir,Talborjt,Villa,Location,22665.15,413.75,5.0,2,0,2004,54.77981873111783,22
+ANO001272,2023-10-08,appartement 53m² anfa,Casablanca,Anfa,Appartement,Vente,561720.45,53.39,3.0,1,1,1973,10521.079790222888,53
+ANO000344,2024-08-05,terrain moderne marrakech,Marrakech,Gueliz,Terrain,Vente,493162.23,269.11,0.0,0,0,1996,1832.5674631191705,30
+ANO001141,2023-03-12,beau appartement kenitra,Kenitra,Inconnu,Appartement,Vente,477117.47,83.07,4.0,3,5,2009,5743.55928734802,17
+ANO000845,2023-10-28,bureau moderne meknès,Meknès,Inconnu,Bureau,Location,5688.82,83.25,0.0,0,7,2006,68.33417417417417,20
+ANO001106,2024-03-18,bureau 117m² centre,Oujda,Centre,Bureau,Vente,1366578.42,117.84,0.0,0,2,2002,11596.89765784114,24
+ANO001385,2024-07-31,villa moderne casablanca,Casablanca,Inconnu,Villa,Location,8972.22,190.25,5.0,2,0,2014,47.16015768725361,12
+ANO000725,2024-09-18,appartement à location - tanger,Tanger,Malabata,Appartement,Location,2046.47,88.79,1.0,1,3,2003,23.0484288771258,23
+ANO000556,2023-01-11,appartement moderne tanger,Tanger,Centre Ville,Appartement,Vente,547255.83,60.02,4.0,1,3,2010,9117.891202932355,16
+ANO000071,2023-06-14,terrain à vente - agadir,Agadir,Hay Mohammadi,Terrain,Vente,971267.15,435.16499999999996,0.0,0,0,2017,2231.9514437052617,9
+ANO000488,2024-08-12,appartement moderne casablanca,Casablanca,Anfa,Appartement,Location,1612.34,79.77,2.0,2,0,1987,20.21236053654256,39
+ANO000037,2023-11-11,bureau moderne tétouan,Tétouan,Inconnu,Bureau,Vente,1303020.16,117.02,0.0,0,0,1994,11135.021022047513,32
+ANO001161,2024-07-13,bureau 15m² hay riad,Rabat,Hay Riad,Bureau,Vente,1079127.77,15.87,0.0,0,0,1999,67997.9691241336,27
+ANO000110,2023-10-21,terrain 374m² casablanca,Casablanca,Inconnu,Terrain,Location,4150.0,374.89,0.0,0,0,2009,11.069913841393475,17
+ANO001046,2023-04-13,appartement 108m² m'diq,Tétouan,M'Diq,Appartement,Location,2412.64,108.79,2.0,2,3,2001,22.177038330728926,25
+ANO000480,2023-06-06,beau villa casablanca,Casablanca,Ain Diab,Villa,Vente,4489994.3675,289.28,5.0,2,0,2003,15521.274777032633,23
+ANO000589,2024-07-04,appartement moderne rabat,Rabat,Agdal,Appartement,Vente,520472.5,63.92,4.0,2,4,2024,8142.561013767208,2
+ANO000961,2024-02-01,terrain moderne agadir,Agadir,Hay Mohammadi,Terrain,Location,514.12,45.52,0.0,0,0,2005,11.294376098418278,21
+ANO000004,2023-06-17,beau villa oujda,Oujda,Inconnu,Villa,Vente,2471280.02,212.93,5.0,3,0,2006,11606.067815714085,20
+ANO000173,2024-05-16,bureau 80m² medina,Fès,Medina,Bureau,Location,5601.47,80.9,0.0,0,0,2001,69.23943139678616,25
+ANO001395,2024-02-24,appartement à location - kenitra,Kenitra,Centre,Appartement,Location,1793.75,70.38,3.0,1,7,2006,25.486643932935493,20
+ANO000930,2024-04-06,villa 213m² tétouan,Tétouan,Inconnu,Villa,Location,6207.77,213.51,3.0,2,0,2010,29.07484426958925,16
+ANO000563,2023-07-10,appartement moderne oujda,Oujda,Hay Qods,Appartement,Vente,494245.92,90.03,3.0,1,0,2012,5489.7914028657115,14
+ANO000572,2023-09-16,terrain moderne meknès,Meknès,Ville Nouvelle,Terrain,Vente,1054226.5,235.76,0.0,0,0,2009,4471.608839497794,17
+ANO000937,2024-05-12,villa à location - tanger,Tanger,Inconnu,Villa,Location,29492.34,206.04,6.0,4,0,2009,143.1389050669773,17
+ANO001374,2023-08-25,appartement 69m² centre,Tétouan,Centre,Appartement,Location,6336.31,69.81,3.0,1,2,2010,90.76507663658502,16
+ANO000465,2023-06-03,appartement 88m² casablanca,Casablanca,Inconnu,Appartement,Location,3166.43,88.41,1.0,1,6,1994,35.81529238773894,32
+ANO001285,2024-04-15,appartement 57m² fès,Fès,Inconnu,Appartement,Vente,705527.57,57.32,3.0,2,4,1994,12308.5758897418,32
+ANO000529,2023-08-18,beau villa tétouan,Tétouan,Inconnu,Villa,Location,9657.63,305.45,5.0,3,0,2011,31.617711573088883,15
+ANO001351,2023-12-26,villa 264m² hamria,Meknès,Hamria,Villa,Location,7323.89,264.5,4.0,2,0,2013,27.689565217391305,13
+ANO000440,2024-03-25,appartement 69m² targa,Marrakech,Targa,Appartement,Location,7511.64,69.76,1.0,1,6,2008,107.67832568807339,18
+ANO000154,2024-12-04,beau terrain tanger,Tanger,Malabata,Terrain,Vente,440636.63,435.16499999999996,0.0,0,0,2010,1012.5736904392587,16
+ANO000661,2024-01-30,terrain moderne meknès,Meknès,Hamria,Terrain,Vente,508502.98,134.45,0.0,0,0,2004,3782.0972852361474,22
+ANO000751,2024-07-22,bureau 180m² kenitra,Kenitra,Inconnu,Bureau,Location,4595.92,180.45,0.0,0,8,1998,25.469215849265726,28
+ANO001043,2023-02-27,appartement 117m² souissi,Rabat,Souissi,Appartement,Vente,320877.27,117.96,4.0,3,3,1999,2720.2210071210584,27
+ANO000084,2024-10-28,beau villa tanger,Tanger,Inconnu,Villa,Vente,4489994.3675,149.13,4.0,3,0,2017,30107.921729363643,9
+ANO001199,2023-05-22,beau appartement rabat,Rabat,Hay Riad,Appartement,Location,180.0,113.66,2.0,1,1,1985,1.5836705965159248,41
+ANO000756,2023-04-28,beau appartement kenitra,Kenitra,Hay Essalam,Appartement,Vente,2477003.0,40.54,2.0,1,0,2009,61100.22200296004,17
+ANO000089,2024-09-23,villa moderne agadir,Agadir,Inconnu,Villa,Vente,4489994.3675,150.18,6.0,3,0,2023,29897.41888067652,3
+ANO000326,2024-05-31,appartement 73m² centre,Agadir,Centre,Appartement,Vente,323255.11,73.69,2.0,1,3,1990,4386.688967295427,36
+ANO000517,2023-05-13,appartement à vente - agadir,Agadir,Talborjt,Appartement,Vente,641929.63,115.67,3.0,1,7,2009,5549.663957811014,17
+ANO001179,2023-03-16,villa à location - casablanca,Casablanca,Ain Diab,Villa,Location,36575.06,377.56,5.0,2,0,2010,96.87217925627714,16
+ANO001370,2023-10-02,beau appartement casablanca,Casablanca,Hay Mohammadi,Appartement,Vente,2542633.35,79.99,2.0,1,1,2003,31786.890236279538,23
+ANO000706,2024-04-26,beau appartement meknès,Meknès,Hamria,Appartement,Location,1953.66,79.29,2.0,1,4,2002,24.63942489595157,24
+ANO000258,2024-05-23,appartement 100m² hay essalam,Kenitra,Hay Essalam,Appartement,Vente,482503.99,100.81,1.0,1,4,2009,4786.271104057137,17
+ANO000767,2023-12-21,appartement moderne marrakech,Marrakech,Gueliz,Appartement,Vente,628054.01,47.42,2.0,1,1,2018,13244.496204133276,8
+ANO001175,2024-11-10,appartement moderne casablanca,Casa,Anfa,Appartement,Vente,1613734.08,125.73,4.0,3,0,1991,12834.9167263183,35
+ANO000716,2023-06-01,beau bureau kenitra,Kenitra,Centre,Bureau,Vente,1795945.38,55.96,0.0,0,8,2003,32093.377055039313,23
+ANO001054,2024-03-09,beau villa rabat,Rabat,Souissi,Villa,Location,25879.11,201.48,3.0,1,0,2006,128.4450565812984,20
+ANO000990,2024-06-30,appartement 39m² m'diq,Tétouan,M'Diq,Appartement,Vente,481557.84,39.48,1.0,1,0,2012,12197.513677811552,14
+ANO000919,2024-12-16,villa 213m² talborjt,Agadir,Talborjt,Villa,Vente,2163026.22,213.87,5.0,3,0,2011,10113.743021461636,15
+ANO001402,2023-04-06,bureau 124m² talborjt,Agadir,Talborjt,Bureau,Location,3248.41,124.42,0.0,0,3,2004,26.10842308310561,22
+ANO000559,2023-10-01,appartement moderne rabat,Rabat,Agdal,Appartement,Vente,743845.08,76.94,8.5,11,2,2018,9667.859110995581,8
+ANO000448,2023-06-19,beau villa oujda,Oujda,Hay Qods,Villa,Vente,4489994.3675,12.0,8.5,13,0,2019,374166.19729166664,7
+ANO001401,2023-11-14,terrain à location - tétouan,Tétouan,Centre,Terrain,Location,3492.39,169.17,0.0,0,0,2010,20.64426316722823,16
+ANO000594,2023-06-25,beau appartement marrakech,Marrakech,Hivernage,Appartement,Vente,466909.48,49.84,3.0,2,2,2009,9368.167736757623,17
+ANO001287,2023-09-08,beau villa meknès,Meknès,Ville Nouvelle,Villa,Vente,4489994.3675,234.37,4.0,3,0,2006,19157.717999317316,20
+ANO000021,2024-03-06,villa moderne meknès,Meknès,Hamria,Villa,Vente,4489994.3675,235.15,5.0,3,0,2001,19094.171241760578,25
+ANO001490,2023-03-03,appartement 87m² ville nouvelle,Meknès,Ville Nouvelle,Appartement,Vente,600121.69,87.69,2.0,1,5,2013,6843.673052799634,13
+ANO000408,2024-05-08,beau bureau casablanca,Casablanca,Inconnu,Bureau,Location,5295.71,145.35,0.0,0,2,2006,36.43419332645339,20
+ANO000481,2023-03-26,bureau 166m² marrakech,Marrakech,Inconnu,Bureau,Vente,1465152.51,166.94,0.0,0,4,2009,8776.521564634,17
+ANO001094,2024-02-13,appartement moderne tanger,Tanger,Malabata,Appartement,Vente,616486.93,63.46,3.0,1,1,2010,9714.575007878979,16
+ANO000583,2023-06-13,appartement à vente - tanger,Tanger,Malabata,Appartement,Vente,667023.72,97.53,3.0,2,7,2010,6839.164564749308,16
+ANO000587,2023-06-24,villa à vente - fès,Fès,Zouagha,Villa,Vente,4489994.3675,355.19,4.0,3,0,2024,12641.105795489737,2
+ANO000554,2023-05-21,beau villa kenitra,Kenitra,Hay Essalam,Villa,Vente,2769939.28,355.37,4.0,3,0,2009,7794.521991164138,17
+ANO001316,2024-03-14,beau terrain oujda,Oujda,Centre,Terrain,Vente,1074042.12,364.52,0.0,0,0,2013,2946.455942060793,13
+ANO000980,2024-03-16,appartement à vente - rabat,Rabat,Hay Riad,Appartement,Vente,522454.16,44.01,2.0,1,2,1994,11871.260168143604,32
+ANO000752,2023-01-21,terrain 149m² tanger,Tanger,Inconnu,Terrain,Vente,796373.32,149.71,0.0,0,0,2012,5319.439716785785,14
+ANO000780,2023-11-26,bureau à vente - casablanca,Casablanca,Bourgogne,Bureau,Vente,1219909.47,120.28,0.0,0,2,1990,10142.247006983704,36
+ANO000042,2023-11-02,appartement 99m² tétouan,Tétouan,Inconnu,Appartement,Vente,381777.87,99.67,2.0,2,5,2024,3830.4190829738136,2
+ANO000500,2023-02-12,beau terrain tétouan,Tétouan,M'Diq,Terrain,Vente,1162509.87,422.89,0.0,0,0,2014,2748.965144600251,12
+ANO000062,2023-10-24,appartement à location - rabat,Rabat,Hay Riad,Appartement,Location,2431.59,79.41,2.0,2,3,1999,30.62070268228183,27
+ANO001462,2023-07-05,beau villa meknès,Meknès,Ville Nouvelle,Villa,Vente,4489994.3675,201.4,4.0,3,0,2009,22293.914436444884,17
+ANO000087,2024-07-03,appartement à vente - casablanca,Casablanca,Inconnu,Appartement,Vente,603258.33,104.37,1.0,1,3,1986,5779.997413049727,40
+ANO001321,2024-09-05,beau appartement marrakech,Marrakech,Medina,Appartement,Location,6829.39,132.26,3.0,1,5,2010,51.636095569333136,16
+ANO001461,2024-04-02,appartement moderne agadir,Agadir,Centre,Appartement,Vente,568855.35,89.4,2.0,2,0,2004,6363.035234899328,22
+ANO001306,2023-10-01,villa 243m² hay essalam,Kenitra,Hay Essalam,Villa,Vente,2154077.62,243.01,5.0,3,0,2009,8864.152174807621,17
+ANO001017,2023-06-09,villa à vente - fès,Fès,Ville Nouvelle,Villa,Vente,2412744.97,345.78,4.0,3,0,2002,6977.688038637285,24
+ANO000528,2024-04-26,appartement moderne agadir,Agadir,Hay Mohammadi,Appartement,Vente,687836.48,59.6,2.0,2,2,2011,11540.880536912751,15
+ANO000200,2023-10-25,appartement 73m² marrakech,Marrakech,Inconnu,Appartement,Vente,432548.35,73.89,4.0,2,2,2009,5853.949790228718,17
+ANO001171,2024-01-13,appartement moderne oujda,Oujda,Hay Qods,Appartement,Vente,696498.56,63.08,3.0,1,3,2023,11041.511731135068,3
+ANO000161,2023-10-20,beau appartement kenitra,Kenitra,Hay Essalam,Appartement,Vente,534649.89,61.11,2.0,2,0,1997,8748.975454099165,29
+ANO000682,2024-08-12,villa moderne casablanca,Casablanca,Bourgogne,Villa,Vente,4489994.3675,184.21,5.0,3,0,2016,24374.324778785078,10
+ANO000512,2023-04-28,appartement 73m² ain diab,Casablanca,Ain Diab,Appartement,Vente,532287.69,73.35,1.0,1,9,1976,7256.819222903885,50
+ANO000039,2023-04-18,appartement à location - marrakech,Marrakech,Targa,Appartement,Location,7692.22,92.54,2.0,2,5,2009,83.12318997190404,17
+ANO001037,2023-03-04,villa 100m² marrakech,Marrakech,Inconnu,Villa,Location,9701.21,100.41,5.0,3,0,2000,96.61597450453142,26
+ANO000197,2024-01-01,beau appartement marrakech,Marrakech,Hivernage,Appartement,Vente,2332134.33,63.6,3.0,1,3,2010,36668.778773584905,16
+ANO000121,2023-10-30,appartement moderne meknès,Meknès,Hamria,Appartement,Location,2449.29,123.32,2.0,2,0,2009,19.861255270840093,17
+ANO000132,2024-03-15,appartement moderne rabat,Rabat,Agdal,Appartement,Vente,769775.05,114.49,1.0,1,2,1992,6723.513407284479,34
+ANO000463,2023-10-04,terrain 487m² ocean,Rabat,Ocean,Terrain,Vente,1190522.39,435.16499999999996,0.0,0,0,2000,2735.795364976503,26
+ANO001398,2023-10-23,appartement à vente - rabat,Rabat,Inconnu,Appartement,Vente,581626.1,117.1,2.0,2,2,1963,4966.918018787362,63
+ANO000113,2024-02-03,appartement moderne kenitra,Kenitra,Inconnu,Appartement,Location,6679.2,76.97,1.0,1,1,2013,86.77666623359751,13
+ANO000312,2024-01-17,appartement à vente - oujda,Oujda,Centre,Appartement,Vente,286143.29,96.0,3.0,1,2,2005,2980.6592708333333,21
+ANO000286,2024-02-04,appartement à location - rabat,Rabat,Hay Riad,Appartement,Location,1926.04,64.19,1.0,1,2,1999,30.00529677519863,27
+ANO001318,2024-10-16,appartement à vente - marrakech,Marrakech,Medina,Appartement,Vente,1666287.28,139.6,3.0,1,2,2014,11936.1553008596,12
+ANO000470,2023-03-08,appartement à location - fès,Fès,Inconnu,Appartement,Location,2920.64,76.93,4.0,2,1,1996,37.964903158715714,30
+ANO001229,2024-02-10,appartement 63m² fès,Fès,Inconnu,Appartement,Vente,2241237.87,63.74,3.0,1,0,2024,35162.1881079385,2
+ANO001347,2024-01-27,appartement moderne casablanca,Casablanca,Inconnu,Appartement,Location,7964.32,67.78,2.0,2,2,2003,117.50250811448804,23
+ANO000636,2023-01-25,villa 124m² hay qods,Oujda,Hay Qods,Villa,Vente,4489994.3675,124.33,5.0,2,0,2000,36113.523425561005,26
+ANO000120,2023-06-20,villa moderne tétouan,Tétouan,Inconnu,Villa,Location,8222.68,275.82,3.0,1,0,2003,29.811761293597275,23
+ANO000635,2024-06-16,beau bureau rabat,Rabat,Hay Riad,Bureau,Vente,1669249.86,134.79,0.0,0,3,1999,12384.07789895393,27
+ANO001070,2024-10-18,appartement 107m² talborjt,Agadir,Talborjt,Appartement,Vente,649623.02,107.51,2.0,1,6,2011,6042.442749511673,15
+ANO001335,2024-11-16,appartement à vente - meknès,Meknès,Inconnu,Appartement,Vente,552162.02,96.82,3.0,2,2,1999,5702.974798595332,27
+ANO000588,2023-05-03,beau villa tanger,Tanger,Inconnu,Villa,Vente,2571063.75,256.03,5.0,2,0,1997,10042.040971761122,29
+ANO000658,2023-07-22,villa moderne agadir,Agadir,Hay Mohammadi,Villa,Location,2919.22,302.47,6.0,4,0,2011,9.65127120044963,15
+ANO001311,2023-09-09,villa 372m² kenitra,Kenitra,Inconnu,Villa,Vente,2535765.59,372.24,5.0,3,0,2017,6812.1792123361265,9
+ANO000553,2024-08-29,bureau à vente - tétouan,Tétouan,Inconnu,Bureau,Vente,1267384.39,172.7,0.0,0,0,2001,7338.6473074696005,25
+ANO000824,2024-06-27,terrain 428m² hay mohammadi,Agadir,Hay Mohammadi,Terrain,Vente,737205.85,428.76,0.0,0,0,2024,1719.390451534658,2
+ANO001029,2023-01-11,villa moderne oujda,Oujda,Hay Qods,Villa,Vente,4489994.3675,274.8,6.0,4,0,2009,16339.135252911206,17
+ANO000564,2023-01-23,villa moderne oujda,Oujda,Hay Qods,Villa,Vente,4489994.3675,296.94,5.0,3,0,2006,15120.880876608067,20
+ANO000773,2024-08-09,beau appartement meknès,Meknès,Inconnu,Appartement,Vente,650672.86,69.57,3.0,2,2,2005,9352.779358919075,21
+ANO000764,2024-12-29,villa moderne tétouan,Tétouan,M'Diq,Villa,Location,11644.74,389.11,4.0,2,0,2017,29.926601732158,9
+ANO000031,2023-01-30,appartement moderne oujda,Oujda,Centre,Appartement,Vente,561649.31,109.22,3.0,1,0,2011,5142.366874198865,15
+ANO000695,2023-05-21,appartement 27m² oujda,Oujda,Inconnu,Appartement,Vente,376737.42,27.6,2.0,2,3,2005,13649.906521739129,21
+ANO000879,2024-04-19,villa moderne tétouan,Tétouan,M'Diq,Villa,Vente,3049978.69,335.72,5.0,2,0,2011,9084.888269986894,15
+ANO000627,2023-04-18,villa moderne tétouan,Tétouan,M'Diq,Villa,Vente,1358280.9,185.53,4.0,3,0,2017,7321.084999730501,9
+ANO000423,2023-08-19,bureau à location - casablanca,Casablanca,Bourgogne,Bureau,Location,4622.04,83.84,0.0,0,2,1988,55.12929389312977,38
+ANO000307,2024-07-28,villa 265m² souissi,Rabat,Souissi,Villa,Vente,1976783.19,265.53,5.0,3,0,2016,7444.669867811547,10
+ANO000055,2024-02-16,villa moderne meknès,Meknès,Ville Nouvelle,Villa,Vente,4489994.3675,184.35,3.0,2,0,2017,24355.81430702468,9
+ANO001439,2023-04-27,appartement à vente - oujda,Oujda,Centre,Appartement,Vente,1836276.61,110.15,3.0,1,4,2000,16670.690966863367,26
+ANO001356,2023-02-03,appartement à location - meknès,Meknès,Ville Nouvelle,Appartement,Location,1896.22,89.73,4.0,2,2,2012,21.132508637022177,14
+ANO000679,2023-10-01,appartement à vente - casablanca,Casablanca,Californie,Appartement,Vente,677225.19,153.99,3.0,2,4,2005,4397.851743619715,21
+ANO001172,2023-03-19,beau appartement tanger,Tanger,Centre Ville,Appartement,Vente,340283.62,95.87,1.0,1,1,2013,3549.4275581516636,13
+ANO001303,2024-02-21,appartement à vente - tétouan,Tétouan,Inconnu,Appartement,Vente,709051.85,49.83,4.0,2,2,2014,14229.417017860727,12
+ANO001195,2024-07-02,terrain 153m² hay mohammadi,Agadir,Hay Mohammadi,Terrain,Vente,1376110.25,153.25,0.0,0,0,2010,8979.512234910277,16
+ANO000744,2024-08-03,appartement à vente - rabat,Rabat,Hay Riad,Appartement,Vente,2403005.48,67.88,2.0,1,3,2011,35400.78786093106,15
+ANO000502,2024-07-28,appartement moderne marrakech,Marrakech,Medina,Appartement,Location,2198.38,80.75,1.0,1,5,2006,27.22452012383901,20
+ANO000451,2024-03-28,villa à location - tanger,Tanger,Centre Ville,Villa,Location,16979.32,105.84,5.0,3,0,2014,160.42441421012848,12
+ANO000541,2024-05-10,appartement moderne oujda,Oujda,Inconnu,Appartement,Vente,563592.45,49.04,1.0,1,3,2017,11492.50509787928,9
+ANO000267,2024-04-21,appartement à location - oujda,Oujda,Centre,Appartement,Location,2213.59,85.74,4.0,3,2,2017,25.8174714252391,9
+ANO001142,2024-10-04,appartement à vente - oujda,Oujda,Inconnu,Appartement,Vente,45000.0,40.6,1.0,1,3,2018,1108.3743842364531,8
+ANO000294,2023-07-02,villa à vente - meknès,Meknès,Ville Nouvelle,Villa,Vente,4489994.3675,435.16499999999996,5.0,2,0,2005,10317.912441257913,21
+ANO000227,2024-05-18,appartement à vente - tanger,Tanger,Centre Ville,Appartement,Vente,662281.41,116.79,3.0,1,0,2015,5670.703056768559,11
+ANO001159,2024-12-17,villa 147m² meknès,Meknès,Inconnu,Villa,Vente,1841491.93,147.23,5.0,3,0,2017,12507.586293554303,9
+ANO001215,2023-10-16,beau villa marrakech,Marrakech,Targa,Villa,Vente,4489994.3675,247.2,4.0,1,0,2003,18163.4076355178,23
+ANO001346,2024-05-08,beau appartement tétouan,Tétouan,Centre,Appartement,Location,2659.22,97.92,1.0,1,0,2008,27.15706699346405,18
+ANO001457,2024-09-22,appartement à vente - meknès,Meknès,Hamria,Appartement,Vente,469301.73,90.58,2.0,1,1,1996,5181.074519761537,30
+ANO000660,2023-11-23,appartement moderne oujda,Oujda,Hay Qods,Appartement,Vente,663703.18,65.68,2.0,2,2,2013,10105.103227771011,13
+ANO001214,2024-05-01,villa 210m² rabat,Rabat,Inconnu,Villa,Vente,2428902.8,210.25,3.0,2,0,1997,11552.45089179548,29
+ANO000277,2023-09-21,bureau moderne casablanca,Casablanca,Bourgogne,Bureau,Location,4127.7,108.73,0.0,0,3,1979,37.962843741377725,47
+ANO000452,2023-10-16,terrain moderne casablanca,Casablanca,Bourgogne,Terrain,Vente,1027746.55,230.82,0.0,0,0,1961,4452.588813794299,65
+ANO000233,2024-01-08,beau appartement tétouan,Tétouan,Inconnu,Appartement,Location,8521.81,53.72,3.0,2,1,2017,158.6338421444527,9
+ANO000471,2023-08-05,beau appartement casablanca,Casablanca,Inconnu,Appartement,Vente,709383.3,98.91,2.0,2,2,2006,7172.007885956931,20
+ANO000387,2024-03-20,beau appartement rabat,Rabat,Hassan,Appartement,Vente,667811.86,76.88,2.0,1,5,1962,8686.418574401665,64
+ANO000176,2023-08-29,terrain à vente - casablanca,Casablanca,Ain Diab,Terrain,Vente,258535.37,104.69,0.0,0,0,2000,2469.5326201165344,26
+ANO000241,2024-02-13,terrain 94m² agadir,Agadir,Inconnu,Terrain,Vente,892340.53,94.78,0.0,0,0,1999,9414.86104663431,27
+ANO000388,2024-05-15,beau terrain tanger,Tanger,Inconnu,Terrain,Vente,1487282.77,133.25,0.0,0,0,1996,11161.596772983115,30
+ANO000722,2024-11-18,beau bureau kenitra,Kenitra,Hay Essalam,Bureau,Vente,1656059.62,183.22,0.0,0,3,2001,9038.639995633665,25
+ANO000693,2023-08-19,bureau moderne marrakech,Marrakech,Inconnu,Bureau,Vente,1446308.46,168.16,0.0,0,4,2008,8600.787702188392,18
+ANO000806,2023-09-24,appartement 98m² zouagha,Fès,Zouagha,Appartement,Vente,2108598.12,98.79,3.0,2,2,2005,21344.246583662312,21
+ANO000285,2024-12-06,appartement moderne oujda,Oujda,Hay Qods,Appartement,Vente,473513.54,114.73,2.0,2,0,2021,4127.198988930532,5
+ANO000467,2024-05-25,bureau moderne rabat,Rabat,Hassan,Bureau,Vente,1680165.56,93.72,0.0,0,0,1984,17927.502774221084,42
+ANO000833,2023-09-23,appartement à vente - kenitra,Kenitra,Hay Essalam,Appartement,Vente,1888414.83,78.01,1.0,1,4,2016,24207.343032944493,10
+ANO001282,2023-02-16,beau bureau marrakech,Marrakech,Medina,Bureau,Location,2605.21,184.35,0.0,0,2,2016,14.131868727963115,10
+ANO000882,2023-03-02,appartement 57m² rabat,Rabat,Inconnu,Appartement,Vente,1739164.44,57.76,2.0,1,4,1988,30110.187673130193,38
+ANO000479,2024-10-13,beau appartement meknès,Meknès,Hamria,Appartement,Vente,529945.39,92.06,1.0,1,2,2008,5756.521724961981,18
+ANO001363,2023-10-02,appartement à vente - kenitra,Kenitra,Inconnu,Appartement,Vente,653150.18,87.0,2.0,2,3,2019,7507.473333333334,7
+ANO000501,2024-09-30,appartement moderne kenitra,Kenitra,Hay Essalam,Appartement,Vente,643403.33,71.22,3.0,2,1,2003,9034.02597584948,23
+ANO001343,2024-02-05,beau appartement oujda,Oujda,Hay Qods,Appartement,Vente,456261.23,78.5,3.0,1,4,2022,5812.244968152866,4
+ANO000129,2024-11-23,beau villa meknès,Meknès,Inconnu,Villa,Vente,1820433.67,262.03,5.0,3,0,2012,6947.424607869329,14
+ANO001014,2024-07-03,beau appartement casablanca,Casablanca,Inconnu,Appartement,Location,2100.83,100.26,2.0,1,2,2002,20.953820067823656,24
+ANO000184,2024-03-19,terrain à location - tétouan,Tétouan,Inconnu,Terrain,Location,2475.22,310.39,0.0,0,0,2008,7.974548149102741,18
+ANO000586,2023-11-09,beau appartement oujda,Oujda,Inconnu,Appartement,Location,2859.36,81.56,2.0,1,5,2017,35.05836194212849,9
+ANO000620,2023-09-02,terrain moderne fès,Fès,Inconnu,Terrain,Location,2899.94,334.64,0.0,0,0,2003,8.66584986851542,23
+ANO000968,2023-05-02,appartement 70m² fès,Fès,Inconnu,Appartement,Vente,1830305.47,70.75,2.0,1,0,2004,25870.041978798585,22
+ANO000260,2024-10-04,beau bureau oujda,Oujda,Inconnu,Bureau,Vente,1100992.55,117.02,0.0,0,8,2014,9408.584430011964,12
+ANO000051,2023-04-10,appartement moderne tanger,Tanger,Centre Ville,Appartement,Vente,2100197.14,93.66,2.0,2,3,2004,22423.629510997227,22
+ANO001184,2024-06-28,beau villa agadir,Agadir,Hay Mohammadi,Villa,Location,8728.35,8.0,4.0,2,0,1997,1091.04375,29
+ANO000028,2023-07-24,appartement 121m² californie,Casablanca,Californie,Appartement,Vente,592853.51,121.95,3.0,1,4,1992,4861.447396473965,34
+ANO000506,2023-02-24,appartement 122m² tanger,Tanger,Inconnu,Appartement,Location,2141.56,122.84,3.0,2,3,2015,17.433734939759034,11
+ANO000068,2024-06-23,villa 336m² souissi,Rabat,Souissi,Villa,Vente,2480392.26,336.64,5.0,2,0,1999,7368.085373098859,27
+ANO000232,2024-08-03,beau villa marrakech,Marrakech,Medina,Villa,Vente,4489994.3675,297.45,3.0,2,0,2007,15094.95500924525,19
+ANO000300,2024-05-28,villa 346m² hay essalam,Kenitra,Hay Essalam,Villa,Vente,2273356.84,346.52,5.0,2,0,2009,6560.535726653584,17
+ANO000750,2024-10-04,appartement 2500m² agadir,Agadir,Inconnu,Appartement,Vente,1467874.55,435.16499999999996,1.0,1,0,2017,3373.1447841623294,9
+ANO000067,2023-06-03,beau bureau fès,Fès,Medina,Bureau,Vente,1223283.49,74.28,0.0,0,1,2005,16468.544561120085,21
+ANO000171,2023-01-05,villa moderne oujda,Oujda,Centre,Villa,Vente,4489994.3675,245.98,4.0,2,0,2008,18253.493647857547,18
+ANO001236,2023-01-25,beau appartement agadir,Agadir,Talborjt,Appartement,Location,2347.65,71.89,2.0,1,2,2020,32.656141327027406,6
+ANO000052,2024-01-07,villa à location - rabat,Rabat,Hay Riad,Villa,Location,9264.51,273.45,4.0,2,0,1989,33.88008776741635,37
+ANO001143,2024-05-06,villa 360m² hamria,Meknès,Hamria,Villa,Vente,2326284.42,360.76,4.0,2,0,2013,6448.2881139815945,13
+ANO000897,2023-12-18,villa moderne kenitra,Kenitra,Hay Essalam,Villa,Vente,2578394.34,299.0,3.0,1,0,2001,8623.392441471571,25
+ANO001433,2024-10-31,appartement 88m² centre,Agadir,Centre,Appartement,Location,1693.56,88.16,1.0,1,2,2002,19.210072595281307,24
+ANO000557,2024-04-27,appartement 98m² m'diq,Tétouan,M'Diq,Appartement,Location,2603.5,98.67,2.0,1,4,2010,26.38593290767204,16
+ANO000311,2023-02-19,beau villa agadir,Agadir,Talborjt,Villa,Location,7689.6,400.49,4.0,3,0,1998,19.20047941271942,28
+ANO000090,2024-06-20,appartement 73m² m'diq,Tétouan,M'Diq,Appartement,Vente,378383.03,74.0,1.0,1,2,2011,5113.284189189189,15
+ANO000657,2023-04-04,appartement 113m² hassan,Rabat,Hassan,Appartement,Location,2106.44,113.34,3.0,2,3,1999,18.58514205046762,27
+ANO000853,2023-09-06,appartement à vente - agadir,Agadir,Hay Mohammadi,Appartement,Vente,945700.9,85.08,2.0,2,1,2011,11115.431358721204,15
+ANO000183,2024-09-17,appartement moderne tanger,Tanger,Inconnu,Appartement,Location,2476.99,79.92,1.0,1,4,2012,30.993368368368365,14
+ANO000216,2023-07-07,terrain à vente - kenitra,Kenitra,Centre,Terrain,Vente,718182.93,15.0,0.0,0,0,2009,47878.862,17
+ANO000059,2023-12-26,villa moderne casablanca,Casablanca,Bourgogne,Villa,Vente,2338345.4,316.17,5.0,3,0,2003,7395.8484359679915,23
+ANO000235,2024-01-13,villa moderne casablanca,Casablanca,Anfa,Villa,Location,19773.94,137.32,4.0,2,0,1976,143.99898048354208,50
+ANO000877,2024-12-04,appartement à vente - marrakech,Marrakech,Gueliz,Appartement,Vente,1822782.39,73.01,2.0,1,10,2012,24966.20175318449,14
+ANO001258,2024-02-01,beau bureau tétouan,Tétouan,M'Diq,Bureau,Vente,1000971.66,88.72,0.0,0,0,2003,11282.367673579802,23
+ANO000607,2023-04-23,appartement 60m² medina,Marrakech,Medina,Appartement,Vente,1915547.9,60.32,1.0,1,0,2009,31756.43070291777,17
+ANO000817,2023-12-01,appartement à vente - marrakech,Marrakech,Medina,Appartement,Vente,1686493.73,67.74,4.0,3,5,2002,24896.571154413938,24
+ANO000741,2024-06-15,bureau moderne agadir,Agadir,Hay Mohammadi,Bureau,Vente,1056663.94,94.1,0.0,0,0,2015,11229.159829968119,11
+ANO000134,2024-01-29,beau terrain fès,Fès,Zouagha,Terrain,Vente,1171344.89,108.67,0.0,0,0,1991,10778.916812367717,35
+ANO000474,2023-07-12,villa à vente - meknès,Meknès,Hamria,Villa,Vente,2453917.88,293.06,6.0,4,0,2018,8373.431652221389,8
+ANO001036,2023-07-09,appartement 52m² hamria,Meknès,Hamria,Appartement,Vente,593370.08,52.67,2.0,2,2,2014,11265.807480539204,12
+ANO001288,2023-12-29,terrain moderne tanger,Tanger,Inconnu,Terrain,Location,2252.79,299.15,0.0,0,0,2008,7.530636804278791,18
+ANO001499,2024-10-29,appartement 126m² centre,Oujda,Centre,Appartement,Vente,652804.3,126.93,4.0,3,0,2011,5143.026077365477,15
+ANO000791,2024-12-12,bureau à vente - oujda,Oujda,Centre,Bureau,Vente,1137640.73,98.07,0.0,0,2,2011,11600.29295401244,15
+ANO000970,2023-12-01,beau appartement tanger,Tanger,Centre Ville,Appartement,Location,1657.57,73.75,1.0,1,0,2020,22.47552542372881,6
+ANO000494,2024-07-17,appartement 103m² hassan,Rabat,Hassan,Appartement,Vente,497505.0,103.06,1.0,1,0,1994,4827.333592082282,32
+ANO001187,2024-04-20,bureau moderne kenitra,Kenitra,Centre,Bureau,Vente,1154748.78,68.03,0.0,0,3,2011,16974.111127443775,15
+ANO000688,2023-06-30,appartement 94m² hamria,Meknès,Hamria,Appartement,Vente,1945051.28,94.76,3.0,1,0,2009,20526.079358379062,17
+ANO001362,2024-07-09,villa à vente - tanger,Tanger,Iberia,Villa,Vente,3132539.17,354.89,4.0,3,0,2008,8826.789061399308,18
+ANO000811,2023-04-11,villa moderne marrakech,Marrakech,Targa,Villa,Location,9929.21,168.43,3.0,2,0,2009,58.95155257376951,17
+ANO000523,2024-08-28,beau villa tanger,Tanger,Iberia,Villa,Vente,4489994.3675,291.28,5.0,3,0,1997,15414.701893367208,29
+ANO001031,2024-06-21,beau appartement tétouan,Tétouan,M'Diq,Appartement,Vente,331842.49,103.99,2.0,1,1,2009,3191.1000096163093,17
+ANO000462,2023-04-05,villa moderne kenitra,Kenitra,Centre,Villa,Vente,1897142.54,309.37,6.0,2,0,2012,6132.277014578013,14
+ANO000935,2024-02-28,villa à location - agadir,Agadir,Inconnu,Villa,Location,26098.8,169.68,4.0,3,0,2009,153.8118811881188,17
+ANO000976,2024-09-24,terrain moderne tétouan,Tétouan,Centre,Terrain,Vente,875672.12,286.05,0.0,0,0,2011,3061.2554448522983,15
+ANO001319,2024-06-02,appartement moderne casablanca,Casablanca,Californie,Appartement,Vente,480322.2,69.72,2.0,2,4,2003,6889.302925989673,23
+ANO000599,2024-02-25,terrain moderne meknès,Meknès,Ville Nouvelle,Terrain,Location,3455.84,209.76,0.0,0,0,2007,16.475209763539283,19
+ANO000616,2024-02-16,bureau à vente - rabat,Rabat,Ocean,Bureau,Vente,788929.94,170.63,0.0,0,0,1987,4623.629725136259,39
+ANO000566,2024-04-16,bureau 79m² californie,Casablanca,Californie,Bureau,Vente,1975571.6,79.99,0.0,0,0,1989,24697.732216527067,37
+ANO000007,2023-04-19,beau appartement agadir,Agadir,Hay Mohammadi,Appartement,Location,1764.15,49.69,2.0,1,0,2011,35.50311933990743,15
+ANO001426,2024-02-19,villa 202m² hivernage,Marrakech,Hivernage,Villa,Vente,2149359.64,202.12,3.0,2,0,2002,10634.076983969919,24
+ANO001201,2024-02-09,appartement à vente - oujda,Oujda,Inconnu,Appartement,Vente,451127.74,67.02,3.0,2,1,2024,6731.2405252163535,2
+ANO000670,2024-06-07,beau appartement casablanca,Casablanca,Bourgogne,Appartement,Location,1807.8,101.48,3.0,1,8,2014,17.814347654710286,12
+ANO000195,2024-07-12,appartement à location - agadir,Agadir,Hay Mohammadi,Appartement,Location,9012.45,141.77,4.0,2,0,2011,63.57092473725048,15
+ANO000987,2024-03-05,appartement à vente - casablanca,Casablanca,Bourgogne,Appartement,Vente,2454248.06,57.34,2.0,1,2,2003,42801.675270317406,23
+ANO000903,2024-03-01,bureau 120m² hay riad,Rabat,Hay Riad,Bureau,Vente,1257955.13,120.96,0.0,0,7,1994,10399.7613260582,32
+ANO000915,2024-05-02,villa à location - casablanca,Casablanca,Anfa,Villa,Location,24261.09,294.65,4.0,2,0,2003,82.33867300186662,23
+ANO000813,2023-04-23,beau bureau oujda,Oujda,Centre,Bureau,Vente,1147410.96,153.04,0.0,0,2,2011,7497.457919498171,15
+ANO000638,2023-07-31,appartement moderne tétouan,Tétouan,Centre,Appartement,Vente,2892520.06,100.95,2.0,3,9,2014,28652.99712729074,12
+ANO001231,2023-12-19,appartement moderne marrakech,Marrakech,Hivernage,Appartement,Vente,614003.11,105.99,1.0,1,0,2019,5793.0286819511275,7
+ANO001345,2023-03-28,appartement à vente - oujda,Oujda,Hay Qods,Appartement,Vente,411861.55,15.0,2.0,1,6,2003,27457.436666666665,23
+ANO001194,2024-04-09,villa moderne fès,Fès,Medina,Villa,Vente,4400647.6,419.98,5.0,3,0,2019,10478.23134434973,7
+ANO000618,2024-05-13,appartement à location - agadir,Agadir,Talborjt,Appartement,Location,10840.5,55.16,3.0,2,2,2017,196.52828136330675,9
+ANO000829,2023-09-30,beau terrain tanger,Tanger,Centre Ville,Terrain,Vente,635132.86,403.15,0.0,0,0,2006,1575.4256728264913,20
+ANO000379,2023-12-09,appartement moderne agadir,Agadir,Inconnu,Appartement,Vente,520701.2,109.1,2.0,3,4,2011,4772.696608615949,15
+ANO001166,2024-05-08,villa moderne tanger,Tanger,Iberia,Villa,Vente,3167577.02,315.24,4.0,2,0,2010,10048.14433447532,16
+ANO001021,2024-09-08,beau appartement meknès,Meknès,Ville Nouvelle,Appartement,Vente,588094.39,76.68,2.0,1,2,2009,7669.462571726655,17
+ANO000960,2023-04-19,appartement moderne kenitra,Kenitra,Centre,Appartement,Location,1879.47,8.0,2.0,2,4,2008,234.93375,18
+ANO000649,2023-02-06,beau appartement rabat,Rabat,Agdal,Appartement,Location,8994.52,75.76,4.0,2,7,2005,118.72386483632523,21
+ANO000597,2024-10-16,beau appartement fès,Fès,Zouagha,Appartement,Vente,588300.94,118.51,4.0,2,5,1971,4964.145979242257,55
+ANO000166,2023-12-24,appartement à vente - oujda,Oujda,Hay Qods,Appartement,Vente,614669.21,435.16499999999996,2.0,2,1,2008,1412.4968919835005,18
+ANO001391,2023-04-15,beau villa marrakech,Marrakech,Medina,Villa,Location,14743.18,237.15,5.0,2,0,2006,62.168163609529834,20
+ANO000322,2023-06-10,beau villa kenitra,Kenitra,Hay Essalam,Villa,Vente,4489994.3675,242.82,3.0,1,0,2021,18491.040142904207,5
+ANO001388,2023-12-17,villa moderne agadir,Agadir,Talborjt,Villa,Location,9759.65,228.51,5.0,3,0,2011,42.70994704826922,15
+ANO000427,2024-06-05,appartement à location - tanger,Tanger,Inconnu,Appartement,Location,8307.28,77.27,3.0,1,0,2011,107.50977093309177,15
+ANO000428,2024-06-26,villa à location - oujda,Oujda,Inconnu,Villa,Location,8495.06,306.65,5.0,2,0,2017,27.702788195010598,9
+ANO000841,2024-07-05,appartement moderne tétouan,Tétouan,Inconnu,Appartement,Vente,4489994.3675,159.63,2.0,1,2,2012,28127.509662970617,14
+ANO001124,2023-12-29,beau appartement meknès,Meknès,Ville Nouvelle,Appartement,Vente,2052426.07,83.06,3.0,2,2,2000,24710.162171923912,26
+ANO000952,2023-08-20,villa moderne tétouan,Tétouan,Inconnu,Villa,Vente,4489994.3675,347.44,5.0,2,0,2005,12923.07842361271,21
+ANO001278,2023-04-09,appartement moderne oujda,Oujda,Centre,Appartement,Vente,486604.35,110.9,2.0,2,0,1998,4387.775924256086,28
+ANO000570,2023-01-12,appartement moderne oujda,Oujda,Inconnu,Appartement,Location,3111.94,81.68,3.0,2,2,2002,38.09916748285994,24
+ANO000375,2024-12-27,terrain moderne fès,Fès,Zouagha,Terrain,Vente,991619.07,162.84,0.0,0,0,2024,6089.530029476787,2
+ANO001241,2024-12-06,beau appartement oujda,Oujda,Hay Qods,Appartement,Vente,2398232.61,127.58,2.0,1,5,1996,18797.872785703086,30
+ANO000685,2024-07-05,villa moderne rabat,Rabat,Ocean,Villa,Vente,4489994.3675,225.7,3.0,1,0,1979,19893.63920026584,47
+ANO000081,2023-05-05,terrain 286m² centre ville,Tanger,Centre Ville,Terrain,Vente,562243.78,286.23,0.0,0,0,2014,1964.3076546832967,12
+ANO001264,2024-03-12,villa à vente - oujda,Oujda,Inconnu,Villa,Vente,2851639.02,296.89,6.0,3,0,2006,9605.035602411668,20
+ANO001176,2023-03-02,appartement 80m² talborjt,Agadir,Talborjt,Appartement,Vente,409134.4,80.05,3.0,1,0,2024,5110.985633978764,2
+ANO001249,2023-02-22,beau appartement casablanca,Casablanca,Bourgogne,Appartement,Location,1722.33,80.46,2.0,1,4,2003,21.406040268456376,23
+ANO000336,2023-08-18,bureau moderne casablanca,Casablanca,Californie,Bureau,Location,5429.58,155.81,0.0,0,0,2009,34.84744239779218,17
+ANO000644,2023-03-01,bureau moderne meknès,Meknès,Hamria,Bureau,Location,7933.36,70.82,0.0,0,7,2013,112.02146286359786,13
+ANO000547,2024-05-03,appartement moderne tétouan,Tétouan,M'Diq,Appartement,Vente,797502.99,58.31,2.0,2,0,2010,13676.950608814954,16
+ANO000954,2024-12-12,appartement 71m² ocean,Rabat,Ocean,Appartement,Location,2293.17,71.72,3.0,1,10,2007,31.9739263803681,19
+ANO000115,2023-07-11,beau villa meknès,Meknès,Inconnu,Villa,Vente,2322483.29,209.44,5.0,2,0,2006,11089.01494461421,20
+ANO001280,2023-09-24,terrain moderne oujda,Oujda,Hay Qods,Terrain,Vente,913930.29,435.16499999999996,0.0,0,0,2007,2100.1925476543383,19
+ANO000406,2024-11-11,villa 3000m² centre ville,Tanger,Centre Ville,Villa,Vente,2823871.04,435.16499999999996,3.0,1,0,2012,6489.19614399136,14
+ANO000486,2024-03-15,appartement à vente - marrakech,Marrakech,Gueliz,Appartement,Vente,338708.47,8.0,3.0,2,6,2013,42338.55875,13
+ANO000775,2023-01-24,villa 383m² hay essalam,Kenitra,Hay Essalam,Villa,Vente,2428886.43,383.96,3.0,1,0,2009,6325.88402437754,17
+ANO000331,2023-06-29,beau appartement tanger,Tanger,Inconnu,Appartement,Location,2300.02,33.96,1.0,1,2,2008,67.72732626619552,18
+ANO000017,2024-01-02,appartement 40m² malabata,Tanger,Malabata,Appartement,Vente,2137447.32,40.92,4.0,2,8,2012,52234.78299120234,14
+ANO000856,2024-10-28,appartement 60m² ville nouvelle,Fès,Ville Nouvelle,Appartement,Vente,501027.9,60.1,3.0,2,9,2009,8336.57071547421,17
+ANO001115,2024-07-15,beau terrain tétouan,Tétouan,Inconnu,Terrain,Vente,492089.24,435.16499999999996,0.0,0,0,2002,1130.8107039858446,24
+ANO000292,2023-04-26,appartement à vente - marrakech,Marrakech,Targa,Appartement,Vente,1707627.98,84.17,2.0,2,0,2024,20287.845788285613,2
+ANO000112,2023-02-13,appartement 109m² tanger,Tanger,Inconnu,Appartement,Location,1874.96,109.38,3.0,2,0,2008,17.14170780764308,18
+ANO001340,2024-04-21,appartement moderne meknès,Meknès,Ville Nouvelle,Appartement,Vente,633540.16,72.06,2.0,1,2,2009,8791.842353594227,17
+ANO000671,2024-12-12,terrain 208m² gueliz,Marrakech,Gueliz,Terrain,Vente,317732.04,208.47,0.0,0,0,2009,1524.1139732335587,17
+ANO000473,2023-11-21,bureau à vente - casablanca,Casablanca,Non Spécifié,Bureau,Vente,1222805.25,130.74,0.0,0,4,2003,9352.954336851766,23
+ANO001434,2023-12-30,beau bureau tétouan,Tétouan,Centre,Bureau,Location,3531.96,103.06,0.0,0,3,1999,34.270910149427515,27
+ANO000647,2024-09-25,appartement 87m² fès,Fès,Inconnu,Appartement,Vente,680294.36,87.45,2.0,2,0,2002,7779.237964551172,24
+ANO001468,2023-06-25,appartement 63m² hay essalam,Kenitra,Hay Essalam,Appartement,Vente,2428771.95,63.02,2.0,1,0,2012,38539.70088860679,14
+ANO000458,2023-12-08,appartement 50m² hivernage,Marrakech,Hivernage,Appartement,Vente,755405.02,50.7,2.0,1,2,1997,14899.507297830374,29
+ANO000341,2024-03-26,appartement moderne casablanca,Casablanca,Maarif,Appartement,Vente,612740.26,70.66,4.0,2,2,1999,8671.6708180017,27
+ANO001252,2024-10-14,appartement moderne meknès,Meknès,Hamria,Appartement,Vente,496213.05,67.69,2.0,2,2,2009,7330.669966021569,17
+ANO000181,2024-08-09,appartement 56m² hay qods,Oujda,Hay Qods,Appartement,Location,320000.0,56.76,8.5,10,6,2014,5637.7730796335445,12
+ANO000739,2024-09-23,villa à vente - rabat,Rabat,Hay Riad,Villa,Vente,4489994.3675,271.27,4.0,2,0,1999,16551.754220886938,27
+ANO000237,2023-11-28,appartement à location - tétouan,Tétouan,Inconnu,Appartement,Location,4668.91,127.41,2.0,1,9,2010,36.64476885644769,16
+ANO000160,2023-03-31,appartement 161m² meknès,Meknès,Inconnu,Appartement,Vente,587350.02,161.97,3.0,2,0,2009,3626.2889423967404,17
+ANO000032,2023-08-15,beau villa meknès,Meknès,Ville Nouvelle,Villa,Vente,2036168.93,218.63,4.0,3,0,1998,9313.309838539999,28
+ANO000415,2024-04-29,beau appartement fès,Fès,Zouagha,Appartement,Location,7069.31,59.63,3.0,1,8,2002,118.55290960925709,24
+ANO000012,2023-03-02,beau appartement marrakech,Marrakech,Targa,Appartement,Location,1692.3,105.56,2.0,3,2,2000,16.031640773020083,26
+ANO000219,2024-10-07,terrain 307m² hay essalam,Kenitra,Hay Essalam,Terrain,Vente,1572007.94,307.11,0.0,0,0,2010,5118.712969294389,16
+ANO000941,2024-11-29,villa 317m² oujda,Oujda,Inconnu,Villa,Vente,2060558.3,317.61,5.0,3,0,2009,6487.699694593999,17
+ANO001121,2024-06-08,appartement moderne tétouan,Tétouan,M'Diq,Appartement,Location,6154.67,42.82,2.0,1,2,1995,143.73353573096685,31
+ANO001247,2024-04-23,bureau à vente - tétouan,Tétouan,Centre,Bureau,Vente,1051766.9,66.08,0.0,0,1,2004,15916.56930992736,22
+ANO000214,2024-02-27,villa moderne fès,Fès,Ville Nouvelle,Villa,Vente,1552460.61,223.14,4.0,2,0,2024,6957.338935197635,2
+ANO001026,2024-10-16,appartement moderne casablanca,Casablanca,Non Spécifié,Appartement,Location,3072.67,104.38,2.0,2,4,2003,29.437344318835027,23
+ANO000864,2024-06-25,appartement 115m² centre,Oujda,Centre,Appartement,Vente,542377.05,115.94,1.0,1,0,2006,4678.083922718648,20
+ANO001059,2024-08-27,terrain moderne tétouan,Tétouan,Inconnu,Terrain,Vente,499334.89,209.71,0.0,0,0,1998,2381.0733393734204,28
+ANO000476,2023-04-12,appartement à vente - rabat,Rabat,Agdal,Appartement,Vente,1213457.36,136.41,3.0,2,2,1983,8895.662781321018,43
+ANO001440,2023-01-15,beau villa meknès,Meknès,Ville Nouvelle,Villa,Vente,2763954.5,262.36,4.0,2,0,2007,10534.969126391217,19
+ANO001060,2023-10-10,villa moderne tanger,Tanger,Inconnu,Villa,Vente,4489994.3675,328.02,4.0,3,0,2014,13688.1725733187,12
+ANO001147,2024-07-16,appartement 92m² hamria,Meknès,Hamria,Appartement,Vente,395403.09,92.32,3.0,2,2,2011,4282.962413344888,15
+ANO000995,2024-03-06,bureau à vente - fès,Fès,Medina,Bureau,Vente,1492996.84,131.55,0.0,0,8,1975,11349.272824021284,51
+ANO000713,2023-05-28,appartement 123m² hivernage,Marrakech,Hivernage,Appartement,Vente,562222.76,123.73,4.0,2,2,2009,4543.948597753172,17
+ANO000997,2024-01-24,appartement moderne casablanca,Casablanca,Anfa,Appartement,Vente,414375.55,145.29,2.0,1,3,2022,2852.058297198706,4
+ANO001312,2024-10-16,villa moderne casablanca,Casablanca,Hay Mohammadi,Villa,Vente,4489994.3675,254.81,4.0,3,0,2005,17620.950384600288,21
+ANO000916,2024-01-20,appartement 91m² tétouan,Tétouan,Inconnu,Appartement,Vente,514407.1,91.03,1.0,1,0,2000,5650.962320114248,26
+ANO000738,2024-02-22,villa 320m² anfa,Casablanca,Anfa,Villa,Location,27627.09,320.59,4.0,3,0,1993,86.17576967466235,33
+ANO001192,2023-06-13,appartement moderne kenitra,Kenitra,Inconnu,Appartement,Vente,573286.23,53.25,2.0,1,3,2012,10765.938591549295,14
+ANO000080,2024-05-17,beau appartement tanger,Tanger,Inconnu,Appartement,Location,8298.33,68.46,4.0,2,3,2016,121.21428571428572,10
+ANO000374,2024-02-07,appartement à vente - kenitra,Kenitra,Inconnu,Appartement,Vente,2420261.76,112.64,2.0,2,2,2019,21486.69886363636,7
+ANO000704,2024-03-10,appartement moderne rabat,Rabat,Hay Riad,Appartement,Vente,2241274.97,71.4,3.0,1,5,1999,31390.40574229692,27
+ANO000637,2024-07-01,appartement à location - casablanca,Casablanca,Inconnu,Appartement,Location,1626.92,88.57,3.0,1,2,2024,18.368747883030373,2
+ANO001205,2023-10-20,appartement à vente - agadir,Agadir,Talborjt,Appartement,Vente,528508.81,94.9,2.0,2,2,2011,5569.112855637513,15
+ANO000230,2024-03-20,appartement moderne fès,Fès,Ville Nouvelle,Appartement,Vente,1850071.68,102.77,3.0,1,2,2006,18002.05974506179,20
+ANO001196,2023-12-28,beau appartement marrakech,Marrakech,Targa,Appartement,Vente,1482596.95,67.61,2.0,2,0,2002,21928.66365922201,24
+ANO000247,2024-06-17,appartement 110m² tétouan,Tétouan,Inconnu,Appartement,Vente,749856.93,110.36,2.0,1,3,1995,6794.644164552375,31
+ANO000894,2023-05-03,appartement à vente - casablanca,Casablanca,Anfa,Appartement,Vente,518386.21,101.98,2.0,2,0,1995,5083.214453814473,31
+ANO001168,2023-03-16,appartement à vente - tétouan,Tétouan,Centre,Appartement,Vente,1749074.62,86.13,3.0,2,6,2010,20307.379774759087,16
+ANO000170,2024-01-26,bureau 121m² centre,Kenitra,Centre,Bureau,Vente,854403.69,121.94,0.0,0,7,2003,7006.754879448909,23
+ANO000953,2023-04-08,beau terrain casablanca,Casablanca,Hay Mohammadi,Terrain,Vente,584624.33,272.34,0.0,0,0,2017,2146.6708158919,9
+ANO000293,2024-08-29,villa moderne tétouan,Tétouan,Centre,Villa,Location,7764.78,267.9,4.0,2,0,2009,28.98387458006719,17
+ANO001441,2023-11-28,appartement 82m² ville nouvelle,Fès,Ville Nouvelle,Appartement,Vente,1992050.55,82.32,2.0,2,6,2018,24198.86479591837,8
+ANO000562,2023-06-24,beau appartement casablanca,Casablanca,Inconnu,Appartement,Vente,2129743.71,55.52,3.0,1,2,2017,38359.93713976945,9
+ANO001226,2024-02-11,appartement moderne marrakech,Marrakech,Targa,Appartement,Vente,558744.89,86.83,3.0,1,2,2008,6434.929056777612,18
+ANO001392,2024-05-14,beau appartement kenitra,Kenitra,Hay Essalam,Appartement,Vente,434050.44,80.62,1.0,1,3,2013,5383.905234433143,13
+ANO000835,2023-04-26,bureau 95m² fès,Fès,Inconnu,Bureau,Vente,1067476.65,95.51,0.0,0,8,1983,11176.595644435136,43
+ANO001269,2024-03-04,bureau moderne meknès,Meknès,Hamria,Bureau,Vente,842884.99,140.54,0.0,0,0,2010,5997.473957592145,16
+ANO000444,2024-10-21,appartement moderne casablanca,Casablanca,Anfa,Appartement,Location,8959.89,123.27,8.5,13,1,2003,72.6850815283524,23
+ANO001275,2023-01-03,beau villa meknès,Meknès,Hamria,Villa,Vente,2177553.48,264.6,4.0,2,0,2004,8229.604988662131,22
+ANO001404,2024-10-25,appartement 78m² hay qods,Oujda,Hay Qods,Appartement,Vente,414873.52,78.59,2.0,1,6,2005,5278.960682020614,21
+ANO000573,2023-03-28,villa à vente - kenitra,Kenitra,Centre,Villa,Vente,2365990.17,265.24,4.0,3,0,2015,8920.186133313226,11
+ANO000420,2024-01-26,terrain 215m² hay essalam,Kenitra,Hay Essalam,Terrain,Vente,925705.7,215.4,0.0,0,0,2009,4297.61234911792,17
+ANO000366,2024-09-12,villa moderne marrakech,Marrakech,Inconnu,Villa,Location,23515.7,256.29,3.0,2,0,1994,91.75426274922938,32
+ANO001427,2024-06-28,appartement moderne tétouan,Tétouan,Centre,Appartement,Location,7891.0,94.1,1.0,1,0,2024,83.8575982996812,2
+ANO000931,2024-11-09,appartement 71m² hay qods,Oujda,Hay Qods,Appartement,Vente,2238011.79,71.06,1.0,1,7,2006,31494.67759639741,20
+ANO000413,2023-06-24,appartement 71m² hivernage,Marrakech,Hivernage,Appartement,Vente,2671080.33,71.16,2.0,1,5,2014,37536.26096121417,12
+ANO001062,2023-10-25,appartement moderne tanger,Tanger,Inconnu,Appartement,Location,2041.22,65.5,2.0,1,0,2020,31.163664122137405,6
+ANO001233,2023-02-20,beau terrain meknès,Meknès,Ville Nouvelle,Terrain,Vente,628476.19,339.91,0.0,0,0,2017,1848.9488099791117,9
+ANO000643,2023-01-26,villa 227m² oujda,Oujda,Inconnu,Villa,Vente,934856.24,227.12,5.0,2,0,2011,4116.133497710462,15
+ANO000490,2024-07-04,appartement 55m² maarif,Casablanca,Maarif,Appartement,Location,2389.44,55.1,2.0,2,1,2006,43.36551724137931,20
+ANO001473,2023-09-18,appartement moderne casablanca,Casablanca,Bourgogne,Appartement,Vente,2104826.72,36.26,3.0,2,6,2003,58048.17209045781,23
+ANO001025,2023-05-06,appartement 125m² zouagha,Fès,Zouagha,Appartement,Location,8323.73,125.8,4.0,3,5,1989,66.16637519872813,37
+ANO000728,2023-07-01,villa 235m² centre,Kenitra,Centre,Villa,Vente,4489994.3675,235.57,3.0,2,0,2009,19060.12806172263,17
+ANO000069,2023-12-11,beau appartement tétouan,Tétouan,Centre,Appartement,Location,5795.73,61.55,2.0,1,8,2014,94.1629569455727,12
+ANO001053,2024-04-17,appartement 87m² hay qods,Oujda,Hay Qods,Appartement,Vente,1505029.34,87.74,2.0,1,2,2020,17153.2863004331,6
+ANO000056,2024-10-28,beau appartement kenitra,Kenitra,Centre,Appartement,Location,2398.13,105.55,3.0,2,3,2024,22.72032212221696,2
+ANO000880,2023-05-02,bureau à location - casablanca,Casablanca,Bourgogne,Bureau,Location,6306.1,78.7,0.0,0,4,2005,80.12833545108005,21
+ANO001328,2024-09-04,beau bureau agadir,Agadir,Centre,Bureau,Vente,1856245.83,246.08,0.0,0,8,2001,7543.261662873862,25
+ANO000328,2023-09-02,terrain à vente - rabat,Rabat,Hassan,Terrain,Vente,927637.27,183.96,0.0,0,0,1999,5042.6031202435315,27
+ANO000048,2023-05-21,appartement 44m² rabat,Rabat,Inconnu,Appartement,Location,2827.43,44.81,4.0,3,0,2002,63.09819236777504,24
+ANO001030,2024-09-13,terrain 65m² maarif,Casablanca,Maarif,Terrain,Vente,1165691.24,65.87,0.0,0,0,2003,17696.845908607862,23
+ANO001096,2024-05-12,beau bureau meknès,Meknès,Hamria,Bureau,Vente,1801367.93,106.8,0.0,0,0,2008,16866.740917602998,18
+ANO000158,2024-08-26,terrain 118m² tanger,Tanger,Inconnu,Terrain,Vente,109423.65,118.18,0.0,0,0,2020,925.906667794889,6
+ANO001050,2023-07-07,appartement à location - fès,Fès,Inconnu,Appartement,Location,1858.16,82.23,2.0,1,3,1986,22.59710567919251,40
+ANO000383,2023-01-09,beau appartement kenitra,Kenitra,Inconnu,Appartement,Vente,1561489.97,49.0,2.0,1,4,2022,31867.142244897957,4
+ANO001198,2024-01-28,appartement 142m² centre,Kenitra,Centre,Appartement,Vente,2241648.36,142.59,3.0,1,3,1998,15720.936671575846,28
+ANO000461,2023-12-12,appartement moderne oujda,Oujda,Inconnu,Appartement,Vente,631351.1,72.8,2.0,2,5,2024,8672.40521978022,2
+ANO001478,2024-04-16,beau appartement rabat,Rabat,Souissi,Appartement,Vente,282343.84,90.67,3.0,2,1,1991,3113.9719863240325,35
+ANO000025,2023-05-22,villa moderne marrakech,Marrakech,Hivernage,Villa,Vente,2182086.98,375.17,4.0,2,0,1989,5816.261907935069,37
+ANO000801,2024-11-16,beau villa agadir,Agadir,Centre,Villa,Vente,1839131.22,264.15,5.0,2,0,2005,6962.45019875071,21
+ANO001415,2024-12-20,terrain moderne fès,Fès,Ville Nouvelle,Terrain,Location,2492.13,383.84,0.0,0,0,2000,6.492627136306795,26
+ANO001022,2023-11-02,appartement 47m² gueliz,Marrakech,Gueliz,Appartement,Vente,486480.15,47.14,3.0,2,6,2012,10319.90135765804,14
+ANO000397,2024-08-05,appartement 60m² oujda,Oujda,Inconnu,Appartement,Vente,616006.25,60.79,3.0,2,3,2010,10133.348412567857,16
+ANO000939,2024-02-02,appartement moderne agadir,Agadir,Inconnu,Appartement,Vente,2733022.82,105.35,2.0,2,3,2013,25942.314380635977,13
+ANO000849,2023-03-03,beau appartement casablanca,Casablanca,Maarif,Appartement,Vente,2970686.59,95.82,2.0,1,0,1979,31002.782195783762,47
+ANO000498,2024-07-12,appartement à vente - agadir,Agadir,Centre,Appartement,Vente,856983.91,70.89,3.0,2,2,2011,12088.925236281564,15
+ANO000714,2024-05-09,bureau moderne rabat,Rabat,Hassan,Bureau,Vente,612989.89,126.59,0.0,0,5,2000,4842.324749190299,26
+ANO000984,2024-10-03,villa à location - casablanca,Casablanca,Bourgogne,Villa,Location,5539.05,346.48,4.0,3,0,2011,15.986637035326714,15
+ANO001265,2023-02-27,villa à location - tanger,Tanger,Centre Ville,Villa,Location,9314.4,230.75,4.0,2,0,2010,40.365763813651135,16
+ANO000226,2024-01-23,villa moderne tanger,Tanger,Inconnu,Villa,Vente,4489994.3675,161.15,4.0,3,0,2024,27862.205197021405,2
+ANO000288,2023-01-15,terrain à vente - marrakech,Marrakech,Medina,Terrain,Vente,345276.77,435.16499999999996,0.0,0,0,2024,793.4387416267394,2
+ANO000804,2023-05-13,bureau à vente - fès,Fès,Medina,Bureau,Vente,740694.68,152.75,0.0,0,2,2002,4849.065008183306,24
+ANO001132,2024-12-30,appartement 134m² meknès,Meknès,Inconnu,Appartement,Vente,540920.13,134.31,3.0,2,2,2009,4027.4002680366316,17
+ANO000975,2024-10-15,terrain moderne casablanca,Casablanca,Hay Mohammadi,Terrain,Location,2966.36,292.3,0.0,0,0,2001,10.1483407458091,25
+ANO000431,2024-03-11,villa moderne marrakech,Marrakech,Gueliz,Villa,Vente,4489994.3675,435.16499999999996,4.0,2,0,2009,10317.912441257913,17
+ANO000640,2024-11-09,beau appartement tanger,Tanger,Malabata,Appartement,Location,1901.99,80.8,3.0,2,1,2006,23.539480198019803,20
+ANO000687,2024-10-31,villa 265m² ain diab,Casablanca,Ain Diab,Villa,Vente,4489994.3675,265.49,4.0,2,0,2012,16912.103534973066,14
+ANO000805,2023-11-09,appartement moderne tétouan,Tétouan,Inconnu,Appartement,Vente,415294.62,62.06,3.0,1,2,2018,6691.824363519175,8
+ANO001448,2023-02-24,villa 405m² meknès,Meknès,Inconnu,Villa,Vente,4489994.3675,405.87,4.0,2,0,2009,11062.641652499567,17
+ANO000901,2023-05-10,beau appartement rabat,Rabat,Hay Riad,Appartement,Vente,2154723.41,112.27,4.0,3,2,2024,19192.33463970785,2
+ANO001435,2024-03-15,beau appartement fès,Fès,Zouagha,Appartement,Location,6441.41,102.59,2.0,3,2,2002,62.78789355687689,24
+ANO001324,2024-11-20,villa à vente - tanger,Tanger,Iberia,Villa,Vente,2845322.23,218.22,4.0,3,0,2001,13038.778434607277,25
+ANO000198,2023-10-11,bureau à vente - fès,Fès,Zouagha,Bureau,Vente,1008937.02,139.16,0.0,0,2,2002,7250.19416498994,24
+ANO001174,2024-02-16,bureau moderne tanger,Tanger,Iberia,Bureau,Location,1253.09,140.11,0.0,0,2,1990,8.943615730497465,36
+ANO000385,2023-01-07,villa 144m² ville nouvelle,Fès,Ville Nouvelle,Villa,Vente,1880519.13,144.15,4.0,2,0,2024,13045.571488033298,2
+ANO000070,2023-07-18,appartement à vente - fès,Fès,Inconnu,Appartement,Vente,611654.31,97.88,3.0,1,5,2024,6249.022374335922,2
+ANO000459,2023-04-23,terrain moderne casablanca,Casablanca,Hay Mohammadi,Terrain,Location,4965.4,274.88,0.0,0,0,1989,18.063882421420256,37
+ANO000139,2024-08-10,appartement moderne rabat,Rabat,Ocean,Appartement,Location,2359.51,66.29,4.0,2,3,1999,35.59375471413486,27
+ANO001471,2023-03-23,beau terrain casablanca,Casablanca,Californie,Terrain,Vente,599496.44,292.67,0.0,0,0,1984,2048.3699730071407,42
+ANO000141,2023-07-20,appartement moderne kenitra,Kenitra,Centre,Appartement,Location,3189.16,128.88,8.5,10,4,2009,24.745189323401615,17
+ANO000533,2024-02-23,appartement à vente - oujda,Oujda,Hay Qods,Appartement,Vente,624298.51,136.44,4.0,2,0,2010,4575.626722368807,16
+ANO001144,2024-03-10,villa moderne fès,Fès,Ville Nouvelle,Villa,Vente,2750661.48,287.32,5.0,3,0,2020,9573.51204232215,6
+ANO000730,2024-09-21,terrain à vente - agadir,Agadir,Centre,Terrain,Vente,720004.3,248.49,0.0,0,0,2014,2897.5182099883295,12
+ANO001164,2024-10-07,villa moderne agadir,Agadir,Centre,Villa,Vente,3603601.25,223.84,4.0,3,0,2008,16099.004869549679,18
+ANO001007,2023-03-30,beau appartement casablanca,Casa,Bourgogne,Appartement,Location,1983.44,98.79,1.0,1,3,2018,20.07733576272902,8
+ANO000676,2023-04-20,bureau à location - casablanca,Casablanca,Maarif,Bureau,Location,5094.16,192.02,0.0,0,0,2018,26.52931986251432,8
+ANO000337,2024-04-09,beau appartement oujda,Oujda,Centre,Appartement,Location,9679.28,71.62,1.0,1,10,2020,135.14772409941358,6
+ANO000574,2023-03-22,appartement 97m² zouagha,Fès,Zouagha,Appartement,Vente,1825805.45,97.83,3.0,2,8,2002,18663.042522743533,24
+ANO001263,2023-07-02,villa moderne meknès,Meknès,Ville Nouvelle,Villa,Vente,4489994.3675,179.18,5.0,2,0,2011,25058.568855340996,15
+ANO001162,2024-12-08,bureau 79m² gueliz,Marrakech,Gueliz,Bureau,Vente,1174326.34,79.58,0.0,0,0,2005,14756.551143503395,21
+ANO000395,2024-07-20,beau appartement marrakech,Marrakech,Inconnu,Appartement,Vente,660197.99,45.74,2.0,1,2,2002,14433.71206821163,24
+ANO001436,2024-03-29,appartement 69m² souissi,Rabat,Souissi,Appartement,Vente,1360851.15,69.25,2.0,1,2,2010,19651.280144404333,16
+ANO001186,2023-03-26,villa moderne fès,Fès,Medina,Villa,Vente,2183859.69,301.24,4.0,2,0,2002,7249.567421325189,24
+ANO001086,2023-08-20,appartement 62m² meknès,Meknès,Inconnu,Appartement,Vente,567770.73,62.97,2.0,1,2,2004,9016.527393997141,22
+ANO000769,2024-03-14,appartement à vente - meknès,Meknès,Inconnu,Appartement,Vente,789480.1,162.75,1.0,1,5,2009,4850.8761904761905,17
+ANO000938,2023-03-17,appartement 128m² hay qods,Oujda,Hay Qods,Appartement,Vente,473733.06,128.47,1.0,1,4,2007,3687.4994940453025,19
+ANO001353,2024-10-31,appartement moderne tanger,Tanger,Inconnu,Appartement,Vente,725463.51,96.22,3.0,1,0,2017,7539.633236333403,9
+ANO000516,2024-03-07,appartement à vente - agadir,Agadir,Talborjt,Appartement,Vente,2187509.7,60.04,3.0,1,5,2012,36434.205529646904,14
+ANO000888,2024-10-24,appartement à location - tétouan,Tétouan,Centre,Appartement,Location,1770.37,99.93,8.5,10,2,2002,17.71610127088962,24
+ANO000065,2024-01-29,bureau 70m² oujda,Oujda,Inconnu,Bureau,Vente,1285637.5,70.17,0.0,0,0,2011,18321.7543109591,15
+ANO000282,2024-12-13,beau villa marrakech,Marrakech,Targa,Villa,Vente,2391204.87,263.32,5.0,3,0,2013,9080.984619474404,13
+ANO000207,2024-08-12,appartement à vente - rabat,Rabat,Hay Riad,Appartement,Vente,2192403.69,90.6,2.0,1,2,1988,24198.716225165565,38
+ANO000167,2024-10-29,bureau à location - agadir,Agadir,Hay Mohammadi,Bureau,Location,3399.01,64.69,0.0,0,0,2017,52.54305147627145,9
+ANO000091,2023-08-01,appartement 49m² kenitra,Kenitra,Inconnu,Appartement,Vente,2576509.32,49.1,2.0,2,3,2019,52474.731568228104,7
+ANO000734,2024-12-13,beau appartement agadir,Agadir,Hay Mohammadi,Appartement,Location,8780.6,130.11,2.0,2,0,2008,67.48597340711704,18
+ANO000165,2023-07-31,bureau à location - agadir,Agadir,Talborjt,Bureau,Location,4923.79,85.55,0.0,0,2,2022,57.554529514903564,4
+ANO000667,2024-05-11,terrain à vente - fès,Fès,Medina,Terrain,Vente,751079.91,210.61,0.0,0,0,1989,3566.2120032287166,37
+ANO000959,2024-07-11,beau appartement marrakech,Marrakech,Medina,Appartement,Vente,546272.93,62.26,2.0,1,1,2002,8774.059267587538,24
+ANO000626,2024-12-24,appartement 70m² zouagha,Fès,Zouagha,Appartement,Vente,2558273.52,70.95,1.0,1,5,1996,36057.41395348837,30
+ANO000711,2024-07-18,appartement 85m² centre,Oujda,Centre,Appartement,Vente,2175390.3,85.49,1.0,1,0,2015,25446.137559948533,11
+ANO000718,2023-12-11,appartement à vente - marrakech,Marrakech,Inconnu,Appartement,Vente,749376.42,435.16499999999996,2.0,1,10,2011,1722.051221950295,15
+ANO000536,2024-07-06,beau appartement kenitra,Kenitra,Centre,Appartement,Location,1742.4,88.07,2.0,1,5,2009,19.784262518451236,17
+ANO000002,2023-06-13,appartement à location - meknès,Meknès,Hamria,Appartement,Location,2931.05,79.15,2.0,1,4,2008,37.03158559696778,18
+ANO000911,2024-07-25,villa moderne kenitra,Kenitra,Centre,Villa,Location,11261.75,384.8,6.0,4,0,2014,29.266502079002077,12
+ANO000217,2024-12-06,beau villa casablanca,Casablanca,Inconnu,Villa,Vente,4489994.3675,305.7,4.0,3,0,2024,14687.58379947661,2
+ANO001372,2023-06-22,villa à vente - marrakech,Marrakech,Hivernage,Villa,Vente,3704307.89,12.0,3.0,1,0,2007,308692.32416666666,19
+ANO000782,2023-02-18,appartement 31m² marrakech,Marrakech,Inconnu,Appartement,Location,1947.5,31.17,2.0,1,1,2018,62.47994866859159,8
+ANO001018,2024-04-28,villa à vente - marrakech,Marrakech,Targa,Villa,Vente,1845279.5,226.92,5.0,3,0,2003,8131.8504318702635,23
+ANO001480,2024-06-26,beau appartement kenitra,Kenitra,Centre,Appartement,Vente,1890982.11,76.49,1.0,1,2,2014,24721.952019871882,12
+ANO000060,2023-06-11,appartement moderne tétouan,Tétouan,M'Diq,Appartement,Vente,724424.09,78.38,2.0,1,1,2024,9242.460959428427,2
+ANO001117,2023-05-12,beau appartement tanger,Tanger,Inconnu,Appartement,Vente,2271572.52,81.58,1.0,1,4,2005,27844.723216474627,21
+ANO001140,2024-11-16,beau appartement marrakech,Marrakech,Hivernage,Appartement,Vente,574936.3,52.68,1.0,1,3,2005,10913.749050873197,21
+ANO001217,2024-04-24,appartement moderne fès,Fès,Medina,Appartement,Vente,643944.85,74.22,1.0,1,3,2006,8676.163433036918,20
+ANO001361,2023-03-11,appartement 67m² anfa,Casablanca,Anfa,Appartement,Vente,626039.32,67.55,2.0,1,1,2024,9267.791561806069,2
+ANO000124,2023-03-28,appartement 85m² hivernage,Marrakech,Hivernage,Appartement,Vente,457238.83,85.61,1.0,1,2,2013,5340.95117392828,13
+ANO000615,2023-11-16,appartement 87m² malabata,Tanger,Malabata,Appartement,Vente,484153.01,87.32,3.0,1,2,2011,5544.5832569858,15
+ANO000861,2023-01-18,bureau moderne oujda,Oujda,Hay Qods,Bureau,Vente,1348842.19,135.57,0.0,0,6,2009,9949.414988566792,17
+ANO000929,2024-07-17,bureau 105m² zouagha,Fès,Zouagha,Bureau,Vente,1005118.83,105.92,0.0,0,0,1988,9489.414935800603,38
+ANO000208,2024-08-22,beau villa agadir,Agadir,Inconnu,Villa,Vente,4489994.3675,400.56,4.0,2,0,2020,11209.29290867785,6
+ANO000555,2023-10-12,beau appartement marrakech,Marrakech,Inconnu,Appartement,Vente,295377.41,69.8,3.0,2,5,2020,4231.768051575931,6
+ANO000274,2023-08-31,villa 208m² kenitra,Kenitra,Inconnu,Villa,Vente,2732740.19,208.62,4.0,2,0,2021,13099.128511168632,5
+ANO000504,2024-12-30,beau appartement fès,Fès,Inconnu,Appartement,Location,2909.21,56.46,3.0,1,3,2002,51.52692171448813,24
+ANO000046,2023-01-10,beau villa oujda,Oujda,Inconnu,Villa,Vente,4489994.3675,187.34,6.0,4,0,2007,23967.088542222693,19
+ANO000625,2023-08-18,appartement 104m² centre ville,Tanger,Centre Ville,Appartement,Location,2052.14,104.49,3.0,2,2,2020,19.63958273518997,6
+ANO000772,2024-12-08,beau villa casablanca,Casablanca,Maarif,Villa,Location,9795.49,303.27,4.0,3,0,2006,32.29956804167903,20
+ANO001267,2023-05-05,villa moderne kenitra,Kenitra,Inconnu,Villa,Vente,1703320.65,168.73,4.0,3,0,1998,10094.948438333433,28
+ANO000221,2024-10-08,appartement moderne marrakech,Marrakech,Medina,Appartement,Vente,481160.56,71.33,2.0,2,4,2009,6745.556708257395,17
+ANO000792,2024-04-17,appartement 112m² hay qods,Oujda,Hay Qods,Appartement,Vente,610213.93,112.93,3.0,1,2,2021,5403.470556982202,5
+ANO001049,2023-06-26,appartement à vente - casablanca,Casablanca,Anfa,Appartement,Vente,601871.55,96.75,2.0,2,2,2003,6220.894573643412,23
+ANO000342,2023-06-22,bureau moderne kenitra,Kenitra,Inconnu,Bureau,Vente,2056908.14,189.1,0.0,0,2,2013,10877.356636700159,13
+ANO001429,2024-07-15,beau appartement tanger,Tanger,Iberia,Appartement,Location,1826.04,90.08,2.0,2,0,2006,20.27131438721137,20
+ANO000380,2023-05-11,appartement moderne casablanca,Casablanca,Non Spécifié,Appartement,Vente,402687.06,99.94,2.0,1,0,2010,4029.288172903742,16
+ANO000907,2024-05-10,appartement 88m² gueliz,Marrakech,Gueliz,Appartement,Vente,478917.29,88.09,1.0,1,4,2024,5436.681689181519,2
+ANO001048,2024-09-24,villa 242m² non spécifié,Casablanca,Non Spécifié,Villa,Vente,2809158.87,242.07,4.0,3,0,1990,11604.737761804437,36
+ANO000622,2023-06-14,beau villa tanger,Tanger,Iberia,Villa,Location,13508.81,354.35,3.0,1,0,1996,38.122788203753345,30
+ANO001064,2024-08-09,terrain moderne meknès,Meknès,Inconnu,Terrain,Vente,1348886.06,250.84,0.0,0,0,2015,5377.4759209057565,11
+ANO000761,2023-04-17,appartement à location - agadir,Agadir,Centre,Appartement,Location,5238.71,68.06,2.0,2,4,2019,76.97193652659418,7
+ANO000047,2023-10-30,appartement 54m² casablanca,Casablanca,Inconnu,Appartement,Vente,647622.07,54.23,3.0,2,4,2003,11942.13664023603,23
+ANO000327,2024-03-20,villa à vente - tétouan,Tétouan,Centre,Villa,Vente,1408048.59,310.83,4.0,3,0,2016,4529.963613550816,10
+ANO001057,2023-06-22,terrain à location - tanger,Tanger,Inconnu,Terrain,Location,3084.05,250.08,0.0,0,0,2002,12.332253678822777,24
+ANO000785,2023-02-24,terrain moderne tanger,Tanger,Iberia,Terrain,Vente,1005070.8,136.09,0.0,0,0,2019,7385.339113821736,7
+ANO000325,2023-10-22,beau terrain agadir,Agadir,Inconnu,Terrain,Vente,1052193.06,221.69,0.0,0,0,2006,4746.236005232532,20
+ANO000203,2023-05-02,villa 150m² iberia,Tanger,Iberia,Villa,Vente,1813105.4,150.43,4.0,2,0,1995,12052.817921957056,31
+ANO001230,2024-10-16,appartement moderne oujda,Oujda,Inconnu,Appartement,Vente,581773.04,116.88,3.0,1,0,2008,4977.524298425737,18
+ANO000868,2023-02-20,bureau 94m² hassan,Rabat,Hassan,Bureau,Location,5791.54,94.59,0.0,0,3,1982,61.22782535151707,44
+ANO001405,2024-09-28,villa moderne marrakech,Marrakech,Targa,Villa,Vente,2598921.89,101.25,4.0,2,0,2009,25668.364345679012,17
+ANO001095,2023-02-28,beau terrain kenitra,Kenitra,Inconnu,Terrain,Location,617.14,405.17,0.0,0,0,1997,1.52316311671644,29
+ANO000006,2024-01-26,appartement moderne tétouan,Tétouan,Inconnu,Appartement,Vente,1775084.99,59.68,3.0,2,0,2012,29743.381199731903,14
+ANO001103,2023-11-20,villa à vente - meknès,Meknès,Ville Nouvelle,Villa,Vente,2466003.1,278.93,4.0,3,0,2024,8840.938945255082,2
+ANO001331,2024-01-28,appartement 73m² oujda,Oujda,Inconnu,Appartement,Vente,347298.04,73.22,2.0,1,2,1994,4743.212783392515,32
+ANO001472,2024-04-08,appartement 90m² centre,Oujda,Centre,Appartement,Vente,250232.68,90.01,2.0,2,1,2014,2780.0542161982,12
+ANO001066,2023-03-13,bureau à vente - meknès,Meknès,Inconnu,Bureau,Vente,447995.99,148.51,0.0,0,2,1994,3016.6048750925866,32
+ANO000472,2024-03-05,terrain à location - oujda,Oujda,Inconnu,Terrain,Location,5798.0,222.78,0.0,0,0,2017,26.02567555435856,9
+ANO000287,2023-12-14,appartement à vente - casablanca,Casablanca,Maarif,Appartement,Vente,483733.23,100.82,3.0,1,6,2003,4797.988791906368,23
+ANO000211,2024-09-05,beau villa kenitra,Kenitra,Centre,Villa,Vente,1353767.69,372.36,4.0,2,0,2008,3635.6420936727895,18
+ANO000199,2023-03-19,beau terrain casablanca,Casablanca,Maarif,Terrain,Vente,1111261.98,238.8,0.0,0,0,1995,4653.525879396984,31
+ANO001069,2024-06-08,terrain à vente - agadir,Agadir,Hay Mohammadi,Terrain,Vente,514305.09,218.76,0.0,0,0,2003,2351.001508502469,23
+ANO001220,2023-10-14,bureau 126m² tanger,Tanger,Inconnu,Bureau,Vente,365408.94,126.42,0.0,0,3,2024,2890.43616516374,2
+ANO000261,2023-12-29,terrain moderne rabat,Rabat,Hay Riad,Terrain,Vente,853310.3,139.76,0.0,0,0,2005,6105.540211791644,21
+ANO000798,2023-06-27,terrain moderne fès,Fès,Medina,Terrain,Vente,521146.74,120.42,0.0,0,0,1990,4327.74240159442,36
+ANO000169,2023-12-10,villa à vente - rabat,Rabat,Hassan,Villa,Vente,4489994.3675,211.03,4.0,3,0,1991,21276.569054162912,35
+ANO001183,2024-08-24,beau villa kenitra,Kenitra,Centre,Villa,Vente,2543532.9,367.32,3.0,2,0,2001,6924.569585102908,25
+ANO000614,2024-09-25,villa moderne tanger,Tanger,Centre Ville,Villa,Location,8383.77,239.72,6.0,2,0,1994,34.973177039879864,32
+ANO000650,2023-10-24,bureau moderne agadir,Agadir,Hay Mohammadi,Bureau,Vente,1188294.87,165.04,0.0,0,2,2009,7200.04162627242,17
+ANO001088,2023-03-20,beau appartement tétouan,Tétouan,Inconnu,Appartement,Location,2222.08,62.38,2.0,1,2,2019,35.621673613337606,7
+ANO001492,2024-04-24,terrain 401m² ville nouvelle,Fès,Ville Nouvelle,Terrain,Vente,963266.11,401.5,0.0,0,0,2007,2399.168393524284,19
+ANO001416,2024-02-04,appartement à location - tanger,Tanger,Malabata,Appartement,Location,5531.01,89.11,1.0,1,0,2024,62.069464706542476,2
+ANO000339,2024-11-17,beau appartement tétouan,Tétouan,Centre,Appartement,Vente,758315.66,89.95,1.0,1,3,2004,8430.41311839911,22
+ANO000114,2024-01-20,villa moderne meknès,Meknès,Inconnu,Villa,Vente,4489994.3675,184.22,3.0,1,0,2011,24373.001669199868,15
+ANO000550,2024-11-23,villa moderne agadir,Agadir,Centre,Villa,Vente,2692865.0,344.99,6.0,4,0,2024,7805.6320473057185,2
+ANO001454,2024-10-25,beau villa oujda,Oujda,Inconnu,Villa,Location,28081.32,274.59,4.0,3,0,2003,102.26636075603628,23
+ANO001268,2023-12-12,villa 152m² m'diq,Tétouan,M'Diq,Villa,Vente,3599593.34,152.62,5.0,2,0,2011,23585.331804481717,15
+ANO000819,2023-03-18,appartement à vente - marrakech,Marrakech,Gueliz,Appartement,Vente,631846.25,122.18,1.0,1,2,2005,5171.437633000491,21
+ANO000677,2023-01-23,appartement moderne agadir,Agadir,Talborjt,Appartement,Vente,2083863.77,72.71,2.0,1,6,2016,28659.933571723286,10
+ANO000809,2024-05-19,appartement moderne tanger,Tanger,Inconnu,Appartement,Location,1465.07,97.86,2.0,1,0,2014,14.971081136317187,12
+ANO001188,2023-05-05,appartement 30m² malabata,Tanger,Malabata,Appartement,Location,180.0,30.25,1.0,1,2,2019,5.950413223140496,7
+ANO000503,2024-11-26,villa 326m² medina,Fès,Medina,Villa,Vente,2548193.72,326.42,3.0,2,0,2001,7806.487715213529,25
+ANO000899,2023-07-27,appartement moderne casablanca,Casablanca,Californie,Appartement,Location,2360.25,120.78,1.0,1,1,2016,19.54172876304024,10
+ANO000871,2023-02-03,beau appartement oujda,Oujda,Inconnu,Appartement,Vente,2260608.8,56.56,4.0,3,3,2008,39968.330975954734,18
+ANO000240,2024-10-09,appartement à vente - meknès,Meknès,Hamria,Appartement,Vente,568036.21,75.91,3.0,2,4,2009,7483.022131471479,17
+ANO000189,2024-06-10,appartement à vente - rabat,Rabat,Souissi,Appartement,Vente,694145.67,435.16499999999996,3.0,1,6,1999,1595.1321222984388,27
+ANO001169,2024-08-28,appartement à vente - rabat,Rabat,Ocean,Appartement,Vente,1799286.32,50.69,2.0,1,5,2004,35495.88321167883,22
+ANO001400,2024-10-13,appartement à vente - tétouan,Tétouan,Inconnu,Appartement,Vente,45000.0,15.0,1.0,1,4,2014,3000.0,12
+ANO000146,2024-08-10,appartement 125m² ville nouvelle,Meknès,Ville Nouvelle,Appartement,Vente,558891.37,125.72,2.0,1,0,1998,4445.524737511932,28
+ANO000601,2023-06-05,appartement 83m² zouagha,Fès,Zouagha,Appartement,Location,11041.91,83.48,2.0,2,0,1989,132.2701245807379,37
+ANO000539,2024-06-12,villa moderne tanger,Tanger,Inconnu,Villa,Vente,2109760.04,435.16499999999996,4.0,3,0,2012,4848.184114071674,14
+ANO000794,2024-01-19,beau appartement agadir,Agadir,Inconnu,Appartement,Vente,581233.66,60.91,2.0,1,4,2002,9542.49975373502,24
+ANO001483,2023-09-16,bureau à vente - rabat,Rabat,Hassan,Bureau,Vente,848694.7,124.0,0.0,0,1,2007,6844.312096774193,19
+ANO000433,2024-05-16,beau villa rabat,Rabat,Inconnu,Villa,Vente,2659538.24,226.78,4.0,2,0,2004,11727.393244554194,22
+ANO000770,2023-06-07,appartement à vente - oujda,Oujda,Centre,Appartement,Vente,528016.41,98.36,3.0,1,2,2017,5368.202623017487,9
+ANO001386,2023-09-12,beau villa rabat,Rabat,Inconnu,Villa,Vente,30000.0,292.12,4.0,3,0,1992,102.69752156647952,34
+ANO001005,2023-09-26,beau appartement fès,Fès,Inconnu,Appartement,Location,1582.16,50.07,4.0,3,0,2002,31.598961453964453,24
+ANO000925,2023-02-18,appartement 46m² m'diq,Tétouan,M'Diq,Appartement,Location,7717.16,46.28,3.0,2,0,2010,166.74935177182368,16
+ANO001476,2023-10-09,villa à vente - casablanca,Casablanca,Maarif,Villa,Vente,1633607.52,278.03,3.0,1,0,1987,5875.651980002159,39
+ANO000492,2023-03-18,beau appartement oujda,Oujda,Inconnu,Appartement,Location,2207.05,65.38,2.0,2,4,2015,33.75726521872133,11
+ANO000082,2024-08-11,appartement à vente - rabat,Rabat,Inconnu,Appartement,Vente,653890.62,54.99,2.0,1,2,1994,11891.082378614294,32
+ANO001437,2023-07-13,appartement moderne meknès,Meknès,Inconnu,Appartement,Location,2105.48,73.39,2.0,1,6,2010,28.688922196484533,16
+ANO000538,2024-12-23,villa 12m² kenitra,Kenitra,Inconnu,Villa,Location,5673.62,12.0,4.0,2,0,2009,472.8016666666667,17
+ANO000149,2023-11-22,beau villa fès,Fès,Ville Nouvelle,Villa,Vente,1547765.25,303.57,5.0,2,0,2005,5098.54481668149,21
+ANO000787,2024-07-10,appartement à location - fès,Fès,Zouagha,Appartement,Location,5158.02,95.22,2.0,2,2,1984,54.169502205419036,42
+ANO001185,2024-04-14,appartement 147m² talborjt,Agadir,Talborjt,Appartement,Location,2366.42,147.79,2.0,1,10,1995,16.012044116652007,31
+ANO001206,2024-10-16,appartement moderne casablanca,Casablanca,Hay Mohammadi,Appartement,Vente,638156.51,60.35,1.0,1,0,1995,10574.258657829329,31
+ANO000860,2023-08-29,villa 272m² hay essalam,Kenitra,Hay Essalam,Villa,Vente,2698429.39,272.45,4.0,2,0,2009,9904.31047898697,17
+ANO001015,2024-06-24,appartement moderne meknès,Meknès,Ville Nouvelle,Appartement,Location,1918.46,90.61,1.0,1,0,2009,21.172718243019535,17
+ANO001271,2023-06-22,beau appartement agadir,Agadir,Centre,Appartement,Location,1722.95,95.5,3.0,2,2,2003,18.0413612565445,23
+ANO000934,2024-05-14,appartement 89m² hivernage,Marrakech,Hivernage,Appartement,Location,8481.77,89.6,2.0,1,0,2024,94.66261160714286,2
+ANO000866,2023-05-22,appartement moderne oujda,Oujda,Inconnu,Appartement,Vente,280373.28,69.83,1.0,1,2,2011,4015.083488472004,15
+ANO000468,2024-08-05,appartement moderne oujda,Oujda,Hay Qods,Appartement,Vente,614398.33,114.64,3.0,1,4,2015,5359.371336357292,11
+ANO001221,2023-01-14,beau villa rabat,Rabat,Agdal,Villa,Vente,2019980.37,191.75,4.0,2,0,2005,10534.44782268579,21
+ANO001341,2024-11-18,beau villa marrakech,Marrakech,Medina,Villa,Location,13139.87,136.11,4.0,2,0,1995,96.53860847843656,31
+ANO000244,2024-12-12,beau appartement casablanca,Casablanca,Maarif,Appartement,Vente,456603.43,89.9,2.0,1,2,1985,5079.014794215795,41
+ANO000390,2024-08-20,appartement à vente - casablanca,Casablanca,Hay Mohammadi,Appartement,Vente,617669.09,99.87,2.0,1,1,2012,6184.731050365474,14
+ANO000762,2023-01-24,beau appartement rabat,Rabat,Hay Riad,Appartement,Vente,432260.14,73.39,2.0,1,4,2006,5889.9051641913065,20
+ANO001428,2024-01-12,villa moderne fès,Fès,Zouagha,Villa,Vente,3732174.87,342.75,4.0,3,0,2014,10888.912822757113,12
+ANO000659,2024-11-30,appartement à vente - agadir,Agadir,Hay Mohammadi,Appartement,Vente,547754.95,75.29,3.0,2,0,2018,7275.268295922432,8
+ANO000590,2023-05-16,appartement à vente - kenitra,Kenitra,Centre,Appartement,Vente,528893.7,88.08,3.0,1,0,2009,6004.696866485013,17
+ANO000591,2024-03-16,terrain à vente - rabat,Rabat,Souissi,Terrain,Vente,813080.73,435.16499999999996,0.0,0,0,1990,1868.4423839233395,36
+ANO000192,2024-10-29,bureau 153m² malabata,Tanger,Malabata,Bureau,Vente,1112359.79,153.18,8.5,0,3,1992,7261.782151716934,34
+ANO001399,2023-03-25,villa à vente - casablanca,Casablanca,Inconnu,Villa,Vente,2419605.19,210.33,3.0,1,0,2016,11503.851994484856,10
+ANO000118,2024-01-09,beau villa rabat,Rabat,Hassan,Villa,Vente,4489994.3675,318.61,4.0,3,0,1997,14092.446462760112,29
+ANO001073,2024-01-30,appartement 71m² souissi,Rabat,Souissi,Appartement,Vente,351205.22,71.89,2.0,1,3,1988,4885.313951870913,38
+ANO000412,2024-08-23,appartement 64m² talborjt,Agadir,Talborjt,Appartement,Vente,3031883.74,64.91,2.0,2,0,2023,46709.03928516408,3
+ANO000800,2024-02-16,villa moderne marrakech,Marrakech,Medina,Villa,Location,17976.26,266.58,5.0,3,0,2010,67.43289068947408,16
+ANO000353,2023-12-14,villa moderne tétouan,Tétouan,Inconnu,Villa,Vente,2187222.96,343.82,5.0,3,0,2014,6361.534989238555,12
+ANO000981,2023-09-03,appartement à vente - oujda,Oujda,Hay Qods,Appartement,Vente,669588.46,73.34,2.0,1,2,2011,9129.921734387783,15
+ANO001084,2024-07-12,appartement moderne casablanca,Casablanca,Hay Mohammadi,Appartement,Vente,327051.83,100.08,8.5,13,2,2004,3267.9039768185453,22
+ANO000510,2023-05-24,beau bureau agadir,Agadir,Centre,Bureau,Vente,1817297.41,100.45,0.0,0,2,2011,18091.562070681928,15
+ANO000774,2023-10-29,beau villa casablanca,Casablanca,Anfa,Villa,Location,17399.07,285.16,3.0,1,0,2011,61.01511432178425,15
+ANO000180,2024-10-18,beau appartement meknès,Meknès,Inconnu,Appartement,Vente,503853.33,110.16,3.0,2,1,2005,4573.83197167756,21
+ANO000351,2024-08-22,appartement moderne tanger,Tanger,Inconnu,Appartement,Vente,474932.48,94.9,3.0,2,0,2013,5004.557218124341,13
+ANO001443,2023-02-08,appartement à location - meknès,Meknès,Ville Nouvelle,Appartement,Location,7047.14,107.51,1.0,1,1,2023,65.54869314482374,3
+ANO000803,2024-07-22,appartement 105m² medina,Marrakech,Medina,Appartement,Location,1576.2,105.74,4.0,3,8,2016,14.906374125212787,10
+ANO000131,2024-03-14,beau bureau tanger,Tanger,Centre Ville,Bureau,Vente,840634.13,139.68,0.0,0,5,1999,6018.2855813287515,27
+ANO000698,2024-07-17,beau villa tétouan,Tétouan,Inconnu,Villa,Vente,2350237.18,299.78,4.0,2,0,2000,7839.873173660686,26
+ANO000905,2024-06-01,villa moderne oujda,Oujda,Inconnu,Villa,Vente,2449932.06,138.06,3.0,1,0,2012,17745.415471534117,14
+ANO000365,2023-05-26,bureau à vente - tétouan,Tétouan,M'Diq,Bureau,Vente,1491051.82,122.08,0.0,0,5,2015,12213.727228047183,11
+ANO000313,2024-09-03,appartement 102m² hay essalam,Kenitra,Hay Essalam,Appartement,Vente,1591506.87,102.71,3.0,1,0,2011,15495.150131438031,15
+ANO000747,2023-02-07,beau appartement agadir,Agadir,Inconnu,Appartement,Vente,501155.64,102.16,2.0,1,0,2010,4905.59553641347,16
+ANO000086,2023-06-13,appartement 116m² zouagha,Fès,Zouagha,Appartement,Vente,1806306.37,116.67,2.0,2,2,1989,15482.183680466273,37
+ANO000030,2024-01-06,appartement 71m² hay qods,Oujda,Hay Qods,Appartement,Vente,589450.13,71.76,3.0,2,1,2014,8214.187987736901,12
+ANO000838,2024-05-06,appartement 98m² marrakech,Marrakech,Inconnu,Appartement,Vente,615671.78,98.72,2.0,1,3,2007,6236.545583468396,19
+ANO000754,2023-07-02,beau appartement casablanca,Casablanca,Californie,Appartement,Location,2295.5,95.92,2.0,1,2,2003,23.9314011676397,23
+ANO000839,2023-04-21,bureau à vente - tanger,Tanger,Inconnu,Bureau,Vente,1149818.3,133.12,0.0,0,8,2010,8637.457181490385,16
+ANO000466,2023-12-16,appartement moderne oujda,Oujda,Hay Qods,Appartement,Vente,2073872.12,51.32,3.0,1,7,2002,40410.60249415433,24
+ANO000875,2023-05-22,appartement 120m² centre,Kenitra,Centre,Appartement,Vente,560059.2,120.26,3.0,2,8,2013,4657.069682354897,13
+ANO000569,2023-10-19,appartement à location - agadir,Agadir,Inconnu,Appartement,Location,2396.71,78.97,3.0,1,1,2015,30.349626440420415,11
+ANO001009,2023-11-13,appartement 75m² hay qods,Oujda,Hay Qods,Appartement,Vente,325631.0,75.29,2.0,1,4,2011,4325.023243458626,15
+ANO000278,2024-05-22,villa à location - meknès,Meknès,Hamria,Villa,Location,6962.7,169.67,3.0,1,0,2003,41.036718335592624,23
+ANO000673,2024-01-12,appartement 34m² centre,Kenitra,Centre,Appartement,Vente,518258.22,34.9,2.0,2,0,2015,14849.805730659025,11
+ANO000218,2024-08-08,terrain 267m² hivernage,Marrakech,Hivernage,Terrain,Location,4551.88,267.73,0.0,0,0,2001,17.00175549994397,25
+ANO000442,2024-03-20,appartement 86m² hay qods,Oujda,Hay Qods,Appartement,Vente,608380.2,86.61,2.0,2,10,1994,7024.364392102528,32
+ANO001494,2024-12-12,appartement 55m² tanger,Tanger,Inconnu,Appartement,Vente,676466.99,55.14,3.0,2,0,2012,12268.171744649982,14
+ANO000109,2023-02-04,appartement moderne rabat,Rabat,Inconnu,Appartement,Vente,429277.91,54.65,2.0,1,1,2017,7855.039524245197,9
+ANO000447,2024-04-04,appartement à vente - rabat,Rabat,Agdal,Appartement,Vente,1844729.27,89.26,2.0,2,0,2002,20666.919896930314,24
+ANO000092,2024-12-07,beau villa oujda,Oujda,Hay Qods,Villa,Location,24061.4,171.48,4.0,3,0,2013,140.31607184511316,13
+ANO001323,2023-03-26,beau villa tétouan,Tétouan,Centre,Villa,Vente,2355555.0,98.83,5.0,2,0,2024,23834.412627744612,2
+ANO000874,2023-10-07,appartement 102m² kenitra,Kenitra,Inconnu,Appartement,Vente,724698.68,102.61,3.0,1,3,2016,7062.651593411949,10
+ANO000393,2023-08-03,appartement moderne oujda,Oujda,Inconnu,Appartement,Vente,1322817.27,82.54,2.0,2,1,2002,16026.378362006299,24
+ANO001326,2023-04-23,appartement moderne rabat,Rabat,Inconnu,Appartement,Vente,572989.29,97.66,2.0,2,4,2021,5867.1850296948605,5
+ANO000332,2024-09-12,villa 169m² maarif,Casablanca,Maarif,Villa,Location,7436.03,169.87,6.0,3,0,2003,43.77482780950138,23
+ANO001080,2024-03-20,appartement 89m² californie,Casablanca,Californie,Appartement,Vente,399409.28,89.62,3.0,1,2,2003,4456.698058469092,23
+ANO000101,2024-01-27,appartement 70m² hay qods,Oujda,Hay Qods,Appartement,Vente,450520.6,71.0,2.0,2,2,2015,6345.360563380282,11
+ANO001445,2024-07-26,appartement moderne marrakech,Marrakech,Inconnu,Appartement,Vente,2301893.32,89.99,2.0,2,2,2013,25579.43460384487,13
+ANO001091,2023-02-10,beau villa tanger,Tanger,Inconnu,Villa,Vente,4489994.3675,180.16,4.0,3,0,2017,24922.260032748665,9
+ANO000549,2023-04-18,appartement moderne meknès,Meknès,Ville Nouvelle,Appartement,Vente,422512.78,95.71,2.0,2,2,2008,4414.51029150559,18
+ANO001406,2023-08-23,beau appartement fès,Fès,Medina,Appartement,Location,2468.0,131.42,3.0,1,7,2002,18.779485618627305,24
+ANO001359,2023-09-15,appartement 87m² marrakech,Marrakech,Inconnu,Appartement,Vente,496486.75,87.83,2.0,1,2,2007,5652.815097347148,19
+ANO001387,2023-04-12,appartement 87m² meknès,Meknès,Inconnu,Appartement,Vente,472020.77,87.1,2.0,1,5,2010,5419.297014925373,16
+ANO001082,2024-08-11,beau terrain oujda,Oujda,Inconnu,Terrain,Vente,1117618.56,279.26,0.0,0,0,2016,4002.0717610828624,10
+ANO001365,2023-03-21,beau villa meknès,Meknès,Inconnu,Villa,Vente,4489994.3675,267.72,4.0,3,0,2019,16771.232509711637,7
+ANO001475,2023-07-02,appartement 108m² tétouan,Tétouan,Inconnu,Appartement,Vente,700648.43,108.65,2.0,2,6,2002,6448.673999079613,24
+ANO001261,2024-05-03,beau villa agadir,Agadir,Inconnu,Villa,Vente,2124839.77,223.86,3.0,2,0,2001,9491.824220494951,25
+ANO000974,2023-01-15,bureau moderne fès,Fès,Zouagha,Bureau,Vente,1718348.71,91.25,0.0,0,0,2011,18831.218739726028,15
+ANO001342,2024-08-05,villa à vente - casablanca,Casablanca,Non Spécifié,Villa,Vente,2591794.83,195.71,5.0,2,0,1995,13243.037300086862,31
+ANO000743,2024-05-06,beau appartement tanger,Tanger,Centre Ville,Appartement,Vente,720352.36,69.99,2.0,1,1,2010,10292.218316902416,16
+ANO001041,2023-03-02,appartement 69m² rabat,Rabat,Inconnu,Appartement,Vente,491972.62,69.7,2.0,2,4,2007,7058.430703012912,19
+ANO000577,2023-06-24,beau villa meknès,Meknès,Hamria,Villa,Vente,2383643.66,397.05,4.0,2,0,2008,6003.384107794988,18
+ANO001052,2023-08-26,villa à vente - tétouan,Tétouan,Centre,Villa,Vente,4489994.3675,166.92,3.0,1,0,1996,26899.079604001916,30
+ANO000411,2024-11-28,villa 140m² marrakech,Marrakech,Inconnu,Villa,Vente,1921254.11,140.42,5.0,2,0,2009,13682.197051702038,17
+ANO000778,2023-11-18,appartement à vente - tétouan,Tétouan,Centre,Appartement,Vente,541408.09,47.05,3.0,1,3,2007,11507.079489904358,19
+ANO001039,2023-01-01,appartement à vente - kenitra,Kenitra,Hay Essalam,Appartement,Vente,2155591.49,91.29,2.0,1,2,2008,23612.56972286121,18
+ANO000187,2023-10-01,appartement moderne marrakech,Marrakech,Medina,Appartement,Vente,2157780.86,74.48,2.0,1,4,2012,28971.279001074112,14
+ANO000011,2023-04-22,appartement à vente - tanger,Tanger,Inconnu,Appartement,Vente,477795.21,131.31,3.0,1,0,2009,3638.6810600868175,17
+ANO000600,2023-03-10,terrain moderne rabat,Rabat,Ocean,Terrain,Vente,561192.24,429.12,0.0,0,0,2000,1307.7746085011186,26
+ANO001197,2023-11-18,appartement à vente - meknès,Meknès,Ville Nouvelle,Appartement,Vente,698750.08,75.09,3.0,2,5,2018,9305.501131974963,8
+ANO001020,2024-07-16,bureau 71m² fès,Fès,Inconnu,Bureau,Vente,4489994.3675,71.91,0.0,0,0,1994,62439.081734112086,32
+ANO000719,2024-11-13,appartement moderne tétouan,Tétouan,M'Diq,Appartement,Vente,398780.23,69.59,3.0,1,6,2010,5730.424342577956,16
+ANO001127,2024-06-10,beau appartement agadir,Agadir,Hay Mohammadi,Appartement,Location,2442.86,66.79,3.0,2,4,2024,36.57523581374457,2
+ANO000346,2024-01-13,appartement à vente - tétouan,Tétouan,Inconnu,Appartement,Vente,738878.41,54.36,3.0,2,2,1998,13592.318064753495,28
+ANO000737,2024-01-05,appartement à location - meknès,Meknès,Ville Nouvelle,Appartement,Location,7499.11,84.98,2.0,1,3,1999,88.24558719698751,27
+ANO000736,2024-12-08,beau villa kenitra,Kenitra,Inconnu,Villa,Vente,2436203.14,368.73,5.0,2,0,2009,6607.01092940634,17
+ANO000575,2024-08-10,appartement moderne oujda,Oujda,Hay Qods,Appartement,Vente,638657.26,100.38,2.0,2,1,2002,6362.395497110979,24
+ANO000384,2023-12-10,appartement 60m² m'diq,Tétouan,M'Diq,Appartement,Vente,1661215.46,60.22,1.0,1,2,1992,27585.776486217204,34
+ANO000324,2023-01-23,beau appartement fès,Fès,Inconnu,Appartement,Vente,378306.99,88.2,2.0,2,0,1989,4289.194897959183,37
+ANO000093,2023-09-20,appartement à vente - oujda,Oujda,Inconnu,Appartement,Vente,573887.16,69.99,2.0,1,3,2010,8199.559365623662,16
+ANO000362,2024-10-04,appartement 94m² centre,Kenitra,Centre,Appartement,Vente,2830699.19,94.55,3.0,1,2,2009,29938.648228450555,17
+ANO000373,2023-11-22,appartement à vente - fès,Fès,Inconnu,Appartement,Vente,838409.87,83.56,2.0,1,3,2003,10033.626974629009,23
+ANO000910,2024-07-18,villa à location - oujda,Oujda,Hay Qods,Villa,Location,11482.95,190.6,5.0,2,0,2006,60.24632738719833,20
+ANO000580,2024-02-18,beau terrain oujda,Oujda,Hay Qods,Terrain,Vente,479659.12,414.04,0.0,0,0,2023,1158.4849772968794,3
+ANO000988,2024-12-07,beau appartement oujda,Oujda,Inconnu,Appartement,Vente,476969.23,71.78,3.0,1,3,2001,6644.8764279743655,25
+ANO000497,2023-01-10,villa 351m² m'diq,Tétouan,M'Diq,Villa,Vente,1437171.84,351.01,4.0,2,0,2005,4094.3900173784227,21
+ANO000355,2023-12-12,villa à vente - meknès,Meknès,Hamria,Villa,Vente,4489994.3675,110.82,5.0,2,0,2009,40516.10149341274,17
+ANO000074,2024-06-03,bureau à vente - kenitra,Kenitra,Hay Essalam,Bureau,Vente,1232749.66,212.59,0.0,0,5,2009,5798.7189425655015,17
+ANO000072,2023-04-12,appartement 77m² medina,Fès,Medina,Appartement,Location,2512.67,77.12,2.0,1,0,2011,32.58130186721991,15
+ANO001232,2023-05-23,beau appartement agadir,Agadir,Inconnu,Appartement,Vente,2422947.32,106.8,3.0,1,5,2007,22686.77265917603,19
+ANO001376,2023-02-26,beau appartement tanger,Tanger,Malabata,Appartement,Vente,418537.67,62.98,1.0,1,1,2024,6645.564782470626,2
+ANO000257,2024-07-17,beau appartement rabat,Rabat,Hassan,Appartement,Location,1899.06,130.31,2.0,1,2,2010,14.573401887806,16
+ANO000014,2023-09-02,appartement 103m² centre,Agadir,Centre,Appartement,Location,120.0,103.46,2.0,2,6,2011,1.1598685482312006,15
+ANO000289,2024-11-25,beau villa meknès,Meknès,Inconnu,Villa,Vente,4489994.3675,218.98,4.0,2,0,2009,20504.12990912412,17
+ANO001407,2023-10-31,terrain à vente - fès,Fès,Ville Nouvelle,Terrain,Vente,897337.58,83.54,0.0,0,0,1964,10741.412257601149,62
+ANO000434,2023-09-23,villa moderne casablanca,Casablanca,Bourgogne,Villa,Vente,2360848.9,196.55,5.0,2,0,2014,12011.441872297124,12
+ANO000630,2024-05-21,bureau 101m² agdal,Rabat,Agdal,Bureau,Vente,1369624.42,101.05,0.0,0,7,1999,13553.927956457199,27
+ANO001348,2023-11-14,villa 120m² fès,Fès,Inconnu,Villa,Vente,2582939.14,120.73,5.0,2,0,2004,21394.343907893646,22
+ANO001450,2024-10-13,beau appartement rabat,Rabat,Ocean,Appartement,Vente,360138.79,61.49,2.0,2,3,1991,5856.867620751341,35
+ANO000617,2024-07-08,bureau moderne tétouan,Tétouan,Centre,Bureau,Location,6351.13,137.09,0.0,0,0,2004,46.328178568823404,22
+ANO000389,2023-10-02,villa 445m² tétouan,Tétouan,Inconnu,Villa,Vente,4489994.3675,435.16499999999996,4.0,3,0,2021,10317.912441257913,5
+ANO000837,2023-05-26,beau villa marrakech,Marrakech,Medina,Villa,Vente,3973388.45,144.2,3.0,1,0,2013,27554.70492371706,13
+ANO000443,2023-07-13,appartement moderne tétouan,Tétouan,Centre,Appartement,Vente,437279.75,81.4,2.0,1,5,2000,5371.9871007371,26
+ANO000281,2023-10-18,villa à vente - agadir,Agadir,Talborjt,Villa,Vente,2175268.15,303.99,4.0,2,0,2001,7155.722721142142,25
+ANO001038,2023-12-23,beau appartement casablanca,Casablanca,Inconnu,Appartement,Location,7546.98,77.48,3.0,1,3,1981,97.40552400619514,45
+ANO000689,2024-06-21,appartement 70m² ville nouvelle,Fès,Ville Nouvelle,Appartement,Vente,581843.48,70.43,1.0,1,2,1963,8261.301718017889,63
+ANO001243,2023-12-11,bureau 162m² souissi,Rabat,Souissi,Bureau,Vente,1398749.44,162.79,0.0,0,8,1999,8592.3548129492,27
+ANO001113,2024-02-18,beau appartement agadir,Agadir,Talborjt,Appartement,Vente,386101.1,81.28,1.0,1,4,2014,4750.259596456693,12
+ANO000306,2023-03-27,villa moderne kenitra,Kenitra,Inconnu,Villa,Vente,2339510.76,298.63,5.0,3,0,2011,7834.145129424371,15
+ANO000126,2024-07-16,terrain moderne kenitra,Kenitra,Hay Essalam,Terrain,Location,2279.18,404.68,0.0,0,0,2011,5.632054957003064,15
+ANO001035,2024-02-12,appartement 111m² talborjt,Agadir,Talborjt,Appartement,Vente,2659792.36,111.77,3.0,1,2,2004,23797.014941397512,22
+ANO000268,2024-06-04,terrain moderne rabat,Rabat,Inconnu,Terrain,Vente,645186.58,311.53,0.0,0,0,1993,2071.025519211633,33
+ANO000229,2024-11-12,beau bureau tanger,Tanger,Iberia,Bureau,Vente,711148.88,148.52,0.0,0,1,2008,4788.236466469162,18
+ANO001274,2024-07-04,terrain à vente - meknès,Meknès,Hamria,Terrain,Vente,444790.83,252.01,0.0,0,0,2012,1764.9729375818422,14
+ANO000402,2024-11-11,appartement 86m² gueliz,Marrakech,Gueliz,Appartement,Vente,615195.76,86.22,2.0,1,0,2010,7135.186267687312,16
+ANO001001,2024-08-18,villa moderne kenitra,Kenitra,Inconnu,Villa,Location,12553.15,181.17,4.0,2,0,2006,69.28934150245625,20
+ANO000148,2023-10-15,villa 84m² non spécifié,Casablanca,Non Spécifié,Villa,Location,23803.83,84.6,5.0,2,0,1998,281.36914893617023,28
+ANO000664,2023-05-12,appartement moderne fès,Fès,Inconnu,Appartement,Vente,601830.71,105.01,2.0,2,2,2011,5731.175221407484,15
+ANO000417,2023-11-30,beau appartement oujda,Oujda,Hay Qods,Appartement,Vente,578054.31,46.1,4.0,2,4,2011,12539.139045553145,15
+ANO000196,2023-08-05,appartement moderne meknès,Meknès,Inconnu,Appartement,Vente,579786.47,73.52,3.0,1,5,2003,7886.105413492927,23
+ANO001500,2023-04-27,beau terrain rabat,Rabat,Inconnu,Terrain,Location,4492.22,39.64,0.0,0,0,1982,113.32542885973764,44
+ANO001368,2024-10-25,terrain 462m² maarif,Casablanca,Maarif,Terrain,Vente,566348.89,435.16499999999996,0.0,0,0,2013,1301.4578148518378,13
+ANO001076,2023-02-13,appartement moderne fès,Fès,Inconnu,Appartement,Location,1725.82,63.83,3.0,1,8,2018,27.03775654081153,8
+ANO000923,2023-03-22,villa 286m² zouagha,Fès,Zouagha,Villa,Vente,2183193.72,286.38,6.0,4,0,1992,7623.415461973603,34
+ANO000924,2024-08-26,beau terrain tanger,Tanger,Centre Ville,Terrain,Location,2964.24,275.3,0.0,0,0,2004,10.767308390846349,22
+ANO000013,2024-06-27,bureau à vente - marrakech,Marrakech,Gueliz,Bureau,Vente,1283545.44,41.61,0.0,0,3,1999,30847.042537851477,27
+ANO000009,2024-01-18,appartement à vente - oujda,Oujda,Hay Qods,Appartement,Vente,484674.07,87.77,2.0,1,2,2000,5522.09262846075,26
+ANO000469,2024-07-28,appartement moderne casablanca,Casablanca,Ain Diab,Appartement,Vente,669525.72,66.08,2.0,2,2,1978,10132.047820823245,48
+ANO001292,2023-03-30,appartement à location - kenitra,Kenitra,Inconnu,Appartement,Location,5636.92,66.52,2.0,1,2,2019,84.74022850270596,7
+ANO000279,2024-12-23,villa à vente - meknès,Meknès,Hamria,Villa,Vente,2182657.56,268.74,4.0,2,0,2022,8121.818709533378,4
+ANO000642,2023-07-13,villa moderne tanger,Tanger,Malabata,Villa,Location,9278.49,415.93,4.0,2,0,2002,22.307816219075324,24
+ANO000922,2024-03-27,villa 270m² ocean,Rabat,Ocean,Villa,Vente,4489994.3675,270.25,5.0,2,0,2012,16614.225226641996,14
+ANO001191,2023-12-28,beau bureau tanger,Tanger,Malabata,Bureau,Vente,1081007.12,172.48,0.0,0,0,2012,6267.434601113174,14
+ANO000041,2024-10-25,villa à vente - marrakech,Marrakech,Medina,Villa,Vente,4489994.3675,177.25,4.0,2,0,2021,25331.42097320169,5
+ANO000122,2023-06-18,appartement 102m² centre ville,Tanger,Centre Ville,Appartement,Vente,598205.41,102.25,2.0,2,0,2006,5850.419657701712,20
+ANO000329,2023-02-13,beau bureau oujda,Oujda,Centre,Bureau,Vente,1198558.98,73.67,0.0,0,6,2022,16269.295235509704,4
+ANO000076,2023-11-14,beau appartement kenitra,Kenitra,Inconnu,Appartement,Vente,680674.07,86.61,1.0,1,0,2001,7859.070199745987,25
+ANO000887,2023-05-25,beau appartement oujda,Oujda,Inconnu,Appartement,Vente,2068735.74,98.83,2.0,1,0,2000,20932.26489932207,26
+ANO000869,2023-10-14,appartement à vente - casablanca,Casablanca,Bourgogne,Appartement,Vente,475078.55,80.39,1.0,1,2,1990,5909.672222913297,36
+ANO000111,2023-09-07,villa 178m² malabata,Tanger,Malabata,Villa,Location,23926.52,178.22,4.0,2,0,2010,134.25272135562787,16
+ANO000271,2024-11-26,villa à location - agadir,Agadir,Inconnu,Villa,Location,22878.77,214.82,4.0,3,0,2021,106.50204822642213,5
+ANO000349,2024-02-09,appartement moderne rabat,Rabat,Souissi,Appartement,Vente,529284.72,107.09,2.0,2,4,2009,4942.428984965916,17
+ANO000376,2024-08-05,appartement 92m² kenitra,Kenitra,Inconnu,Appartement,Location,1649.75,92.57,2.0,1,1,2003,17.821648482229666,23
+ANO000083,2024-06-15,beau appartement agadir,Agadir,Centre,Appartement,Location,1972.03,68.67,2.0,1,0,2024,28.717489442260085,2
+ANO000133,2023-11-03,villa 358m² hivernage,Marrakech,Hivernage,Villa,Vente,1343432.74,358.31,3.0,1,0,2009,3749.358767547654,17
+ANO000971,2024-08-25,appartement à vente - rabat,Rabat,Hassan,Appartement,Vente,485759.79,93.96,3.0,2,0,1989,5169.857279693487,37
+ANO000795,2023-04-16,appartement 83m² zouagha,Fès,Zouagha,Appartement,Vente,591254.55,83.78,4.0,3,2,2000,7057.227858677489,26
+ANO000731,2024-06-18,appartement moderne kenitra,Kenitra,Inconnu,Appartement,Vente,358225.08,96.55,2.0,1,0,2024,3710.2545831175557,2
+ANO000623,2024-01-27,beau appartement tanger,Tanger,Inconnu,Appartement,Location,9652.07,113.17,2.0,2,2,2001,85.2882389325793,25
+ANO000049,2024-05-08,terrain moderne agadir,Agadir,Centre,Terrain,Vente,877964.84,393.82,0.0,0,0,2000,2229.3556447107817,26
+ANO000010,2024-08-07,terrain moderne tétouan,Tétouan,M'Diq,Terrain,Vente,912709.41,227.92,0.0,0,0,2007,4004.5165408915414,19
+ANO000579,2023-06-12,terrain à vente - meknès,Meknès,Ville Nouvelle,Terrain,Vente,1039982.57,106.04,0.0,0,0,2001,9807.45539419087,25
+ANO000338,2024-04-06,beau appartement tanger,Tanger,Inconnu,Appartement,Vente,2079039.84,136.88,2.0,2,4,2004,15188.777323202807,22
+ANO000495,2023-04-24,beau appartement tanger,Tanger,Iberia,Appartement,Vente,757235.66,75.01,2.0,1,4,2010,10095.129449406746,16
+ANO001155,2023-11-11,beau appartement tanger,Tanger,Malabata,Appartement,Vente,568803.25,110.59,1.0,1,4,2011,5143.351568857944,15
+ANO001255,2024-05-27,beau appartement meknès,Meknès,Ville Nouvelle,Appartement,Vente,452438.28,105.58,2.0,1,7,2011,4285.265012312939,15
+ANO000705,2023-03-23,appartement à vente - kenitra,Kenitra,Hay Essalam,Appartement,Vente,554910.3,59.95,2.0,1,1,2015,9256.218515429526,11
+ANO001200,2024-11-02,appartement 93m² californie,Casablanca,Californie,Appartement,Vente,670856.0,93.4,2.0,1,4,1996,7182.612419700214,30
+ANO000246,2023-12-30,terrain à vente - agadir,Agadir,Centre,Terrain,Vente,941779.24,330.72,0.0,0,0,2017,2847.6634010643443,9
+ANO000272,2023-02-01,beau villa tanger,Tanger,Inconnu,Villa,Location,9193.11,332.55,3.0,2,0,2010,27.64429409111412,16
+ANO000061,2023-05-21,appartement à location - agadir,Agadir,Talborjt,Appartement,Location,2500.32,63.57,2.0,2,0,2001,39.3317602642756,25
+ANO001079,2024-09-07,terrain moderne marrakech,Marrakech,Inconnu,Terrain,Location,1663.45,322.74,0.0,0,0,2018,5.154148850467869,8
+ANO001047,2023-09-18,villa 228m² ville nouvelle,Fès,Ville Nouvelle,Villa,Location,26840.83,228.59,4.0,3,0,2002,117.41909094886041,24
+ANO000825,2023-07-29,appartement moderne rabat,Rabat,Hay Riad,Appartement,Vente,1685605.59,50.47,3.0,1,6,2004,33398.16901129384,22
+ANO000073,2023-02-18,beau appartement tanger,Tanger,Inconnu,Appartement,Location,1829.04,79.08,2.0,2,2,2006,23.12898330804249,20
+ANO001266,2023-12-17,appartement moderne rabat,Rabat,Hay Riad,Appartement,Vente,1869755.58,80.89,1.0,1,5,2003,23114.79268141921,23
+ANO001482,2023-06-27,appartement 36m² m'diq,Tétouan,M'Diq,Appartement,Vente,2272092.08,36.58,2.0,1,1,2003,62112.9600874795,23
+ANO000662,2023-06-03,appartement 108m² talborjt,Agadir,Talborjt,Appartement,Vente,2344957.39,108.83,2.0,2,2,2014,21546.975925755767,12
+ANO001090,2024-08-24,villa 268m² malabata,Tanger,Malabata,Villa,Vente,2010996.05,268.52,6.0,3,0,2015,7489.185349322212,11
+ANO001112,2024-03-20,villa à vente - oujda,Oujda,Hay Qods,Villa,Vente,2487035.61,361.97,5.0,2,0,1999,6870.833522115092,27
+ANO000985,2023-05-07,appartement à location - oujda,Oujda,Centre,Appartement,Location,8746.67,123.03,3.0,2,4,2002,71.09379826058685,24
+ANO000248,2023-05-29,appartement moderne tétouan,Tétouan,M'Diq,Appartement,Vente,1488169.21,69.38,1.0,1,6,2010,21449.541798789276,16
+ANO000157,2024-10-19,beau bureau kenitra,Kenitra,Hay Essalam,Bureau,Vente,987799.54,96.97,0.0,0,3,2007,10186.650922965866,19
+ANO001332,2024-03-10,appartement à vente - oujda,Oujda,Centre,Appartement,Vente,640131.93,33.37,3.0,2,0,2010,19182.85675756668,16
+ANO000249,2023-07-12,villa 191m² ocean,Rabat,Ocean,Villa,Vente,4489994.3675,191.94,3.0,2,0,2002,23392.69754871314,24
+ANO000942,2023-01-18,villa à vente - meknès,Meknès,Ville Nouvelle,Villa,Vente,3892215.23,245.81,5.0,3,0,2023,15834.242829827916,3
+ANO001394,2023-09-12,appartement 91m² m'diq,Tétouan,M'Diq,Appartement,Vente,1862848.46,91.96,2.0,1,5,2005,20257.16028708134,21
+ANO000558,2023-04-10,villa à location - kenitra,Kenitra,Centre,Villa,Location,8066.35,218.66,5.0,2,0,2002,36.889920424403186,24
+ANO000746,2023-09-04,appartement à vente - kenitra,Kenitra,Centre,Appartement,Vente,637691.69,85.36,2.0,1,2,2002,7470.614925023429,24
+ANO001223,2024-10-20,beau appartement casablanca,Casablanca,Ain Diab,Appartement,Vente,637765.63,99.76,4.0,3,4,1997,6392.999498797113,29
+ANO000830,2023-06-19,appartement 85m² meknès,Meknès,Inconnu,Appartement,Vente,544550.65,85.63,3.0,2,0,1994,6359.344271867337,32
+ANO000606,2023-07-01,appartement moderne tétouan,Tétouan,Centre,Appartement,Vente,443056.93,31.2,3.0,2,5,2004,14200.542628205128,22
+ANO000604,2023-06-29,villa 211m² kenitra,Kenitra,Inconnu,Villa,Vente,2647519.16,211.36,4.0,3,0,2009,12526.112604087812,17
+ANO001442,2024-02-25,appartement 65m² californie,Casablanca,Californie,Appartement,Vente,420798.5,65.94,4.0,1,2,2015,6381.536245071277,11
+ANO000955,2023-12-29,appartement à vente - tétouan,Tétouan,Centre,Appartement,Vente,417724.94,102.03,2.0,2,3,2013,4094.138390669411,13
+ANO001270,2023-05-16,appartement 101m² medina,Marrakech,Medina,Appartement,Vente,1212598.31,101.37,3.0,1,0,2016,11962.102298510408,10
+ANO000561,2024-01-24,beau villa agadir,Agadir,Hay Mohammadi,Villa,Vente,4489994.3675,248.06,6.0,4,0,2002,18100.43686003386,24
+ANO001003,2024-10-13,beau appartement agadir,Agadir,Talborjt,Appartement,Vente,2194414.52,46.32,2.0,1,2,2018,47375.097582038,8
+ANO001293,2024-02-26,villa à vente - meknès,Meknès,Ville Nouvelle,Villa,Vente,4489994.3675,269.44,4.0,3,0,1997,16664.171494581355,29
+ANO000063,2024-06-06,appartement à location - tanger,Tanger,Iberia,Appartement,Location,2427.15,83.18,2.0,1,4,2003,29.17949026208223,23
+ANO000177,2023-02-10,beau appartement agadir,Agadir,Centre,Appartement,Vente,2103889.0,12.0,3.0,2,6,2015,175324.08333333334,11
+ANO001013,2024-11-17,beau villa tétouan,Tétouan,Centre,Villa,Vente,2028725.4,263.64,4.0,3,0,2002,7695.059171597633,24
+ANO001083,2023-12-04,appartement à vente - tétouan,Tétouan,Inconnu,Appartement,Vente,602956.86,66.67,4.0,3,3,2011,9043.900704964752,15
+ANO001040,2023-11-03,appartement 111m² iberia,Tanger,Iberia,Appartement,Vente,459305.02,111.22,2.0,1,0,2023,4129.6980758856325,3
+ANO000596,2023-08-09,appartement moderne tétouan,Tétouan,M'Diq,Appartement,Vente,375093.82,77.27,2.0,1,4,2010,4854.326646822829,16
+ANO001027,2024-05-27,terrain à vente - oujda,Oujda,Hay Qods,Terrain,Vente,870207.34,270.18,0.0,0,0,2019,3220.8429195351246,7
+ANO000264,2023-12-08,beau villa oujda,Oujda,Centre,Villa,Vente,1369519.53,284.37,5.0,2,0,2011,4815.97752927524,15
+ANO001467,2024-07-06,beau appartement casablanca,Casablanca,Inconnu,Appartement,Vente,679606.73,108.57,2.0,2,2,2007,6259.618034447822,19
+ANO001248,2023-03-19,beau appartement fès,Fès,Inconnu,Appartement,Vente,2208511.96,93.04,3.0,2,2,2002,23737.23086844368,24
+ANO000721,2023-12-01,beau villa tanger,Tanger,Centre Ville,Villa,Vente,1644271.02,269.72,6.0,3,0,2013,6096.214667062138,13
+ANO001375,2024-05-07,beau villa tanger,Tanger,Centre Ville,Villa,Location,10715.58,266.61,4.0,2,0,2012,40.191965792730954,14
+ANO000656,2023-03-19,beau bureau casablanca,Casablanca,Hay Mohammadi,Bureau,Vente,1235832.27,112.11,0.0,0,7,2003,11023.390152528767,23
+ANO000624,2024-11-10,villa à vente - meknès,Meknès,Hamria,Villa,Vente,1994592.86,161.54,6.0,4,0,2009,12347.362015599852,17
+ANO000763,2024-09-16,beau appartement casablanca,Casablanca,Hay Mohammadi,Appartement,Vente,644006.86,78.71,4.0,3,0,2003,8182.020835980181,23
+ANO000958,2023-10-27,appartement à vente - tétouan,Tétouan,M'Diq,Appartement,Vente,605006.4,32.82,8.5,9,5,2010,18434.076782449727,16
+ANO000653,2024-03-03,beau appartement marrakech,Marrakech,Medina,Appartement,Vente,293719.09,163.44,4.0,2,4,2009,1797.10652227117,17
+ANO001182,2023-11-02,appartement à vente - fès,Fès,Inconnu,Appartement,Vente,420714.87,119.41,2.0,2,2,2002,3523.2800435474414,24
+ANO000152,2024-08-04,beau bureau casablanca,Casablanca,Hay Mohammadi,Bureau,Location,5606.47,98.79,0.0,0,0,1988,56.75139184127948,38
+ANO001431,2024-08-08,villa 215m² m'diq,Tétouan,M'Diq,Villa,Location,9817.22,215.58,6.0,3,0,1998,45.53863994804712,28
+ANO000545,2024-07-08,beau villa tétouan,Tétouan,Centre,Villa,Location,7512.9,332.4,4.0,2,0,2010,22.60198555956679,16
+ANO001167,2023-10-17,villa 221m² tétouan,Tétouan,Inconnu,Villa,Vente,2108424.76,221.47,6.0,3,0,2019,9520.137084029438,7
+ANO001108,2023-03-08,terrain moderne meknès,Meknès,Hamria,Terrain,Vente,528779.51,114.12,0.0,0,0,2012,4633.5393445495965,14
+ANO000893,2023-04-09,terrain à vente - tétouan,Tétouan,Centre,Terrain,Vente,904895.01,112.22,0.0,0,0,2010,8063.580556050615,16
+ANO000142,2023-05-26,villa à vente - agadir,Agadir,Inconnu,Villa,Vente,4489994.3675,301.63,3.0,1,0,2020,14885.768549215925,6
+ANO001486,2024-06-09,appartement moderne marrakech,Marrakech,Hivernage,Appartement,Location,8461.96,56.07,4.0,3,2,1999,150.91778134474762,27
+ANO001470,2023-05-10,appartement à vente - oujda,Oujda,Inconnu,Appartement,Vente,503806.85,98.52,2.0,2,4,2017,5113.752030044661,9
+ANO000578,2024-03-17,terrain 297m² hamria,Meknès,Hamria,Terrain,Vente,695204.96,297.67,0.0,0,0,2007,2335.4888299123186,19
+ANO000263,2023-12-02,terrain moderne marrakech,Marrakech,Gueliz,Terrain,Location,4200.71,355.1,0.0,0,0,2009,11.829653618698957,17
+ANO001310,2024-08-26,beau bureau agadir,Agadir,Inconnu,Bureau,Vente,1384993.45,72.83,0.0,0,3,2011,19016.79870932308,15
+ANO001101,2023-06-10,appartement moderne marrakech,Marrakech,Medina,Appartement,Vente,590626.35,61.55,1.0,1,0,2011,9595.878960194963,15
+ANO000881,2024-09-23,appartement moderne marrakech,Marrakech,Medina,Appartement,Location,10894.89,79.55,1.0,1,0,2003,136.95650534255185,23
+ANO000088,2023-04-10,villa moderne meknès,Meknès,Ville Nouvelle,Villa,Vente,2170237.32,15.0,3.0,2,0,2001,144682.48799999998,25
+ANO001299,2023-08-09,villa 330m² centre,Kenitra,Centre,Villa,Vente,4489994.3675,330.13,5.0,2,0,2021,13600.685692000121,5
+ANO000826,2024-05-01,appartement moderne casablanca,Casablanca,Inconnu,Appartement,Vente,2288625.0,79.23,1.0,1,3,2021,28885.83869746308,5
+ANO000551,2024-04-30,appartement moderne casablanca,Casablanca,Bourgogne,Appartement,Vente,2231853.27,93.14,3.0,2,2,2002,23962.34990337127,24
+ANO000106,2024-11-18,bureau moderne kenitra,Kenitra,Centre,Bureau,Vente,1208401.54,147.28,0.0,0,1,2007,8204.790467137425,19
+ANO000410,2023-07-18,appartement à location - meknès,Meknès,Inconnu,Appartement,Location,2129.44,109.1,2.0,1,2,2024,19.518240146654446,2
+ANO000768,2023-08-09,appartement moderne tétouan,Tétouan,Centre,Appartement,Vente,430232.72,75.4,2.0,3,0,2012,5706.004244031829,14
+ANO000077,2024-01-12,beau villa kenitra,Kenitra,Centre,Villa,Vente,4489994.3675,304.37,4.0,3,0,2004,14751.763864704142,22
+ANO001100,2023-10-20,beau villa kenitra,Kenitra,Hay Essalam,Villa,Location,6908.99,157.73,5.0,3,0,2019,43.80263741837317,7
+ANO001097,2024-07-22,appartement 77m² oujda,Oujda,Inconnu,Appartement,Vente,1748906.44,77.8,2.0,1,2,2021,22479.517223650386,5
+ANO000381,2024-09-26,terrain à vente - rabat,Rabat,Inconnu,Terrain,Vente,710730.95,435.16499999999996,0.0,0,0,1997,1633.2447462456769,29
+ANO000205,2024-11-06,villa 159m² kenitra,Kenitra,Inconnu,Villa,Location,9359.94,159.96,3.0,2,0,2024,58.514253563390845,2
+ANO000651,2023-04-10,appartement à vente - casablanca,Casablanca,Non Spécifié,Appartement,Vente,337236.1,116.55,4.0,2,2,2003,2893.488631488631,23
+ANO000508,2024-07-13,appartement moderne tanger,Tanger,Iberia,Appartement,Vente,619851.72,79.34,2.0,2,2,2002,7812.600453743382,24
+ANO000852,2023-11-09,appartement moderne fès,Fès,Inconnu,Appartement,Vente,596753.7,63.29,4.0,3,1,2008,9428.878179807236,18
+ANO000436,2024-03-10,beau appartement kenitra,Kenitra,Centre,Appartement,Vente,1640612.81,85.7,2.0,1,4,2009,19143.67339556593,17
+ANO000213,2024-01-22,terrain à location - tétouan,Tétouan,Centre,Terrain,Location,4187.8,308.8,0.0,0,0,1999,13.561528497409327,27
+ANO001481,2024-09-29,villa 267m² talborjt,Agadir,Talborjt,Villa,Location,6086.13,267.85,5.0,2,0,2014,22.72215792421131,12
+ANO001455,2024-11-16,appartement 114m² targa,Marrakech,Targa,Appartement,Vente,2110640.31,114.89,3.0,2,0,2005,18370.966228566456,21
+ANO000094,2023-06-11,appartement à vente - meknès,Meknès,Ville Nouvelle,Appartement,Vente,1845874.56,87.84,4.0,2,2,2015,21014.054644808744,11
+ANO001410,2024-11-21,beau villa tanger,Tanger,Iberia,Villa,Vente,4489994.3675,272.13,4.0,3,0,2010,16499.446468599566,16
+ANO000870,2023-01-02,bureau à vente - tétouan,Tétouan,M'Diq,Bureau,Vente,317773.58,155.88,0.0,0,1,2020,2038.578265332307,6
+ANO000684,2023-05-02,appartement à vente - meknès,Meknès,Inconnu,Appartement,Vente,568622.88,105.63,2.0,2,3,2003,5383.157057654076,23
+ANO001028,2023-03-16,villa 92m² centre,Agadir,Centre,Villa,Vente,2270179.93,92.63,4.0,2,0,2001,24508.04199503401,25
+ANO000648,2023-07-31,appartement 91m² hamria,Meknès,Hamria,Appartement,Location,2012.01,91.73,3.0,2,1,2007,21.934045568516296,19
+ANO000948,2023-10-12,villa à vente - tétouan,Tétouan,Centre,Villa,Vente,1441678.73,368.15,4.0,3,0,2000,3916.0090452261306,26
+ANO000715,2024-06-23,beau villa marrakech,Marrakech,Inconnu,Villa,Vente,2286670.83,269.52,3.0,2,0,2009,8484.234305431879,17
+ANO001134,2024-09-02,appartement moderne casablanca,Casablanca,Maarif,Appartement,Vente,501472.31,97.29,2.0,1,2,2008,5154.4075444547225,18
+ANO001077,2024-04-07,appartement moderne oujda,Oujda,Hay Qods,Appartement,Location,2574.09,84.02,2.0,2,5,2006,30.636634134729828,20
+ANO000291,2023-02-08,beau villa tétouan,Tétouan,M'Diq,Villa,Vente,4489994.3675,186.14,4.0,2,0,2010,24121.59862200494,16
+ANO001487,2023-01-12,villa 302m² malabata,Tanger,Malabata,Villa,Location,14690.93,302.96,5.0,2,0,2019,48.49131898600476,7
+ANO000702,2024-09-21,bureau moderne meknès,Meknès,Hamria,Bureau,Vente,1650173.91,72.42,0.0,0,7,2023,22786.1628003314,3
+ANO000521,2023-07-28,appartement moderne marrakech,Marrakech,Inconnu,Appartement,Location,2189.74,66.32,1.0,1,3,1990,33.01779252110977,36
+ANO000499,2024-12-13,appartement 135m² meknès,Meknès,Inconnu,Appartement,Location,2940.21,135.15,3.0,2,9,2024,21.755160932297446,2
+ANO001377,2023-10-07,bureau à vente - marrakech,Marrakech,Medina,Bureau,Vente,905919.59,186.25,0.0,0,5,2008,4863.997798657718,18
+ANO000228,2023-12-05,appartement 71m² hassan,Rabat,Hassan,Appartement,Location,1658.06,71.89,3.0,1,0,1999,23.063847544860202,27
+ANO000854,2023-12-03,appartement à vente - tanger,Tanger,Centre Ville,Appartement,Vente,2369708.06,59.65,2.0,2,0,2010,39726.8744341995,16
+ANO001260,2024-08-15,appartement moderne rabat,Rabat,Hassan,Appartement,Vente,402586.74,33.11,2.0,2,3,1998,12159.067955300514,28
+ANO000223,2024-11-01,villa moderne meknès,Meknès,Hamria,Villa,Vente,2072511.39,370.32,3.0,2,0,1988,5596.541882696047,38
+ANO001160,2023-07-21,appartement à location - kenitra,Kenitra,Hay Essalam,Appartement,Location,1189.29,113.84,2.0,1,2,2021,10.4470309205903,5
+ANO000712,2024-01-12,bureau à location - casablanca,Casablanca,Ain Diab,Bureau,Location,5746.9,105.84,0.0,0,8,1991,54.2979969765684,35
+ANO000019,2024-07-03,beau bureau fès,Fès,Ville Nouvelle,Bureau,Vente,1612399.81,157.25,0.0,0,6,1987,10253.734880763117,39
+ANO000253,2024-07-13,appartement à vente - marrakech,Marrakech,Medina,Appartement,Vente,609198.15,89.62,2.0,1,4,2003,6797.5691809863865,23
+ANO001305,2024-01-26,appartement 12m² medina,Marrakech,Medina,Appartement,Location,9615.15,12.0,1.0,1,2,1998,801.2624999999999,28
+ANO001234,2024-06-10,villa 335m² iberia,Tanger,Iberia,Villa,Location,8354.56,335.21,6.0,4,0,2021,24.923361474896332,5
+ANO001418,2023-08-12,appartement à vente - kenitra,Kenitra,Hay Essalam,Appartement,Vente,2084267.39,90.24,4.0,1,1,2001,23096.93472960993,25
+ANO000186,2024-11-19,beau villa marrakech,Marrakech,Hivernage,Villa,Vente,1994061.52,210.99,4.0,3,0,2009,9450.97644438125,17
+ANO001420,2023-05-17,villa 242m² maarif,Casablanca,Maarif,Villa,Vente,2912247.91,242.66,5.0,3,0,1986,12001.351314596555,40
+ANO001055,2023-10-22,appartement 67m² hassan,Rabat,Hassan,Appartement,Vente,494909.16,67.63,4.0,2,2,1982,7317.8938340972945,44
+ANO001334,2023-10-02,villa moderne kenitra,Kenitra,Centre,Villa,Location,120.0,180.92,5.0,3,0,2009,0.6632765863365023,17
+ANO001294,2024-08-11,bureau 132m² medina,Marrakech,Medina,Bureau,Vente,1121487.74,132.07,0.0,0,6,2011,8491.616112667525,15
+ANO000239,2024-12-20,villa moderne tétouan,Tétouan,Centre,Villa,Vente,4489994.3675,338.26,3.0,2,0,2010,13273.79639182877,16
+ANO000020,2024-12-26,villa à location - meknès,Meknès,Inconnu,Villa,Location,22144.73,276.5,5.0,3,0,2017,80.08943942133816,9
+ANO001298,2024-08-14,beau terrain kenitra,Kenitra,Inconnu,Terrain,Vente,974771.4,204.01,0.0,0,0,1994,4778.056957992256,32
+ANO001309,2023-12-22,villa à vente - meknès,Meknès,Inconnu,Villa,Vente,2068670.24,223.09,5.0,2,0,2017,9272.80577345466,9
+ANO001277,2023-06-17,terrain à location - kenitra,Kenitra,Inconnu,Terrain,Location,4618.27,357.71,0.0,0,0,2008,12.910653881635964,18
+ANO001355,2024-12-26,villa moderne casablanca,Casablanca,Inconnu,Villa,Location,18294.54,435.16499999999996,5.0,3,0,1985,42.04046740891386,41
+ANO000450,2023-05-17,appartement à vente - meknès,Meknès,Ville Nouvelle,Appartement,Vente,2373727.96,50.83,4.0,2,2,2008,46699.34999016329,18
+ANO000464,2024-08-06,beau appartement tétouan,Tétouan,Centre,Appartement,Vente,459589.86,96.5,4.0,3,2,2004,4762.5892227979275,22
+ANO000913,2023-08-05,appartement moderne fès,Fès,Inconnu,Appartement,Location,7463.78,93.56,1.0,1,1,2023,79.7753313381787,3
+ANO000396,2024-05-04,appartement moderne rabat,Rabat,Hassan,Appartement,Vente,662892.54,60.44,2.0,1,2,1996,10967.778623428194,30
+ANO000270,2023-04-22,appartement 116m² m'diq,Tétouan,M'Diq,Appartement,Vente,492550.17,116.39,2.0,1,4,2002,4231.894234899905,24
+ANO000843,2023-05-08,appartement à location - tétouan,Tétouan,Inconnu,Appartement,Location,8672.15,100.17,4.0,2,1,2024,86.57432364979535,2
+ANO000943,2024-11-11,appartement moderne tétouan,Tétouan,M'Diq,Appartement,Vente,2498756.69,83.45,2.0,1,0,2017,29943.159856201317,9
+ANO000138,2023-09-23,villa moderne marrakech,Marrakech,Medina,Villa,Vente,4313036.86,127.27,4.0,2,0,2009,33888.87294727744,17
+ANO000382,2024-09-27,beau terrain oujda,Oujda,Centre,Terrain,Vente,837672.94,279.23,0.0,0,0,2010,2999.9389034129567,16
+ANO001477,2023-09-11,beau appartement fès,Fès,Ville Nouvelle,Appartement,Location,8163.98,72.93,2.0,1,1,1973,111.94268476621416,53
+ANO000439,2024-02-16,appartement moderne fès,Fès,Inconnu,Appartement,Vente,2004141.05,52.2,1.0,1,1,1984,38393.50670498084,42
+ANO000330,2024-05-27,beau bureau rabat,Rabat,Ocean,Bureau,Location,6203.78,111.16,0.0,0,1,2000,55.8094638359122,26
+ANO000105,2023-03-01,villa 315m² hay essalam,Kenitra,Hay Essalam,Villa,Vente,2612708.17,315.08,4.0,3,0,2020,8292.205693792053,6
+ANO001180,2024-07-17,appartement à vente - casablanca,Casablanca,Californie,Appartement,Vente,452511.72,83.77,3.0,1,2,1997,5401.835024471768,29
+ANO000378,2023-11-20,beau appartement casablanca,Casablanca,Hay Mohammadi,Appartement,Vente,600630.49,125.34,2.0,1,0,2006,4792.009653741822,20
+ANO000680,2024-07-18,appartement moderne kenitra,Kenitra,Inconnu,Appartement,Vente,488924.36,84.36,2.0,2,3,1995,5795.689426268374,31
+ANO000950,2024-11-06,appartement 69m² centre,Tétouan,Centre,Appartement,Vente,449528.51,69.8,2.0,1,0,2005,6440.2365329512895,21
+ANO001120,2024-03-17,villa à vente - agadir,Agadir,Inconnu,Villa,Vente,2806898.86,286.65,3.0,2,0,2002,9792.076957962672,24
+ANO001254,2023-03-24,appartement moderne tétouan,Tétouan,Inconnu,Appartement,Vente,547326.52,93.05,2.0,1,3,2009,5882.068995163891,17
+ANO001136,2023-08-12,villa 304m² hay riad,Rabat,Hay Riad,Villa,Vente,2201630.87,304.57,4.0,3,0,2001,7228.653084676758,25
+ANO000297,2023-09-02,beau appartement rabat,Rabat,Hay Riad,Appartement,Vente,620878.58,112.72,2.0,2,0,2012,5508.1492193044705,14
+ANO000827,2023-03-11,beau villa tétouan,Tétouan,Inconnu,Villa,Vente,1530697.1,305.43,3.0,1,0,2005,5011.613462986609,21
+ANO000456,2024-03-14,beau villa kenitra,Kenitra,Centre,Villa,Vente,4489994.3675,247.82,4.0,2,0,2002,18117.966134694536,24
+ANO000482,2023-03-17,appartement à vente - oujda,Oujda,Centre,Appartement,Vente,1481267.22,94.99,2.0,1,2,2004,15593.927992420255,22
+ANO000694,2024-10-18,appartement moderne casablanca,Casablanca,Inconnu,Appartement,Vente,1819924.29,85.01,3.0,2,2,2009,21408.355369956476,17
+ANO000416,2023-05-06,terrain moderne kenitra,Kenitra,Inconnu,Terrain,Vente,432817.92,304.09,0.0,0,0,2003,1423.3217797362624,23
+ANO000085,2023-11-23,terrain moderne fès,Fès,Medina,Terrain,Vente,1436646.86,423.9,0.0,0,0,1977,3389.1173861759853,49
+ANO001491,2023-01-10,appartement moderne casablanca,Casablanca,Ain Diab,Appartement,Vente,588782.26,117.1,2.0,2,1,2019,5028.029547395389,7
+ANO000973,2024-12-28,appartement à vente - tétouan,Tétouan,Inconnu,Appartement,Vente,528932.33,101.72,1.0,1,4,2010,5199.885273299253,16
+ANO001412,2023-11-21,terrain à vente - tétouan,Tétouan,M'Diq,Terrain,Vente,45000.0,112.44,0.0,0,0,2000,400.213447171825,26
+ANO000668,2023-01-12,appartement 65m² hay mohammadi,Agadir,Hay Mohammadi,Appartement,Vente,532657.76,65.19,3.0,2,3,2007,8170.850743979138,19
+ANO000144,2024-12-22,appartement moderne tétouan,Tétouan,Centre,Appartement,Vente,338951.26,55.42,2.0,1,2,2010,6116.045831829664,16
+ANO000729,2023-10-23,appartement à vente - agadir,Agadir,Talborjt,Appartement,Vente,284576.57,123.34,1.0,1,8,1998,2307.2528782227987,28
+ANO000525,2024-08-05,appartement à vente - fès,Fès,Medina,Appartement,Vente,585226.95,51.09,2.0,2,0,2006,11454.823840281853,20
+ANO001071,2023-02-25,villa moderne tétouan,Tétouan,M'Diq,Villa,Vente,4489994.3675,155.76,4.0,2,0,2023,28826.363427709297,3
+ANO000023,2024-12-05,terrain 420m² ain diab,Casablanca,Ain Diab,Terrain,Vente,778396.96,420.42,0.0,0,0,2005,1851.4746206174775,21
+ANO000681,2024-07-06,villa 217m² medina,Marrakech,Medina,Villa,Location,19831.72,217.26,5.0,2,0,2005,91.281045751634,21
+ANO000159,2024-11-24,bureau moderne tétouan,Tétouan,Centre,Bureau,Vente,1857987.09,110.04,0.0,0,1,2014,16884.65185387132,12
+ANO001369,2024-09-07,beau appartement rabat,Rabat,Hay Riad,Appartement,Vente,542483.25,91.08,3.0,1,0,1999,5956.118247694335,27
+ANO000568,2023-12-22,appartement 100m² oujda,Oujda,Inconnu,Appartement,Location,2434.81,100.87,8.5,13,6,2018,24.138098542678694,8
+ANO000666,2023-09-30,terrain 296m² hassan,Rabat,Hassan,Terrain,Vente,1121045.07,296.82,0.0,0,0,1986,3776.8515261774814,40
+ANO001152,2023-05-27,appartement 15m² meknès,Meknès,Inconnu,Appartement,Location,7103.03,15.0,3.0,2,0,2024,473.5353333333333,2
+ANO001128,2024-12-17,terrain à vente - casablanca,Casablanca,Bourgogne,Terrain,Vente,1157164.58,325.51,0.0,0,0,2015,3554.9278977604376,11
+ANO001177,2024-06-22,appartement à vente - tanger,Tanger,Iberia,Appartement,Vente,330198.13,58.72,2.0,2,6,2021,5623.2651566757495,5
+ANO000477,2023-05-08,beau appartement fès,Fès,Inconnu,Appartement,Location,7645.99,435.16499999999996,3.0,1,5,2002,17.570323900129836,24
+ANO000753,2024-08-17,bureau à location - marrakech,Marrakech,Inconnu,Bureau,Location,6219.02,103.17,0.0,0,8,1989,60.2793447707667,37
+ANO001203,2024-10-15,beau appartement rabat,Rabat,Souissi,Appartement,Vente,456417.65,112.05,2.0,1,2,1979,4073.3391343150383,47
+ANO000275,2024-09-16,villa à location - rabat,Rabat,Inconnu,Villa,Location,13397.8,220.97,4.0,3,0,1993,60.631759967416386,33
+ANO000145,2023-08-16,appartement moderne marrakech,Marrakech,Targa,Appartement,Vente,517671.18,102.94,3.0,1,0,2009,5028.863221293957,17
+ANO001383,2024-05-05,beau terrain marrakech,Marrakech,Hivernage,Terrain,Location,3666.05,288.62,0.0,0,0,2005,12.701995703693438,21
+ANO000602,2023-07-25,bureau à vente - tétouan,Tétouan,Inconnu,Bureau,Vente,594514.24,47.87,0.0,0,0,1997,12419.349070398997,29
+ANO000708,2023-01-01,villa moderne agadir,Agadir,Inconnu,Villa,Vente,2592302.14,248.46,6.0,4,0,2007,10433.478789342349,19
+ANO001350,2024-08-31,terrain à location - tétouan,Tétouan,M'Diq,Terrain,Location,6577.59,287.48,0.0,0,0,2013,22.880165576735774,13
+ANO000445,2024-11-16,appartement à location - casablanca,Casablanca,Bourgogne,Appartement,Location,2097.55,122.27,2.0,1,3,2002,17.15506665576184,24
+ANO001092,2023-07-28,appartement moderne tanger,Tanger,Inconnu,Appartement,Vente,636536.24,62.09,3.0,1,2,2020,10251.8318569818,6
+ANO000759,2023-02-18,beau terrain rabat,Rabat,Hay Riad,Terrain,Vente,473826.22,169.7,8.5,0,0,2010,2792.1403653506186,16
+ANO001225,2024-02-22,appartement 105m² ville nouvelle,Fès,Ville Nouvelle,Appartement,Vente,412837.68,105.5,2.0,1,2,1999,3913.15336492891,27
+ANO001178,2024-03-29,villa moderne marrakech,Marrakech,Inconnu,Villa,Location,12515.4,241.73,5.0,2,0,2009,51.77429363339263,17
+ANO001378,2023-09-13,villa à vente - fès,Fès,Zouagha,Villa,Vente,4489994.3675,335.63,5.0,3,0,2019,13377.80999165748,7
+ANO000842,2023-09-29,beau villa kenitra,Kenitra,Inconnu,Villa,Location,8172.94,323.74,5.0,3,0,2009,25.2453820967443,17
+ANO000178,2024-01-30,bureau à vente - oujda,Oujda,Inconnu,Bureau,Vente,535391.98,117.36,0.0,0,2,2000,4561.9630197682345,26
+ANO000850,2023-09-27,appartement moderne marrakech,Marrakech,Targa,Appartement,Location,7096.36,110.53,2.0,1,1,2024,64.2030218040351,2
+ANO000789,2023-03-16,beau appartement kenitra,Kenitra,Centre,Appartement,Vente,474488.39,123.34,2.0,2,1,2005,3846.995216474785,21
+ANO001300,2023-06-27,villa 284m² talborjt,Agadir,Talborjt,Villa,Location,10221.1,284.35,5.0,2,0,2013,35.94548971338139,13
+ANO000299,2024-01-11,villa 301m² gueliz,Marrakech,Gueliz,Villa,Location,11564.32,301.9,5.0,2,0,2008,38.30513415038092,18
+ANO000629,2024-02-21,appartement 92m² marrakech,Marrakech,Inconnu,Appartement,Vente,546831.31,92.0,1.0,1,2,2003,5943.818586956522,23
+ANO001163,2024-08-29,appartement moderne agadir,Agadir,Inconnu,Appartement,Vente,733623.42,101.62,3.0,2,1,2002,7219.281834284589,24
+ANO001403,2023-06-15,appartement 15m² malabata,Tanger,Malabata,Appartement,Vente,2197625.57,15.0,4.0,2,1,2003,146508.3713333333,23
+ANO000147,2024-10-20,terrain moderne kenitra,Kenitra,Inconnu,Terrain,Location,1155.94,293.33,0.0,0,0,2009,3.9407493266968947,17
+ANO001138,2023-02-08,beau villa tétouan,Tétouan,M'Diq,Villa,Vente,4489994.3675,409.32,4.0,3,0,2003,10969.39892382488,23
+ANO001349,2023-09-28,villa à location - fès,Fès,Zouagha,Villa,Location,29594.61,216.79,6.0,3,0,2002,136.5128004059228,24
+ANO001354,2024-02-21,bureau à vente - kenitra,Kenitra,Inconnu,Bureau,Vente,1105195.21,150.0,0.0,0,0,2012,7367.968066666666,14
+ANO001488,2023-01-29,terrain 401m² hay qods,Oujda,Hay Qods,Terrain,Vente,1354808.64,401.17,0.0,0,0,2019,3377.1434553929753,7
+ANO000940,2023-10-24,beau appartement agadir,Agadir,Talborjt,Appartement,Location,2376.99,94.84,1.0,1,0,1994,25.063159004639388,32
+ANO000053,2024-08-01,villa 287m² centre ville,Tanger,Centre Ville,Villa,Location,12531.55,287.91,4.0,2,0,2000,43.52592824146434,26
+ANO001330,2023-12-15,appartement à vente - casablanca,Casablanca,Californie,Appartement,Vente,1780719.88,133.09,1.0,1,0,2003,13379.817266511382,23
+ANO000432,2024-06-28,appartement 87m² souissi,Rabat,Souissi,Appartement,Vente,650618.89,87.05,3.0,1,0,1998,7474.082596209076,28
+ANO000584,2024-02-12,beau appartement casablanca,Casablanca,Non Spécifié,Appartement,Vente,670125.53,17.42,3.0,1,1,2010,38468.744546498274,16
+ANO000001,2024-10-16,appartement à location - rabat,Rabat,Hassan,Appartement,Location,2438.42,81.54,2.0,1,1,2009,29.904586705911207,17
+ANO000912,2024-12-08,appartement 134m² marrakech,Marrakech,Inconnu,Appartement,Vente,444422.28,134.68,2.0,1,4,2005,3299.838728838729,21
+ANO001130,2023-08-22,beau appartement oujda,Oujda,Inconnu,Appartement,Location,8125.03,106.54,2.0,2,0,2011,76.26271822789562,15
+ANO001479,2024-02-01,beau appartement marrakech,Marrakech,Gueliz,Appartement,Vente,483629.22,102.4,3.0,2,7,2019,4722.941601562499,7
+ANO001302,2023-02-18,beau appartement tétouan,Tétouan,Inconnu,Appartement,Vente,436893.04,125.37,2.0,2,1,2010,3484.829225492542,16
+ANO000043,2024-01-31,appartement moderne marrakech,Marrakech,Gueliz,Appartement,Location,1724.54,70.84,1.0,1,4,2010,24.344155844155843,16
+ANO000802,2023-01-07,beau villa casablanca,Casablanca,Hay Mohammadi,Villa,Vente,4489994.3675,383.88,5.0,2,0,2020,11696.34877435657,6
+ANO000265,2024-09-29,beau villa kenitra,Kenitra,Centre,Villa,Vente,2335789.42,147.86,4.0,2,0,2009,15797.30434194508,17
+ANO001411,2023-05-24,villa à location - casablanca,Casablanca,Ain Diab,Villa,Location,14574.71,358.45,5.0,2,0,1990,40.66037104198633,36
+ANO000793,2024-11-29,bureau moderne tanger,Tanger,Iberia,Bureau,Vente,1056092.54,66.96,0.0,0,5,2006,15771.991338112308,20
+ANO000890,2023-11-15,appartement 98m² bourgogne,Casablanca,Bourgogne,Appartement,Location,1608.39,98.81,3.0,1,0,2009,16.277603481429004,17
+ANO001078,2024-11-13,appartement moderne marrakech,Marrakech,Medina,Appartement,Vente,306903.06,58.23,1.0,1,0,2024,5270.531684698609,2
+ANO000356,2024-09-17,beau terrain tétouan,Tétouan,Centre,Terrain,Vente,464099.03,144.64,0.0,0,0,2019,3208.6492671460182,7
+ANO001156,2023-11-02,appartement moderne tétouan,Tétouan,Centre,Appartement,Vente,389592.95,74.7,1.0,1,1,2011,5215.434404283802,15
+ANO001317,2023-04-25,villa à vente - tétouan,Tétouan,Inconnu,Villa,Vente,4489994.3675,147.68,4.0,3,0,2014,30403.537158044415,12
+ANO001154,2024-06-15,appartement à location - marrakech,Marrakech,Medina,Appartement,Location,1637.61,127.39,2.0,2,0,2024,12.855090666457334,2
+ANO000969,2023-07-06,beau appartement meknès,Meknès,Inconnu,Appartement,Vente,367939.16,103.76,2.0,2,0,2006,3546.059753276792,20
+ANO000560,2023-07-10,terrain 419m² ville nouvelle,Fès,Ville Nouvelle,Terrain,Location,5025.58,419.8,0.0,0,0,1993,11.971367317770367,33
+ANO001044,2023-08-23,beau villa rabat,Rabat,Hassan,Villa,Vente,1994253.43,242.86,4.0,2,0,1999,8211.535164292183,27
+ANO000710,2023-08-21,appartement à vente - oujda,Oujda,Hay Qods,Appartement,Vente,2445728.68,102.88,1.0,1,1,2015,23772.634914463455,11
+ANO000709,2024-09-06,villa 293m² ville nouvelle,Fès,Ville Nouvelle,Villa,Vente,2211232.95,293.77,3.0,2,0,1982,7527.089049256222,44
+ANO000315,2024-08-16,villa à vente - fès,Fès,Medina,Villa,Vente,4489994.3675,242.07,5.0,2,0,2024,18548.330513900935,2
+ANO000717,2024-11-09,appartement moderne rabat,Rabat,Agdal,Appartement,Location,2150.44,43.92,4.0,2,2,1997,48.962659380692166,29
+ANO000917,2023-03-17,bureau moderne tanger,Tanger,Inconnu,Bureau,Vente,1354529.33,111.82,0.0,0,0,2024,12113.479967805402,2
+ANO000520,2024-01-01,beau bureau tanger,Tanger,Iberia,Bureau,Location,3514.91,179.71,0.0,0,4,2007,19.558789160313836,19
+ANO000522,2023-03-03,appartement à location - agadir,Agadir,Inconnu,Appartement,Location,2624.34,103.42,2.0,1,3,2007,25.37555598530265,19
+ANO000457,2024-11-02,appartement 62m² targa,Marrakech,Targa,Appartement,Location,7290.75,62.88,2.0,1,0,2008,115.94704198473282,18
+ANO000799,2023-04-22,appartement 48m² talborjt,Agadir,Talborjt,Appartement,Vente,539987.44,48.76,1.0,1,3,2002,11074.39376538146,24
+ANO001344,2024-07-17,villa 318m² hay essalam,Kenitra,Hay Essalam,Villa,Vente,4489994.3675,318.98,6.0,4,0,1998,14076.099967082573,28
+ANO000123,2024-08-14,appartement à vente - rabat,Rabat,Ocean,Appartement,Vente,576891.1,85.31,2.0,2,3,2001,6762.291642245927,25
+ANO000099,2024-07-31,appartement moderne rabat,Rabat,Ocean,Appartement,Vente,592841.86,67.68,3.0,1,0,2013,8759.483747044917,13
+ANO000909,2023-08-29,appartement 85m² targa,Marrakech,Targa,Appartement,Vente,2785034.88,85.09,2.0,1,4,2018,32730.460453637323,8
+ANO001393,2024-07-11,appartement à vente - meknès,Meknès,Hamria,Appartement,Vente,548885.37,92.67,4.0,2,6,2024,5923.010359339592,2
+ANO000621,2023-01-27,beau villa tanger,Tanger,Malabata,Villa,Vente,2132845.63,314.86,4.0,3,0,2016,6773.949152004065,10
+ANO000735,2023-04-08,beau bureau agadir,Agadir,Centre,Bureau,Vente,1487903.18,68.27,0.0,0,4,2002,21794.392558957083,24
+ANO000540,2024-10-07,appartement moderne meknès,Meknès,Inconnu,Appartement,Vente,459785.07,74.34,2.0,2,1,2019,6184.894673123486,7
+ANO000783,2024-02-15,appartement moderne rabat,Rabat,Agdal,Appartement,Vente,1808465.02,63.43,1.0,1,0,2010,28511.193756897366,16
+ANO000592,2024-10-22,appartement moderne agadir,Agadir,Hay Mohammadi,Appartement,Vente,573352.89,66.44,3.0,1,1,1999,8629.634105960266,27
+ANO001157,2024-01-05,appartement à location - marrakech,Marrakech,Hivernage,Appartement,Location,1981.82,79.53,4.0,3,3,2009,24.919150006286934,17
+ANO000333,2023-08-30,beau bureau agadir,Agadir,Hay Mohammadi,Bureau,Vente,1919074.61,145.63,0.0,0,0,2005,13177.742292110142,21
+ANO001089,2024-06-05,villa 405m² ain diab,Casablanca,Ain Diab,Villa,Location,10130.83,405.3,5.0,3,0,1986,24.99587959536146,40
+ANO001290,2024-02-23,beau appartement fès,Fès,Medina,Appartement,Vente,748434.07,88.5,3.0,2,1,2014,8456.882146892654,12
